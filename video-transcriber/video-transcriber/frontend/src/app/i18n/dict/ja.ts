@@ -224,8 +224,6 @@ const dict: Record<string, string> = {
     '広告は、情報ページにのみ表示され、Cookieを使用するGoogleによって配信されます。ファイルの文字起こし中や、文字起こし結果のそばには広告を表示せず、このウェブサイト自身はCookieを設定しません。詳しくは[プライバシーポリシー](/privacy)をご覧ください。',
   'Ads are not needed for any feature: with ads blocked or declined, everything works the same.':
     'どの機能にも広告は必要ありません。広告をブロックまたは拒否しても、すべて同じように動作します。',
-  'Ads keep TranscribeVid free. Everything works without them.':
-    '広告のおかげでTranscribeVidは無料です。広告がなくても、すべて問題なく使えます。',
   Advertisement: '広告',
   'All free tools': 'すべての無料ツール',
   'All free video and audio to text tools': '動画・音声をテキストにする無料ツールすべて',

@@ -223,8 +223,6 @@ const dict: Record<string, string> = {
     'Iklan hanya muncul di halaman informasi, dan disajikan oleh Google, yang menggunakan cookie. Tidak ada iklan yang ditampilkan saat file sedang ditranskripsikan maupun di samping transkrip Anda, dan situs web ini tidak memasang cookie sendiri. Rinciannya ada di [Kebijakan privasi](/privacy).',
   'Ads are not needed for any feature: with ads blocked or declined, everything works the same.':
     'Iklan tidak diperlukan untuk fitur apa pun: dengan iklan diblokir atau ditolak, semuanya tetap berfungsi sama.',
-  'Ads keep TranscribeVid free. Everything works without them.':
-    'Iklan membuat TranscribeVid tetap gratis. Semuanya berfungsi tanpa iklan.',
   Advertisement: 'Iklan',
   'All free tools': 'Semua alat gratis',
   'All free video and audio to text tools':

@@ -219,8 +219,6 @@ const dict: Record<string, string> = {
     'โฆษณาจะปรากฏเฉพาะในหน้าข้อมูล และแสดงโดย Google ซึ่งใช้คุกกี้ จะไม่แสดงโฆษณาขณะกำลังถอดเสียงไฟล์หรือข้างข้อความถอดเสียงของคุณ และเว็บไซต์นี้ไม่ตั้งคุกกี้ของตัวเอง รายละเอียดอยู่ใน[นโยบายความเป็นส่วนตัว](/privacy)',
   'Ads are not needed for any feature: with ads blocked or declined, everything works the same.':
     'ไม่มีฟีเจอร์ใดที่ต้องพึ่งโฆษณา: หากบล็อกหรือปฏิเสธโฆษณา ทุกอย่างก็ใช้งานได้เหมือนเดิม',
-  'Ads keep TranscribeVid free. Everything works without them.':
-    'โฆษณาช่วยให้ TranscribeVid ใช้ฟรี ทุกอย่างใช้งานได้โดยไม่ต้องมีโฆษณา',
   Advertisement: 'โฆษณา',
   'All free tools': 'เครื่องมือฟรีทั้งหมด',
   'All free video and audio to text tools': 'เครื่องมือแปลงวิดีโอและเสียงเป็นข้อความฟรีทั้งหมด',

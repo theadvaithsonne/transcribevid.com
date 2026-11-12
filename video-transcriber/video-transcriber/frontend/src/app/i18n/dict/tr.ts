@@ -221,8 +221,6 @@ const dict: Record<string, string> = {
     'Reklamlar yalnızca bilgi sayfalarında görünür ve çerez kullanan Google tarafından sunulur. Bir dosya yazıya dökülürken ve transkriptinizin yanında hiçbir reklam gösterilmez ve bu web sitesi kendi çerezlerini ayarlamaz. Ayrıntılar [Gizlilik politikası](/privacy) sayfasındadır.',
   'Ads are not needed for any feature: with ads blocked or declined, everything works the same.':
     'Hiçbir özellik için reklamlara gerek yoktur: reklamlar engellendiğinde veya reddedildiğinde her şey aynı şekilde çalışır.',
-  'Ads keep TranscribeVid free. Everything works without them.':
-    'Reklamlar TranscribeVid’i ücretsiz tutar. Onlar olmadan da her şey çalışır.',
   Advertisement: 'Reklam',
   'All free tools': 'Tüm ücretsiz araçlar',
   'All free video and audio to text tools': 'Videoyu ve sesi metne çeviren tüm ücretsiz araçlar',

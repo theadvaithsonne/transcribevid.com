@@ -52,8 +52,12 @@ export function adSizeFor(placement: AdPlacement, viewportWidth: number, upTo: n
 /** reserved: the empty box (no ad requested); pending: an `ins` was pushed; filled / unfilled: Google's `data-ad-status`; failed: push threw */
 export type AdSlotState = 'reserved' | 'pending' | 'filled' | 'unfilled' | 'failed';
 
-/** The neutral line inside an empty box. Not clickable, not dressed as an ad, no pressure to switch an ad blocker off. */
-export const HOUSE_NOTE = _t('Ads keep TranscribeVid free. Everything works without them.');
+/**
+ * The neutral line inside an empty box: a plain fact about the product that is already translated everywhere. It says nothing about ads
+ * (Google's rules name "support us" wording among the things not to say to visitors about ads), is not clickable, is not dressed as an
+ * ad and puts no pressure on an ad blocker.
+ */
+export const HOUSE_NOTE = _t('Your file never leaves your device.');
 
 /**
  * One manual AdSense unit in a box of fixed size, reserved before anything loads (no layout shift, also in the prerendered
@@ -94,12 +98,12 @@ export const HOUSE_NOTE = _t('Ads keep TranscribeVid free. Everything works with
         width: 300px;
       }
     }
-    /* in-flow: centred, 48 px clear of whatever is above and below (never right next to a button) */
+    /* in-flow: centred, 96 px clear of whatever is above and below (never near a button or a link: Google asks for caution there) */
     :host(.inline) {
       display: none;
       width: 300px;
       max-width: 100%;
-      margin: 48px auto;
+      margin: 96px auto;
     }
     @media (min-width: 332px) and (max-width: 1099.98px) {
       :host(.inline.upto-1100) {

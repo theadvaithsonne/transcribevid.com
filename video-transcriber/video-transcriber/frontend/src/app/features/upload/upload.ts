@@ -296,9 +296,10 @@ export class UploadPage {
   refreshAdvice() {
     if (!this.site.inBrowser()) return;
     this.chosenModel.set(this.opts.model);
-    // the chosen model starts downloading in the background (a chosen file: at once, whatever the connection)
-    if (this.opts.engine === 'whisper' && this.available(this.opts.model) && !this.modelInfo(this.opts.model)?.downloaded) {
-      this.prefetch.request(this.opts.model, this.files().length ? 'user' : 'auto');
+    // The chosen model starts downloading in the background only once the visitor has chosen a file or made a recording (whatever the
+    // connection): the page itself never starts a large download on its own (Google's site-behaviour rules say sites must not initiate downloads).
+    if (this.files().length && this.opts.engine === 'whisper' && this.available(this.opts.model) && !this.modelInfo(this.opts.model)?.downloaded) {
+      this.prefetch.request(this.opts.model, 'user');
     }
     const seq = ++this.adviceSeq;
     const files = this.files();

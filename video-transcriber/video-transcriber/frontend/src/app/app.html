@@ -154,7 +154,7 @@
       <div class="banner warn" role="status">{{ 'Your session ends in {mins} min. Export what you need.' | t: { mins } }}</div>
     }
     <router-outlet />
-    <!-- tablet / phone: the in-flow unit of the home page, after the page (48 px clear of its buttons) -->
+    <!-- tablet / phone: the in-flow unit of the home page, after the page (96 px clear of its buttons) -->
     @if (ads.endSlot()) {
       @for (p of [ads.path()]; track p) {
         <app-ad-slot placement="inline" [upTo]="1000" />

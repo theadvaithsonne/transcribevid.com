@@ -492,3 +492,9 @@ Limitations to keep in mind: fake publisher id (no fill, no consent message, no 
 - S40 US state regulations message - https://support.google.com/adsense/answer/10961479
 - S41 AdSense and Content Security Policy (strict CSP only) - https://support.google.com/adsense/answer/16283098
 - S42 Chrome ad filtering / Better Ads Standards - https://blog.chromium.org/2019/01/building-better-world-wide-web.html
+
+## Decisions of 2026-11-12 (policy re-check)
+
+- The house note inside an empty ad box no longer talks about ads ("Ads keep TranscribeVid free..." sounds like the "support us" wording Google names under encouraging clicks): it now reads "Your file never leaves your device." (a plain product fact, already translated).
+- In-flow units are 96 px (was 48 px) clear of whatever is above and below them: Google asks for caution near buttons and links and publishes no number.
+- The speech model is no longer downloaded by the page on its own after 3 seconds of idle time. It starts when the visitor chooses a file or makes a recording (Google's site-behaviour rules say sites must not initiate downloads; a 77 MB-1.6 GB transfer nobody asked for is the one thing in the app that could be read that way).

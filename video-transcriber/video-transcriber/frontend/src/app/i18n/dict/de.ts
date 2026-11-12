@@ -224,8 +224,6 @@ const dict: Record<string, string> = {
     'Werbung erscheint nur auf Informationsseiten und wird von Google ausgeliefert, das Cookies verwendet. Es wird keine Werbung angezeigt, während eine Datei transkribiert wird, und auch nicht neben Ihrem Transkript, und diese Website setzt keine eigenen Cookies. Einzelheiten stehen in der [Datenschutzerklärung](/privacy).',
   'Ads are not needed for any feature: with ads blocked or declined, everything works the same.':
     'Werbung wird für keine Funktion benötigt: Ist sie blockiert oder abgelehnt, funktioniert alles genauso.',
-  'Ads keep TranscribeVid free. Everything works without them.':
-    'Werbung hält TranscribeVid kostenlos. Alles funktioniert auch ohne sie.',
   Advertisement: 'Werbung',
   'All free tools': 'Alle kostenlosen Tools',
   'All free video and audio to text tools': 'Alle kostenlosen Tools für Video und Audio zu Text',

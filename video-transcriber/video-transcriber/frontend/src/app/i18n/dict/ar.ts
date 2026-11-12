@@ -220,8 +220,6 @@ const dict: Record<string, string> = {
     'تظهر الإعلانات في صفحات المعلومات فقط، وتقدّمها Google التي تستخدم ملفات تعريف الارتباط. لا يُعرض أي إعلان أثناء تفريغ ملف ولا بجوار تفريغك، ولا يضع هذا الموقع أي ملفات تعريف ارتباط خاصة به. التفاصيل في [سياسة الخصوصية](/privacy).',
   'Ads are not needed for any feature: with ads blocked or declined, everything works the same.':
     'الإعلانات ليست مطلوبة لأي ميزة: حتى مع حجب الإعلانات أو رفضها، يعمل كل شيء بالطريقة نفسها.',
-  'Ads keep TranscribeVid free. Everything works without them.':
-    'الإعلانات تُبقي TranscribeVid مجانيًا. ويعمل كل شيء من دونها.',
   Advertisement: 'إعلان',
   'All free tools': 'كل الأدوات المجانية',
   'All free video and audio to text tools': 'كل أدوات تحويل الفيديو والصوت إلى نص المجانية',

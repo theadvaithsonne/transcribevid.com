@@ -224,8 +224,6 @@ const dict: Record<string, string> = {
     'विज्ञापन सिर्फ़ जानकारी वाले पेजों पर दिखते हैं, और Google उन्हें दिखाता है, जो कुकी का इस्तेमाल करता है। फ़ाइल ट्रांसक्राइब होते समय या आपकी ट्रांसक्रिप्ट के बगल में कोई विज्ञापन नहीं दिखता, और यह वेबसाइट अपनी कोई कुकी नहीं लगाती। ब्योरा [प्राइवेसी पॉलिसी](/privacy) में है।',
   'Ads are not needed for any feature: with ads blocked or declined, everything works the same.':
     'किसी भी सुविधा के लिए विज्ञापनों की ज़रूरत नहीं है: विज्ञापन ब्लॉक या अस्वीकार करने पर भी सब कुछ पहले जैसा ही चलता है।',
-  'Ads keep TranscribeVid free. Everything works without them.':
-    'विज्ञापन TranscribeVid को मुफ़्त रखते हैं। उनके बिना भी सब कुछ चलता है।',
   Advertisement: 'विज्ञापन',
   'All free tools': 'सभी मुफ़्त टूल',
   'All free video and audio to text tools':

@@ -223,8 +223,6 @@ const dict: Record<string, string> = {
     'Quảng cáo chỉ xuất hiện ở các trang thông tin, do Google cung cấp và Google sử dụng cookie. Không có quảng cáo nào hiển thị khi tệp đang được chuyển thành văn bản, cũng như bên cạnh bản gỡ băng của bạn, và trang web này không tự đặt cookie. Chi tiết có trong [Chính sách quyền riêng tư](/privacy).',
   'Ads are not needed for any feature: with ads blocked or declined, everything works the same.':
     'Không tính năng nào cần đến quảng cáo: khi quảng cáo bị chặn hoặc bị từ chối, mọi thứ vẫn hoạt động như cũ.',
-  'Ads keep TranscribeVid free. Everything works without them.':
-    'Quảng cáo giúp TranscribeVid miễn phí. Mọi thứ vẫn hoạt động khi không có chúng.',
   Advertisement: 'Quảng cáo',
   'All free tools': 'Tất cả công cụ miễn phí',
   'All free video and audio to text tools':

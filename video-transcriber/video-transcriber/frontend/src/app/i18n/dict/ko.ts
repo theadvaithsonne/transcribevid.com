@@ -223,8 +223,6 @@ const dict: Record<string, string> = {
     '광고는 안내 페이지에만 표시되며, 쿠키를 사용하는 Google이 제공합니다. 파일을 변환하는 동안이나 변환 텍스트 옆에는 광고가 표시되지 않으며, 이 웹사이트는 자체 쿠키를 설정하지 않습니다. 자세한 내용은 [개인정보 처리방침](/privacy)에 있습니다.',
   'Ads are not needed for any feature: with ads blocked or declined, everything works the same.':
     '어떤 기능도 광고가 있어야만 작동하지는 않습니다. 광고를 차단하거나 거부해도 모든 것이 똑같이 작동합니다.',
-  'Ads keep TranscribeVid free. Everything works without them.':
-    '광고 덕분에 TranscribeVid를 무료로 쓸 수 있습니다. 광고가 없어도 모든 기능이 작동합니다.',
   Advertisement: '광고',
   'All free tools': '모든 무료 도구',
   'All free video and audio to text tools': '모든 무료 동영상·오디오 텍스트 변환 도구',

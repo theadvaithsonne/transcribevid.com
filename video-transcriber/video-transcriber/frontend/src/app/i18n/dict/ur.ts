@@ -223,8 +223,6 @@ const dict: Record<string, string> = {
     'اشتہارات صرف معلوماتی صفحات پر نظر آتے ہیں، اور انہیں Google پیش کرتا ہے جو کوکیز استعمال کرتا ہے۔ فائل کی ٹرانسکرپشن کے دوران یا آپ کی ٹرانسکرپٹ کے ساتھ کوئی اشتہار نہیں دکھایا جاتا، اور یہ ویب سائٹ اپنی کوئی کوکیز سیٹ نہیں کرتی۔ تفصیل [رازداری کی پالیسی](/privacy) میں ہے۔',
   'Ads are not needed for any feature: with ads blocked or declined, everything works the same.':
     'کسی بھی فیچر کے لیے اشتہارات ضروری نہیں: اشتہارات بلاک یا مسترد کرنے پر بھی سب کچھ ویسے ہی کام کرتا ہے۔',
-  'Ads keep TranscribeVid free. Everything works without them.':
-    'اشتہارات TranscribeVid کو مفت رکھتے ہیں۔ ان کے بغیر بھی سب کچھ کام کرتا ہے۔',
   Advertisement: 'اشتہار',
   'All free tools': 'تمام مفت ٹولز',
   'All free video and audio to text tools': 'ویڈیو اور آڈیو کو متن میں بدلنے کے تمام مفت ٹولز',
