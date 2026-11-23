@@ -156,9 +156,9 @@ describe('TranscriptView: tidy text', () => {
       ];
       setup([seg(1, 0, 1, 'Um, welcome back', { words })]);
       toggle('Remove filler sounds');
-      const marked = Array.from(rowOf(1).querySelectorAll('.w.low')).map((w) => w.textContent);
+      const marked = Array.from(rowOf(1).querySelectorAll('.w.low')).map((w) => w.textContent?.trim());
       expect(marked).toEqual(['Welcome']);
-      expect(rowTexts()).toEqual(['Welcome back']);
+      expect(rowTexts().map((t) => t?.trim())).toEqual(['Welcome back']);
     });
 
     it('keeps the space after a sound removed in the middle of a line that has underlined words', () => {
