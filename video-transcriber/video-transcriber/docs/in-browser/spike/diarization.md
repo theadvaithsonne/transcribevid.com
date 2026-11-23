@@ -16,7 +16,7 @@ tested and will be worse than the numbers below.
 | Best option | **pyannote `segmentation-3.0` (ONNX, float32) + 3D-Speaker CAM++ English voice-print model (ONNX, int8 weights) + our own clustering in TypeScript**, on onnxruntime-web (WASM). The same method as pyannote's pipeline and sherpa-onnx's offline diarizer, ported to a few hundred lines of JavaScript. |
 | Licences | Segmentation model **MIT** (CNRS 2022; the original Hugging Face repo asks for a click-through form, but the ONNX copy in the sherpa-onnx GitHub release and `onnx-community/pyannote-segmentation-3.0` are public and ungated; the MIT licence text ships with the file). CAM++ **Apache-2.0** (ModelScope card; public GitHub release copy). **No login, token or gated licence is needed for anything we would ship.** Ruled out for licence: Rev Reverb diarization (non-production licence), DiariZen (CC BY-NC). |
 | Download | **14.9 MB** recommended: segmentation float32 (5.99 MB) + CAM++ int8 (8.93 MB). Float32 for both is 35.6 MB, int8 for both is 10.5 MB but **int8 segmentation roughly doubles the missed speech and raises the error (section 5.7)**, so it is not recommended. Only fetched when the visitor presses the button; nothing is added to a normal page load. Float32 CAM++ (29.6 MB) is over Cloudflare Pages' 25 MiB per-file limit; the two recommended files fit and can sit next to the VAD model in `public/models/`. |
-| Quality (clean read speech, section 5) | **DER 3.1%** (float32 models; **3.2% for the recommended 14.9 MB set**) on 28 held-out conversations of 2 to 4 speakers (87 minutes, speakers never used for tuning), with the speaker count found automatically right in 28 of 28 (27 of 28 for the recommended set). A single speaker was never split into two (10 of 10). The FLEURS numbers below are with float32 models and cut 0.60; the recommended set gave the same on FLEURS with the count given and 11.7 / 13.8% with it found (section 5.7). Short, noisy, crowd-recorded clips (FLEURS, 36 conversations, 18 min, English, Hindi, Tamil, Spanish) are harder: **DER 14.5% when the count is guessed, 7.4% when the visitor tells us the count.** Overlapping speech: DER 5.7 to 6.5% (count known), the overlapped words get one speaker. |
+| Quality (clean read speech, section 5) | **DER 3.1%** (float32 models; **3.2% for the recommended 14.9 MB set**) on 28 held-out conversations of 2 to 4 speakers (87 minutes, speakers never used for tuning), with the speaker count found automatically right in 28 of 28 (27 of 28 for the recommended set). A single speaker was never split into two (10 of 10). Short, noisy, crowd-recorded clips (FLEURS, 36 conversations, 18 min, English, Hindi, Tamil, Spanish) are harder: **DER 14.5% when the count is guessed, 7.4% when the visitor tells us the count** (float32 models, cut 0.60; the recommended set scored the same with the count given and 0.7 points worse with it guessed, section 5.7). Overlapping speech: DER 5.7 to 6.5% (count known), the overlapped words get one speaker. |
 | Speed, in Chrome 157 on this PC, 1 thread (the site is not cross-origin isolated) | Recommended configuration **0.13 s of compute per second of audio** (about 8 min per hour of audio; the machine was shared, so +-30%). Float32 for both: 0.176 (about 11 min per hour); int8 for both: 0.096 (about 6 min per hour). Weaker laptops will be slower; not measured. |
 | Memory | Whole headless Chrome 503 MB idle, 770 to 913 MB peak while diarising 5 minutes of audio. Clustering one hour of audio (about 1,600 voice prints, synthetic test): 1.8 s, 20 MB. |
 | Work | About **8 to 9 working days** for the full feature (engine port with tests, worker and store, UI, exports, 15-language strings, QA). Details in section 8. |
@@ -106,7 +106,7 @@ conversations longer than 4 minutes, and any language other than English, Hindi,
 
 The good range is narrow (0.55 to 0.60) and it is not the best range for every corpus (FLEURS prefers lower, table 5.3). That is why the page needs the "how many speakers?" control.
 
-### 5.2 Held-out Libri test (13 speakers not used for tuning), threshold 0.60, count found automatically
+### 5.2 Held-out Libri test (13 speakers not used for tuning), float32 models, cut 0.60, count found automatically
 
 | Kind | Conversations | Minutes | DER % (0.25 s collar) | miss | false alarm | confusion | right speaker % | DER % without collar | count right |
 |---|---|---|---|---|---|---|---|---|---|
@@ -140,7 +140,7 @@ easily wrong when it is guessed; a visitor who sets the count gets the numbers i
 | 0.8 s interjection, 6 | 6 | 1.5 | 6/6 | 1.5 | 99.1 |
 
 The failures are specific: two people of the same sex reading the same sentence in a 20 second clip (33% when the count is guessed, 9% when given), and 3 to 4 voices with
-only 8 to 12 s of speech each. Each person here has about 8 to 12 seconds of audio against roughly 3 minutes of Libri speech per person, and the clips are quiet phone and laptop recordings.
+only 8 to 12 s of speech each. Each person here has about 8 to 12 seconds of audio, against one to two minutes per person in the Libri conversations, and the crowd-recorded clips vary in level and quality (some were far quieter than the cleaning could fully correct).
 Tamil and Hindi did as well as English (small samples of 6). The clustering threshold that is best for Libri (0.60) is not the best for FLEURS (over all 48 FLEURS conversations 0.35 to 0.55 give 11.7% instead of 13.1% at 0.60), which is expected when two corpora differ in recording quality.
 
 ### 5.4 Which voice-print model
@@ -175,11 +175,11 @@ Whisper small (faster-whisper, word timestamps, the engine's cleaned audio) was 
 | Libri test: 3 of 2 speakers, 2 of 3, 1 of 4 | 2,665 | 97.9% | **98.7%** |
 | FLEURS English, 2 mixed-gender pairs | 83 | 100% | 100% |
 | FLEURS English, 1 same-gender pair (the two voices were merged into one speaker) | 36 | 50% | 50% |
-| FLEURS Hindi, 1 pair (count found wrong) | 28 | 64.3% | 64.3% |
+| FLEURS Hindi, 1 pair (the two voices were merged into one speaker) | 28 | 64.3% | 64.3% |
 | **all 10** | 2,812 | 97.0% | 97.8% |
 
 Two things follow. When the speaker count is right, about 98 words in 100 carry the right name. And **labelling per line was not worse than per word** (it was slightly better): word times from Whisper are only good to a few tenths of a second near a turn
-change, and the majority vote over a line smooths that. So the default should be per line, with line splitting only as a later refinement that has to be measured first. The three bad cases are all wrong speaker counts, not boundary errors. (In these glued conversations the pauses between turns are
+change, and the majority vote over a line smooths that. So the default should be per line, with line splitting only as a later refinement that has to be measured first. The two bad cases are both wrong speaker counts (two voices merged into one), not boundary errors. (In these glued conversations the pauses between turns are
 0.2 to 1 s, so Whisper's lines mostly follow the turns; fast real exchanges ("Yes." "Right.") are not covered.)
 
 ### 5.7 int8 versus float32
@@ -193,7 +193,7 @@ Dynamic int8 quantisation (`quantize.py`, onnxruntime, weights uint8) shrinks se
 | int8 both | 10.5 MB | 4.0 | 4.1 (0.50 to 0.55) | 11.0 | 17.0 / 20.2 |
 
 (DER %, 0.25 s collar.) The int8 voice-print model costs nothing measurable. The int8 segmentation model doubles the missed speech (0.7 to 1.4% on dev, 1.5 to 3.7% on FLEURS) and loses about 4 points on FLEURS, so keep that one in float32. With the int8
-voice prints the best cut on dev moves from 0.60 to 0.50 to 0.55 (at 0.60 the dev half gets 4.1% and one conversation split), so the production threshold has to be re-tuned with the final files; I would start at 0.55.
+voice prints the best cut on dev moves from 0.60 to 0.50 to 0.55 (at 0.60 the dev half gets 4.1%, with one conversation split and one merged), so the production threshold has to be re-tuned with the final files; I would start at 0.55.
 **Held-out Libri test half with the recommended configuration** (float32 segmentation + int8 CAM++, cut 0.55 chosen on dev, 28 conversations, 87 minutes): DER **3.2%** (2 speakers 2.2, 3 speakers 3.8, 4 speakers 3.8), right-speaker share 97.0%, 8.6% without the collar, speaker count right in 27 of 28 (one 2-speaker conversation was split into 3; with the count given 28 of 28 and the same 3.2%).
 The all-float32 reference gave 3.1% and 28 of 28 (5.2). At cut 0.60 the recommended configuration is worse (4.0%, one 4-speaker conversation merged), which is the sensitivity to the cut that the "how many speakers?" control covers.
 
@@ -239,7 +239,7 @@ What would turn this into NO-GO: a field check on 3 to 5 real recordings from th
 | `engine/worker/protocol.ts`, new `engine/worker/diarize-pipeline.ts`, `worker-core.ts`, `worker-client.ts` | New request `{ op: 'diarize', id, jobId, options: { speakers: number or null } }`; events `phase` ('diarizing', progress, eta), `speakers { turns, analysis }`, `result`. Decodes the stored source file again through the same clean-up chain (it is in IndexedDB: `session-store getMedia`), then runs the diarizer window by window from a streaming read, so low-memory mode works. Cooperative cancel between windows (about 0.1 s), same hard-cancel rule. |
 | `engine/models/` | `diarization` entry in the catalog (two files, sizes, sha256), `ensureDiarization()` using `resumable-download.ts`, quota check, "delete downloaded models" removes it too. |
 | `core/models.ts` | `Segment.speaker?: number` (1-based), `Job.speakers?: { id: number; name: string }[]`. Optional, so the server shapes and every existing golden stay valid (the in-browser edition already extends the shapes, for example the `'docx'` export). |
-| `engine/session/` | Store `speakers`, a compact turn list and the voice-print analysis (about 3 MB per hour) with the job, so re-counting and renaming survive a reload. Database version 1 to 2 (new optional fields only). |
+| `engine/session/` | Store `speakers`, a compact turn list and the voice-print analysis (about 5 MB per hour: 1,600 voice prints of 512 numbers plus the window activity) with the job, so re-counting and renaming survive a reload. Database version 1 to 2 (new optional fields only). |
 | `engine/export/*` | A `speakers` option on `render()`: TXT, plain and Markdown start a paragraph at each speaker change and prefix `Name: `; SRT prefixes `Name: ` and the cue builder splits a cue at a speaker change; VTT uses the voice tag `<v Name>`; JSON carries `speaker`; DOCX and PDF set the name in bold at the start of the paragraph. **Default output is byte-identical to today**, so the parity goldens against the Python server do not change. |
 | `features/job/transcript.ts/.html/.scss` | The button and panel (section 8.3), a speaker chip per line, line-level correction. |
 | `i18n` | About 30 new keys (button, panel, states, errors, "Speaker {n}", the honest-limits note) through `scripts/extract-i18n.mjs` into the 15 language dictionaries. |
@@ -258,7 +258,7 @@ const labelled = assignSpeakers(segments, turns);                               
 
 ### 8.3 UI on the transcript page
 
-* After a job is done: a quiet secondary button "Label speakers" next to the export buttons, with the size ("about 11 MB, downloaded once") and "stays on your device".
+* After a job is done: a quiet secondary button "Label speakers" next to the export buttons, with the size ("about 15 MB, downloaded once") and "stays on your device".
 * Panel while running: step names (Download, Listen, Group voices), a progress bar with an estimate, Cancel. **No ad unit on this panel or near Cancel** (AdSense policy rule in the project memory: ads only on information pages and the finished transcript).
 * Result: "Found 3 speakers" with a selector (Auto, 2, 3, 4); each line shows a small coloured chip with the name, in colour and in text (not colour only); click a chip to move the line to another speaker, or rename a speaker everywhere.
 * Exports use the names. A reload keeps everything.
