@@ -99,6 +99,11 @@
   }
 }
 
+/* the arrows point the way the text reads */
+:host-context([dir='rtl']) .stepper .btn {
+  transform: scaleX(-1);
+}
+
 .opts {
   display: flex;
   flex-direction: column;

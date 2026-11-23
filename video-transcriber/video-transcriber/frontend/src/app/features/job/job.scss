@@ -137,6 +137,9 @@
   font-size: var(--fs-sm);
   color: var(--muted);
 }
+.burn svg {
+  flex: none;
+}
 
 /* ------------------------------------------------------------------ dropdowns (bottom sheets on a phone) */
 .menu-wrap {
@@ -515,6 +518,10 @@
     /* with "Burn into video" next to Copy text, More has the next row to itself */
     > .burn ~ .more {
       grid-column: 1 / -1;
+    }
+    /* a long name in a half-width button wraps instead of squeezing its icon */
+    > .burn {
+      white-space: normal;
     }
   }
   .progress {

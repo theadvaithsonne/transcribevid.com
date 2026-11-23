@@ -233,6 +233,7 @@ for (const v of [
   { w: 1280, h: 720, fps: 30, seconds: 35, name: 'video720.mp4' },
   { w: 540, h: 960, fps: 30, seconds: 12, name: 'portrait.mp4' },
   { w: 160, h: 90, fps: 1, seconds: 960, name: 'long.mp4' },
+  { w: 960, h: 540, fps: 30, seconds: 12, name: 'rotated.mp4', rotation: 90 },
 ]) {
   const r = await media.eval(`window.makeVideo(${JSON.stringify(v)})`);
   console.log(`  made ${r.name}: ${(r.bytes / 1e6).toFixed(1)} MB`);
@@ -260,6 +261,7 @@ const JOBS = [
   { id: 'multi', filename: 'video720.mp4', kind: 'video', media: 'video720.mp4', mime: 'video/mp4', duration: 35, segments: CUES.map(([s, e, t], i) => seg(i + 1, s, e, t)) },
   { id: 'cancel', filename: 'video720.mp4', kind: 'video', media: 'video720.mp4', mime: 'video/mp4', duration: 35, segments: CUES.map(([s, e, t], i) => seg(i + 1, s, e, t)) },
   { id: 'portrait', filename: 'portrait.mp4', kind: 'video', media: 'portrait.mp4', mime: 'video/mp4', duration: 12, segments: [seg(1, 2, 5, 'A short line in a tall picture.'), seg(2, 7, 10, 'This second line is long enough that it has to wrap inside the picture.')] },
+  { id: 'rotated', filename: 'rotated.mp4', kind: 'video', media: 'rotated.mp4', mime: 'video/mp4', duration: 12, segments: [seg(1, 3, 6, 'A phone video that is stored sideways and shown upright.')] },
   { id: 'long', filename: 'long.mp4', kind: 'video', media: 'long.mp4', mime: 'video/mp4', duration: 960, segments: [seg(1, 3, 6, 'Hello.')] },
   { id: 'audio', filename: 'talk.mp3', kind: 'audio', media: null, fixture: 'passage-b.mp3', mime: 'audio/mpeg', duration: 20, segments: [seg(1, 1, 4, 'Only sound here.')] },
   { id: 'lost', filename: 'gone.mp4', kind: 'video', media: null, mime: 'video/mp4', duration: 20, segments: [seg(1, 1, 4, 'The video is not in the page any more.')] },
@@ -419,6 +421,19 @@ check(second.dl.length === 1 && second.dl[0].state === 'completed' && second.dl[
 await verify('portrait', 'portrait.mp4', 'portrait-subtitled.mp4', [['first line', 3.5, true], ['wrapped line', 8.5, true], ['no cue', 6, false]], { caption: [0.03, 0.3], away: [0.55, 0.97] });
 await media.eval(`window.sheet('/work/portrait-subtitled.mp4', 'sheet-portrait.png', [3.5, 8.5], 2)`);
 fs.copyFileSync(path.join(work, 'sheet-portrait.png'), path.join(shots, 'burned-portrait.png'));
+
+// ---------------------------------------------------------------------------------------------------- a phone video stored sideways
+section('a video stored sideways with a rotation flag, as phones write them');
+await openJob('rotated');
+await click('Burn into video');
+await app.waitFor(`document.querySelector('app-burn-panel canvas.frame') && ${buttonByText('Burn the subtitles')}`, 'the rotated panel', 30000);
+const rotatedFacts = await text('app-burn-panel .facts');
+check(/540×960/.test(rotatedFacts), 'the panel reports the picture as it is shown (upright)', JSON.stringify(rotatedFacts));
+const third = await burnAndWait('rotated', 120);
+check(third.dl.length === 1 && third.dl[0].state === 'completed' && third.dl[0].name === 'rotated-subtitled.mp4', 'one download, completed', JSON.stringify(third.dl.map((d) => [d.name, d.state])));
+await verify('rotated', 'rotated.mp4', 'rotated-subtitled.mp4', [['caption', 4.5, true], ['no cue', 1, false]], { caption: [0.7, 0.97], away: [0.0, 0.4] });
+await media.eval(`window.sheet('/work/rotated-subtitled.mp4', 'sheet-rotated.png', [4.5], 1)`);
+fs.copyFileSync(path.join(work, 'sheet-rotated.png'), path.join(shots, 'burned-rotated.png'));
 
 // ---------------------------------------------------------------------------------------------------- cancel
 section('Cancel really stops the work');

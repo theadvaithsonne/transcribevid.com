@@ -54,10 +54,13 @@ More facts about B:
 * **Scripts.** Arabic (joined, right to left, with a Latin word at the end), Devanagari (conjuncts and vowel signs), Thai
   (no spaces), Chinese and Korean render correctly with `fillText` and the system fonts; Intl.Segmenter finds the line breaks
   for Thai and Chinese. No font file is needed. (Screenshots were looked at, not only measured.)
-* **Memory.** The output is written to a file in the browser's private file system when the browser allows it (OPFS), so the
-  finished video is never held in memory; if it does not, the output is built in memory and the limits are lower.
+* **Memory and disk.** The finished video is written straight to a file in the browser's private file system (OPFS) by a
+  sync access handle in the worker, so it is never held in memory; where that is missing the output is built in memory, and
+  a clip whose estimated output is over 400 MB is refused with a plain message. The source is read from the stored file in
+  slices.
 * **Cancel.** The work runs in a dedicated worker; Cancel ends the worker, which frees every decoder, encoder and buffer at
-  once, and deletes the half-written file.
+  once, and the half-written file is removed. In the real-browser test the panel was back at rest 15 to 21 ms after the
+  press, nothing was downloaded, the private folder was empty, and a second burn started afterwards.
 
 ## Limits (what the page says before starting)
 
@@ -69,15 +72,32 @@ From the measurements: 1080p took about 0.8x of the clip length on this PC, 720p
 * **Resolution:** the source's own size, but a picture larger than 1920x1080 (or 1080x1920) is scaled down to fit it (4K
   becomes 1080p). **Frame rate:** the source's own, frame for frame.
 * **Output:** MP4 (H.264, AAC kept as is) when the browser can encode H.264; otherwise WebM (VP9 or VP8, Opus). Name
-  `<original name>-subtitled.<ext>`.
-* **Not offered** for audio files, and not when the page no longer holds the video (after a reload that lost it). Files the
-  browser cannot decode (some HEVC, ProRes, old codecs) get a plain message, not a failure.
+  `<original name>-subtitled.<ext>`. The video bitrate follows the source (between 0.05 and 0.1 bit per pixel per frame), so a
+  phone video of 10 to 17 Mbit/s comes out smaller, not bigger.
+* **Not offered** for audio files. A video the page no longer holds (the browser refused to store its copy and the page was
+  reloaded) still shows the button, and the panel says in plain words that the video is gone. Files the browser cannot decode
+  (some HEVC, ProRes, old codecs) or cannot keep the sound of get a plain message, never a silent video.
+* **Text** is the transcript as the visitor sees it (edits included), cut into cues by the same code as the SRT export at the
+  chosen line length, and set by the browser's own text engine: lines stay inside a 6 % side margin, the font shrinks to 60 %
+  at most when a cue would take more than 45 % of the picture, and a cue that has to be wrapped again is set as one balanced
+  paragraph.
+
+## What was built
+
+`engine/burn/` (types, layout, drawing, limits, private-file output, the mediabunny engine, the worker and its handler, the
+page-side client), `features/job/burn-panel.*` (the panel), a few lines in `job.ts` / `job.html` / `job.scss`, an optional
+`mediaFile` call on the transport (the stored original, so a file the page can only play as audio can still be burned),
+35 new interface strings in 15 languages, and `scripts/burn-e2e.mjs` (real Chrome on the built site; see its header).
+No dependency was added: mediabunny 1.62.1 (MPL-2.0) is already in the bundle for decoding. The burner is a separate worker
+chunk, loaded only when a visitor opens the panel.
 
 ## What was not verified
 
 * VLC 3.0.20 is installed but could not be driven from this session (it started and exited without playing), so a VLC
-  playback test was not done; Windows' media parser and Chrome both read the files.
-* Safari and Firefox were not available. WebCodecs encoders exist in recent versions of both; the code checks support before
-  offering the button and says so when it is missing.
-* Phones were not measured.
+  playback test was not done; Windows' own media parser, Chrome's `<video>` element and the library's decoder all read the files.
+* Only Chrome 157 on Windows was tested. Safari, Firefox and phones were not available; the page checks that the browser can
+  decode and encode before it offers to start and says so when it cannot, but that path was only exercised with fakes.
+* A hidden tab was measured only for the first spike (main thread: 17.2 s instead of 13.5 s); the shipped worker was not
+  measured hidden.
 * The ffmpeg.wasm run used Arial (a Latin font) because that is the one font that was needed to measure speed.
+* The 35 new interface strings in 15 languages are not reviewed by native speakers.

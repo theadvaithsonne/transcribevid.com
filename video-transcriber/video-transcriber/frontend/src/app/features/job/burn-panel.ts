@@ -174,6 +174,7 @@ export class BurnPanel {
     this.destroyRef.onDestroy(() => {
       this.destroyed = true;
       this.client.dispose();
+      this.bitmap()?.close();
     });
   }
 
