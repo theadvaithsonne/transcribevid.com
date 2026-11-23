@@ -541,6 +541,58 @@ export const TOOL_PAGE_ENTRIES: readonly ToolPageLink[] = [
         'Convert Japanese audio and video to text (文字起こし) for free. Nothing is uploaded, no login, no limit. Timestamps, and TXT, SRT, VTT or PDF downloads.',
     },
   },
+  {
+    path: '/italian-audio-to-text',
+    group: 'language',
+    preset: { language: 'it' },
+    label: 'Italian audio to text',
+    title: 'Italian Audio to Text: Free, No Login',
+    description:
+      'Convert Italian audio and video to text (da audio a testo) for free, with accents, apostrophes and timestamps. No login. Download TXT, SRT, VTT or PDF.',
+    browser: {
+      description:
+        'Convert Italian audio and video to text (da audio a testo) for free. Nothing is uploaded, no login, no limit. Timestamps, and TXT, SRT, VTT or PDF downloads.',
+    },
+  },
+  {
+    path: '/korean-audio-to-text',
+    group: 'language',
+    preset: { language: 'ko' },
+    label: 'Korean audio to text',
+    title: 'Korean Audio to Text: Free, No Login',
+    description:
+      'Convert Korean audio and video to text (음성 텍스트 변환) for free, in Hangul with timestamps and no login. Download TXT, SRT, VTT or PDF subtitles and transcripts.',
+    browser: {
+      description:
+        'Convert Korean audio and video to text (음성 텍스트 변환) for free. Nothing is uploaded, no login, no limit. Timestamps, and TXT, SRT, VTT or PDF downloads.',
+    },
+  },
+  {
+    path: '/thai-audio-to-text',
+    group: 'language',
+    preset: { language: 'th' },
+    label: 'Thai audio to text',
+    title: 'Thai Audio to Text: Free, No Login',
+    description:
+      'Convert Thai audio and video to text (แปลงเสียงเป็นข้อความ) for free, with tone marks and timestamps, no login. Download TXT, SRT, VTT or PDF transcripts.',
+    browser: {
+      description:
+        'Convert Thai audio and video to text (แปลงเสียงเป็นข้อความ) for free. Nothing is uploaded, no login, no limit. Timestamps, and TXT, SRT, VTT or PDF downloads.',
+    },
+  },
+  {
+    path: '/vietnamese-audio-to-text',
+    group: 'language',
+    preset: { language: 'vi' },
+    label: 'Vietnamese audio to text',
+    title: 'Vietnamese Audio to Text: Free, No Login',
+    description:
+      'Convert Vietnamese audio and video to text (chuyển giọng nói thành văn bản) for free, with every tone mark. No login. Download TXT, SRT, VTT or PDF.',
+    browser: {
+      description:
+        'Convert Vietnamese audio and video to text (chuyển giọng nói thành văn bản) for free. Nothing is uploaded, no login. Timestamps, and TXT, SRT, VTT or PDF files.',
+    },
+  },
   // ---------------------------------------------------------------- alternatives
   {
     path: '/turboscribe-alternative',

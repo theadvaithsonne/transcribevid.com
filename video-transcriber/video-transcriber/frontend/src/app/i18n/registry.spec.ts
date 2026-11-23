@@ -31,6 +31,7 @@ describe('the published languages (generated registry)', () => {
       for (const p of [
         '/hindi-audio-to-text', '/hinglish-transcription', '/spanish-audio-to-text', '/portuguese-audio-to-text', '/french-audio-to-text', '/german-audio-to-text',
         '/arabic-audio-to-text', '/urdu-audio-to-text', '/bengali-audio-to-text', '/indonesian-audio-to-text', '/turkish-audio-to-text', '/japanese-audio-to-text',
+        '/italian-audio-to-text', '/korean-audio-to-text', '/thai-audio-to-text', '/vietnamese-audio-to-text',
       ]) {
         expect(pages, `${l} ${p}`).not.toContain(p);
       }

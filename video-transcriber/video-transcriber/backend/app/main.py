@@ -65,7 +65,7 @@ APP_PAGES = (
     "youtube-subtitle-generator", "hindi-audio-to-text", "hinglish-transcription",
     "translate-audio-to-english", "spanish-audio-to-text", "portuguese-audio-to-text",
     "french-audio-to-text", "german-audio-to-text", "arabic-audio-to-text", "urdu-audio-to-text",
-    "bengali-audio-to-text", "indonesian-audio-to-text", "turkish-audio-to-text", "japanese-audio-to-text",
+    "bengali-audio-to-text", "indonesian-audio-to-text", "turkish-audio-to-text", "japanese-audio-to-text", "italian-audio-to-text", "korean-audio-to-text", "thai-audio-to-text", "vietnamese-audio-to-text",
     "translate-hindi-audio-to-english", "subtitle-generator-for-reels", "whatsapp-voice-note-to-text",
     "podcast-to-text", "private-transcription", "turboscribe-alternative", "otter-ai-alternative",
     "speech-to-text", "whisper-online", "avi-to-text", "mkv-to-text", "flac-to-text", "ogg-to-text", "call-recording-to-text", "research-interview-transcription", "transcribe-video-to-text", "notta-alternative",

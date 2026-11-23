@@ -36,7 +36,7 @@ minutes or need an upload).
 65 English addresses (the six newest are the Arabic, Urdu, Bengali, Indonesian, Turkish and Japanese language pages, English only), and the same pages in 15 languages (34 each: the home page, the six information pages, the two lists, 19 tool
 pages and the 6 guides; 22 tool pages exist in English only: the six "by language" pages, because a Spanish page about Spanish would only
 repeat the generic page, and the three alternatives pages and fourteen more, and the comparison and safety guides, that have not been translated yet): 569
-addresses in all (575 on 10 November 2026), all in `sitemap.xml`. A file dropped on a language page opens the uploader with that language already
+addresses in all (579 on 23 November 2026), all in `sitemap.xml`. A file dropped on a language page opens the uploader with that language already
 chosen (Hindi, Hinglish, Spanish, ...), so those pages are tools, not only text.
 
 ---

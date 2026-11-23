@@ -871,10 +871,20 @@
       "description": "Transcribe research, journalism or job interviews for free. No login, a timestamp on every line, marks on unsure words, and editing before you download.",
       "label": "Interview transcription"
     },
+    "/italian-audio-to-text": {
+      "title": "Italian Audio to Text: Free, No Login",
+      "description": "Convert Italian audio and video to text (da audio a testo) for free, with accents, apostrophes and timestamps. No login. Download TXT, SRT, VTT or PDF.",
+      "label": "Italian audio to text"
+    },
     "/japanese-audio-to-text": {
       "title": "Japanese Audio to Text: Free, No Login",
       "description": "Convert Japanese audio and video to text (文字起こし) for free: kanji, kana and timestamps, no login. Download TXT, SRT, VTT or PDF subtitles and transcripts.",
       "label": "Japanese audio to text"
+    },
+    "/korean-audio-to-text": {
+      "title": "Korean Audio to Text: Free, No Login",
+      "description": "Convert Korean audio and video to text (음성 텍스트 변환) for free, in Hangul with timestamps and no login. Download TXT, SRT, VTT or PDF subtitles and transcripts.",
+      "label": "Korean audio to text"
     },
     "/lecture-to-text": {
       "title": "Lecture to Text: Free Lecture Transcription",
@@ -979,6 +989,11 @@
       "title": "Terms of use",
       "description": "The rules for using TranscribeVid: the free service, your content, acceptable use, file limits, no warranty on transcript accuracy, and liability."
     },
+    "/thai-audio-to-text": {
+      "title": "Thai Audio to Text: Free, No Login",
+      "description": "Convert Thai audio and video to text (แปลงเสียงเป็นข้อความ) for free, with tone marks and timestamps, no login. Download TXT, SRT, VTT or PDF transcripts.",
+      "label": "Thai audio to text"
+    },
     "/tools": {
       "title": "All free tools",
       "description": "Every free video and audio to text tool in one list: by file type, by use, subtitle files and languages. No login, no daily limit, 50+ languages."
@@ -1017,6 +1032,11 @@
       "title": "Free Video to Text Converter, No Login",
       "description": "Convert video to text for free. Get an accurate, timestamped transcript in 50+ languages. No login, no daily limit. Download SRT, VTT, TXT or PDF.",
       "label": "Video to text"
+    },
+    "/vietnamese-audio-to-text": {
+      "title": "Vietnamese Audio to Text: Free, No Login",
+      "description": "Convert Vietnamese audio and video to text (chuyển giọng nói thành văn bản) for free, with every tone mark. No login. Download TXT, SRT, VTT or PDF.",
+      "label": "Vietnamese audio to text"
     },
     "/voice-recording-to-text": {
       "title": "Voice Recording to Text: Free Transcriber",

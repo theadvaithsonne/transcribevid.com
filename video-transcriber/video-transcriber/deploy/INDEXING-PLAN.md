@@ -152,3 +152,10 @@ The new pages, then the three pages whose titles changed (request each of those 
 - [ ] https://transcribevid.com/turkish-audio-to-text
 - [ ] https://transcribevid.com/japanese-audio-to-text
 - [ ] https://transcribevid.com/bengali-audio-to-text
+
+## Added 23 November 2026: four more language pages (request after they are live)
+
+- [ ] https://transcribevid.com/italian-audio-to-text
+- [ ] https://transcribevid.com/korean-audio-to-text
+- [ ] https://transcribevid.com/thai-audio-to-text
+- [ ] https://transcribevid.com/vietnamese-audio-to-text
