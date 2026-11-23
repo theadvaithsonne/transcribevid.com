@@ -9,6 +9,7 @@
 import type { JobOptions, Stats } from '../../core/models';
 import { pyJsonDumps, pyLen, pyStr } from '../post/py';
 import { buildCues, type CueOptions, type CueSegment, SENTENCE_END } from './cues';
+import { isParagraphSegment } from './tidy';
 import { fmtTs } from './timestamps';
 
 /** formats.py:15-23 `EXPORT_FORMATS`: format -> [MIME type, file extension] */
@@ -70,7 +71,8 @@ export function toTxt(segments: readonly ExportSegment[], timestamps = true): st
 
 /**
  * formats.py:138-152 `paragraphs`: a new paragraph after a pause of more than 1.6 s, or at a sentence end once the
- * paragraph has 600 characters. The same grouping drives Markdown and the PDF.
+ * paragraph has 600 characters. The same grouping drives Markdown and the PDF. A line that tidy.ts already joined into a
+ * paragraph is a paragraph of its own (the visitor chose "Readable paragraphs"): it is never joined to its neighbours.
  */
 export function paragraphs<S extends ExportSegment>(
   segments: readonly S[],
@@ -84,7 +86,9 @@ export function paragraphs<S extends ExportSegment>(
   for (const s of segments) {
     if (
       cur.length &&
-      ((lastEnd !== null && s.start - lastEnd > pause) ||
+      (isParagraphSegment(s) ||
+        isParagraphSegment(cur[cur.length - 1]) ||
+        (lastEnd !== null && s.start - lastEnd > pause) ||
         (size >= maxChars && SENTENCE_END.test(cur[cur.length - 1].text)))
     ) {
       paras.push(cur);
