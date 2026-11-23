@@ -12,10 +12,13 @@ import { LogService } from '../../core/log.service';
 import { ExportFormat, Job, JobSummary, Segment, SegmentEdit } from '../../core/models';
 import { SessionService } from '../../core/session.service';
 import { SiteService } from '../../core/site.service';
+import { TidyService } from '../../core/tidy.service';
 import { TitleService } from '../../core/title.service';
 import { ToastService } from '../../core/toast.service';
 import { printTranscript } from '../../core/transport/print-view';
+import { tidyFile, tidyText } from '../../core/transport/tidy-export';
 import { canWriteJobPdf } from '../../engine/export/pdf';
+import { tidyLanguage } from '../../engine/export/tidy';
 import { TRANSPORT } from '../../core/transport/token';
 import type { Transport } from '../../core/transport/transport';
 import { I18nService } from '../../i18n/i18n.service';
@@ -119,6 +122,8 @@ export class JobPage {
   private i18n = inject(I18nService);
   store = inject(JobsStore);
   site = inject(SiteService);
+  /** the "tidy text" switches (the transcript list shows the tidy text, downloads and Copy text use it) */
+  tidy = inject(TidyService);
 
   job = signal<Job | null>(null);
   notFound = signal(false);
@@ -207,6 +212,12 @@ export class JobPage {
     this.rerunModel = (list.find((m) => !m.reason) ?? list[0])?.id ?? 'small';
   }
   conversionWarning = computed(() => this.job()?.segments.find((s) => s.conversion_warning)?.conversion_warning ?? '');
+
+  /** The language the text is written in (English after a translation), which decides the filler sounds that are removed. */
+  tidyLang = computed(() => {
+    const j = this.job();
+    return j ? tidyLanguage(j) : null;
+  });
 
   /** The segment under the playhead. The clock ticks several times a second; this only changes when the line does. */
   activeSeg = computed(() => findActiveId(this.job()?.segments ?? [], this.time()));
@@ -818,6 +829,10 @@ export class JobPage {
     // a double click on the same format downloads it once
     if (this.lastExport.fmt === fmt && Date.now() - this.lastExport.at < 1500) return;
     this.lastExport = { fmt, at: Date.now() };
+    if (this.tidy.active()) {
+      this.downloadTidy(j, e, fmt);
+      return;
+    }
     const extra: Record<string, number> = fmt === 'srt' || fmt === 'vtt' ? { max_chars: this.subtitleChars } : {};
     if (fmt === 'pdf' && this.api.kind === 'browser' && !canWriteJobPdf(j)) {
       // letters the standard PDF fonts cannot draw (Hindi, Chinese, Arabic, ...): the print dialog makes it ("Save as PDF")
@@ -842,6 +857,30 @@ export class JobPage {
     });
   }
 
+  /**
+   * A download with the tidy text (core/transport/tidy-export.ts). It is made here from the transcript on screen, in both
+   * editions, so the file matches what the visitor sees; the stored transcript is not changed.
+   */
+  private downloadTidy(j: Job, e: { label: string; ext: string }, fmt: ExportFormat) {
+    this.exporting.set(fmt);
+    try {
+      const file = tidyFile(j, fmt, { fillers: this.tidy.fillers(), paragraphs: this.tidy.paragraphs() }, this.subtitleChars);
+      if ('print' in file) {
+        printTranscript(file.print);
+        this.log.info('Export printed: pdf (tidy text)', { id: j.id });
+        this.toast.info(this.i18n.t('Choose "Save as PDF" in the print dialog.'), this.i18n.t('Print to PDF'));
+      } else {
+        saveFile(file.blob, file.filename ?? `${j.title}.${e.ext}`);
+        this.log.info(`Export downloaded: ${fmt} (tidy text)`, { id: j.id });
+        this.toast.success(this.i18n.t('{label}. Look for it in your downloads.', { label: this.i18n.t(e.label) }), this.i18n.t('Download started'));
+      }
+    } catch {
+      this.toast.error(this.i18n.t('Could not prepare the file. Please try again.'), this.i18n.t('Download failed'));
+    } finally {
+      this.exporting.set(null);
+    }
+  }
+
   /** The server's reason from an error whose body came back as a Blob (a file request). */
   private async blobErrorDetail(err: HttpErrorResponse, fallback: string): Promise<string> {
     let body: unknown = err?.error;
@@ -860,7 +899,9 @@ export class JobPage {
     const j = this.job();
     if (!j || this.copying()) return;
     this.copying.set(true);
-    const text = firstValueFrom(this.api.exportText(j.id, 'txt'));
+    const text = this.tidy.active()
+      ? Promise.resolve().then(() => tidyText(j, { fillers: this.tidy.fillers(), paragraphs: this.tidy.paragraphs() }))
+      : firstValueFrom(this.api.exportText(j.id, 'txt'));
     text.catch(() => {}); // handled below; never an "unhandled rejection"
     try {
       const done = await this.writeClipboard(text);

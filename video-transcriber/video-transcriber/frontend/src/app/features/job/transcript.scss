@@ -79,6 +79,23 @@
   font-variant-numeric: tabular-nums;
 }
 
+/* tidy text: two more switches next to "Underline unsure words", and one quiet line that says what they do */
+.tidy {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 24px;
+}
+.tidy-note {
+  flex: 1 0 100%;
+  margin: 0;
+  font-size: var(--fs-sm);
+  line-height: 1.5;
+  color: var(--muted);
+  span + span {
+    margin-inline-start: 0.5em;
+  }
+}
+
 /* the switch: a plain track, its words, and On / Off, so it never depends on colour alone */
 .switch {
   position: relative;

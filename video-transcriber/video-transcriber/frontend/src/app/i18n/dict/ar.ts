@@ -408,6 +408,8 @@ const dict: Record<string, string> = {
   'File skipped': 'تم تخطّي الملف',
   'Files and transcripts exist only for your session. Export what you need before you leave. The only thing we keep is one anonymous running total of how many files have been transcribed on the site (a single number, shown in the page header); it is not linked to you, your files or your session. Details are in the [Privacy policy](/privacy).':
     'توجد الملفات والتفريغات خلال جلستك فقط. صدّر ما تحتاجه قبل المغادرة. الشيء الوحيد الذي نحتفظ به هو عدّاد إجمالي مجهول واحد لعدد الملفات التي فُرّغت على الموقع (رقم واحد يظهر في ترويسة الصفحة)؛ وهو غير مرتبط بك ولا بملفاتك ولا بجلستك. التفاصيل في [سياسة الخصوصية](/privacy).',
+  'Filler sounds are not removed for this language yet. The text stays as it is.':
+    'لا تُزال أصوات التردد لهذه اللغة بعد. يبقى النص كما هو.',
   'Find it automatically': 'اكتشاف تلقائي',
   'first time only, also downloads the {size} MB word-timing model':
     'في المرة الأولى فقط، يُنزَّل أيضًا نموذج توقيت الكلمات ({size} MB)',
@@ -445,6 +447,8 @@ const dict: Record<string, string> = {
   'Have a question, found a bug or want to suggest a feature? Write to {email}. Every message is read by the person who builds {brand}, and you will usually get an answer within a few working days.':
     'هل لديك سؤال أو عثرت على خلل أو تريد اقتراح ميزة؟ راسلنا على {email}. تُقرأ كل رسالة من الشخص الذي يبني {brand}، وستحصل عادةً على رد خلال بضعة أيام عمل.',
   'Helps spell uncommon words correctly.': 'يساعد على كتابة الكلمات غير الشائعة بشكل صحيح.',
+  'Hides sounds like um and uh, in English, German, French, Spanish, Portuguese and Italian.':
+    'يُخفي أصواتًا مثل «um» و«uh» في الإنجليزية والألمانية والفرنسية والإسبانية والبرتغالية والإيطالية.',
   'High accuracy': 'دقة عالية',
   'High accuracy (Large v3 Turbo) was not trained to translate and may give you the original language. For translation choose Standard or Best accuracy.':
     '«دقة عالية» (Large v3 Turbo) لم يُدرَّب على الترجمة وقد يعطيك اللغة الأصلية. للترجمة اختر «القياسي» أو «أعلى دقة».',
@@ -488,6 +492,8 @@ const dict: Record<string, string> = {
   'Its data was deleted, including this transcript. Transcripts are only kept for the session that created them.':
     'حُذفت بياناتها، بما في ذلك هذا التفريغ. تُحفظ التفريغات فقط خلال الجلسة التي أنشأتها.',
   'Job not found': 'لم يُعثر على المهمة',
+  'Joins the short lines into paragraphs. A new paragraph starts after a pause or about five sentences.':
+    'يدمج الأسطر القصيرة في فقرات. تبدأ فقرة جديدة بعد توقف أو بعد نحو خمس جمل.',
   'JSON (.json)': 'JSON (.json)',
   'just now': 'الآن',
   'Just the words, in paragraphs': 'الكلمات فقط، في فقرات',
@@ -632,6 +638,7 @@ const dict: Record<string, string> = {
   'Read the transcript with timestamps, see which words the model was unsure of, and correct them in place.':
     'اقرأ التفريغ مع الطوابع الزمنية، واطّلع على الكلمات التي لم يكن النموذج متأكدًا منها، وصحّحها في مكانها.',
   'Read, edit, download': 'اقرأ وعدّل ونزّل',
+  'Readable paragraphs': 'فقرات سهلة القراءة',
   Ready: 'جاهز',
   'Ready to print or share': 'جاهز للطباعة أو المشاركة',
   'Ready to try it? [See all free tools](/tools) or [transcribe a file now](/).':
@@ -647,6 +654,7 @@ const dict: Record<string, string> = {
   'Related reading': 'قراءات ذات صلة',
   Remove: 'إزالة',
   'Remove {name}': 'إزالة {name}',
+  'Remove filler sounds': 'إزالة أصوات التردد',
   'Removes it for good': 'يُزيله نهائيًا',
   Rename: 'إعادة التسمية',
   Renamed: 'تمت إعادة التسمية',
@@ -809,6 +817,11 @@ const dict: Record<string, string> = {
     'ثقة النموذج في هذا التفريغ منخفضة. استمع إلى التسجيل وتحقق من اللغة المنطوقة قبل استخدام النص.',
   'This will take {wait} on this device (estimate). Keep the tab open until it finishes.':
     'سيستغرق هذا {wait} على هذا الجهاز (تقدير). أبقِ التبويب مفتوحًا حتى ينتهي.',
+  'Tidy text': 'تنظيف النص',
+  'Tidy text changes only what you see and download. Your saved transcript is not changed.':
+    'تنظيف النص يغيّر فقط ما تراه وما تنزّله. لا يتغير تفريغك النصي المحفوظ.',
+  'Tidy text choices apply to downloads and Copy text. Subtitle files only lose the filler sounds.':
+    'تنطبق هذه الخيارات على التنزيلات و«نسخ النص». ملفات الترجمات تفقد أصوات التردد فقط.',
   Timestamps: 'الطوابع الزمنية',
   'Tips for the best results': 'نصائح للحصول على أفضل النتائج',
   'Tips for the best transcript': 'نصائح للحصول على أفضل تفريغ',
@@ -858,6 +871,7 @@ const dict: Record<string, string> = {
   'The download stalled.': 'تعثّر التنزيل.',
   'Time so far {time}': 'الوقت حتى الآن {time}',
   'Translated to English': 'مترجَم إلى الإنجليزية',
+  'Turn off Readable paragraphs to edit a line.': 'أوقف «فقرات سهلة القراءة» لتعديل سطر.',
   'Waiting for the internet connection…': 'بانتظار الاتصال بالإنترنت…',
   'Word document (.docx)': 'مستند Word (.docx)',
   'Transcribed in {time}': 'تم التفريغ خلال {time}',

@@ -63,6 +63,7 @@
                       <option [ngValue]="56">{{ 'Long (56 letters)' | t }}</option>
                     </select>
                   </label>
+                  @if (tidy.active()) { <p class="menu-note">{{ 'Tidy text choices apply to downloads and Copy text. Subtitle files only lose the filler sounds.' | t }}</p> }
                   <button type="button" class="btn menu-close" (click)="closeMenu()">{{ 'Close' | t }}</button>
                 </div>
               }
@@ -210,7 +211,7 @@
           </div>
         }
         <section class="card tcard" [attr.aria-label]="'Transcript' | t">
-          <app-transcript [segments]="j.segments" [activeSegment]="activeSeg()" [live]="active()" [hasMedia]="hasMedia()" [playing]="playing()" (seek)="seek($event)" (save)="save($event)" />
+          <app-transcript [segments]="j.segments" [language]="tidyLang()" [activeSegment]="activeSeg()" [live]="active()" [hasMedia]="hasMedia()" [playing]="playing()" (seek)="seek($event)" (save)="save($event)" />
         </section>
       </div>
     }

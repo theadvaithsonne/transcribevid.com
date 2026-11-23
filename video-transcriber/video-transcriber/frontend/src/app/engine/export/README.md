@@ -50,6 +50,36 @@ copy and paste still need a check in a real viewer (EN-089). The self-hosted ser
 The Word file is offered by the job page only when `SiteService.inBrowser()`. Specs: `docx.spec.ts` (with its own ZIP
 reader), `pdf.spec.ts` (with its own xref / stream reader), `core/transport/print-view.spec.ts`.
 
+## Tidy text (`tidy.ts`)
+
+Two optional clean-ups the visitor switches on, next to "Underline unsure words" on the transcript page (both off at first,
+remembered for the session in `sessionStorage` key `vt-tidy`, `core/tidy.service.ts`). They never change the stored transcript:
+the list shows a tidy copy, the pencil edits the stored line, Replace works on the stored lines, "unsure" underlines are kept on
+the words that are left. A transcript that is still being made is shown as it arrives (no tidy copy, no switches).
+
+* **Remove filler sounds.** Only sounds that cannot be a word of the language, per language of the transcript (English after a
+  translation to English): en `um uh uhm erm er hm(m)`, de `äh ähm öhm ehm hm`, fr `euh heu hum hm`, es `eh em hm`,
+  pt `hum hm ãh`, it `ehm ehh uhm hm`; letters may repeat ("ummm"). A sound is a whole word: "umbrella", "Ummah", "error",
+  "her", "ahead" stay, and so do answers joined by a hyphen ("Uh-huh", "Mm-hmm", "Uh-oh") or written as two sounds ("uh huh",
+  "um hmm"). A line that is only "Hmm." / "Hum?" is an answer and stays; in the middle of a sentence the same sound goes. "ER",
+  "UM" (acronyms), "Er" with no comma after it (a name, the element) and Spanish "¿Eh?" / "¡Eh!" stay. After a removal the next
+  word gets a capital letter when the sound started a sentence (a capitalised sound, or a sentence end before it); no doubled
+  space, no space before a comma, no orphan comma (", um." becomes "."); a line left with no letter or digit is dropped with
+  its time. The words of a cleaned line are cleaned the same way, so their timing and the "unsure" marks stay (a line whose
+  words do not add up to its text loses its word timing). Every other language (Hindi, Chinese, Japanese, Thai, Arabic, ...) is
+  left exactly as it is, and the page says so.
+* **Readable paragraphs.** Lines join into a paragraph; a new one starts after a pause of at least 1.5 s between the stored
+  lines (measured over the stored lines, so dropping an "Um." line makes no break) or after about five sentences, always at the
+  end of a line that ends a sentence. Thai, Chinese, Japanese (and Lao, Khmer, Cantonese): the pause only. A paragraph has the id,
+  start and time of its first line; its confidence is the lowest of its lines. A paragraph of several lines has no pencil.
+* **Downloads.** Made in the browser from the transcript on screen, in both editions (`core/transport/tidy-export.ts`), only
+  while a switch is on; with both off nothing changes (the transport still makes the file). Text with times, plain text,
+  Markdown, JSON (its `stats` worked out again), PDF and Word use the tidy lines, and so does Copy text. SRT and VTT only lose
+  the filler sounds (their words keep their timing; a cue that becomes empty is not written) and cues are never merged. A PDF
+  the standard fonts cannot draw opens the print dialog with the tidy text, as before.
+* `paragraphs()` in `formats.ts` treats a tidy paragraph as a paragraph of its own (`isParagraphSegment`); for any other segment
+  it is unchanged, so the goldens still match.
+
 ## Regenerating the goldens
 
 ```

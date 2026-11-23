@@ -5,3 +5,4 @@ export * from './document';
 export * from './docx';
 export * from './pdf';
 export * from './zip';
+export * from './tidy';

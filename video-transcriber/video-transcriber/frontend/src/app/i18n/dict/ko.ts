@@ -411,6 +411,8 @@ const dict: Record<string, string> = {
   'File skipped': '파일을 건너뜀',
   'Files and transcripts exist only for your session. Export what you need before you leave. The only thing we keep is one anonymous running total of how many files have been transcribed on the site (a single number, shown in the page header); it is not linked to you, your files or your session. Details are in the [Privacy policy](/privacy).':
     '파일과 변환 텍스트는 세션 동안에만 존재합니다. 떠나기 전에 필요한 것을 내보내세요. 당사가 보관하는 것은 사이트에서 변환된 파일 수의 익명 누적 합계 하나뿐입니다(페이지 상단에 표시되는 숫자 하나). 이 숫자는 이용자, 파일, 세션과 연결되어 있지 않습니다. 자세한 내용은 [개인정보 처리방침](/privacy)에 있습니다.',
+  'Filler sounds are not removed for this language yet. The text stays as it is.':
+    '이 언어에서는 아직 군더더기 소리를 제거하지 않습니다. 텍스트는 그대로 유지됩니다.',
   'Find it automatically': '자동으로 찾기',
   'first time only, also downloads the {size} MB word-timing model':
     '처음 한 번만, {size}MB 크기의 단어별 타이밍 모델도 다운로드합니다',
@@ -448,6 +450,8 @@ const dict: Record<string, string> = {
   'Have a question, found a bug or want to suggest a feature? Write to {email}. Every message is read by the person who builds {brand}, and you will usually get an answer within a few working days.':
     '질문이 있거나 버그를 발견했거나 기능을 제안하고 싶으신가요? 메시지 보낼 곳: {email}. 모든 메시지는 {brand}를 만드는 사람이 직접 읽으며, 보통 영업일 기준 며칠 안에 답변을 받으실 수 있습니다.',
   'Helps spell uncommon words correctly.': '흔하지 않은 단어를 올바르게 표기하는 데 도움이 됩니다.',
+  'Hides sounds like um and uh, in English, German, French, Spanish, Portuguese and Italian.':
+    '영어, 독일어, 프랑스어, 스페인어, 포르투갈어, 이탈리아어에서 “um”, “uh” 같은 소리를 숨깁니다.',
   'High accuracy': '높은 정확도',
   'High accuracy (Large v3 Turbo) was not trained to translate and may give you the original language. For translation choose Standard or Best accuracy.':
     '높은 정확도(Large v3 Turbo)는 번역용으로 학습되지 않아 원래 언어로 결과가 나올 수 있습니다. 번역에는 ‘표준’ 또는 ‘최고 정확도’를 선택하세요.',
@@ -491,6 +495,8 @@ const dict: Record<string, string> = {
   'Its data was deleted, including this transcript. Transcripts are only kept for the session that created them.':
     '이 변환 텍스트를 포함한 데이터가 삭제되었습니다. 변환 텍스트는 만든 세션 동안에만 보관됩니다.',
   'Job not found': '작업을 찾을 수 없음',
+  'Joins the short lines into paragraphs. A new paragraph starts after a pause or about five sentences.':
+    '짧은 줄을 문단으로 합칩니다. 잠시 멈추거나 약 다섯 문장이 지나면 새 문단이 시작됩니다.',
   'JSON (.json)': 'JSON (.json)',
   'just now': '방금',
   'Just the words, in paragraphs': '단락으로 나눈 텍스트만',
@@ -638,6 +644,7 @@ const dict: Record<string, string> = {
   'Read the transcript with timestamps, see which words the model was unsure of, and correct them in place.':
     '타임스탬프와 함께 변환 텍스트를 읽고, 모델이 확신하지 못한 단어를 확인한 다음 그 자리에서 고치세요.',
   'Read, edit, download': '읽고, 편집하고, 다운로드',
+  'Readable paragraphs': '읽기 쉬운 문단',
   Ready: '준비됨',
   'Ready to print or share': '인쇄하거나 공유할 준비 완료',
   'Ready to try it? [See all free tools](/tools) or [transcribe a file now](/).':
@@ -653,6 +660,7 @@ const dict: Record<string, string> = {
   'Related reading': '관련 글',
   Remove: '제거',
   'Remove {name}': '{name} 제거',
+  'Remove filler sounds': '군더더기 소리 제거',
   'Removes it for good': '영구적으로 삭제됩니다',
   Rename: '이름 바꾸기',
   Renamed: '이름 변경됨',
@@ -814,6 +822,11 @@ const dict: Record<string, string> = {
     '이 변환 텍스트는 모델 신뢰도가 낮습니다. 텍스트를 사용하기 전에 녹음을 듣고 말하는 언어를 확인하세요.',
   'This will take {wait} on this device (estimate). Keep the tab open until it finishes.':
     '이 기기에서 걸리는 시간은 {wait}입니다(예상). 끝날 때까지 탭을 열어 두세요.',
+  'Tidy text': '텍스트 정리',
+  'Tidy text changes only what you see and download. Your saved transcript is not changed.':
+    '텍스트 정리는 화면에 보이는 내용과 다운로드에만 적용됩니다. 저장된 변환 텍스트는 바뀌지 않습니다.',
+  'Tidy text choices apply to downloads and Copy text. Subtitle files only lose the filler sounds.':
+    '이 선택은 다운로드와 “텍스트 복사”에 적용됩니다. 자막 파일에서는 군더더기 소리만 빠집니다.',
   Timestamps: '타임스탬프',
   'Tips for the best results': '최상의 결과를 위한 팁',
   'Tips for the best transcript': '최고의 변환 텍스트를 위한 팁',
@@ -863,6 +876,7 @@ const dict: Record<string, string> = {
   'The download stalled.': '다운로드가 멈췄습니다.',
   'Time so far {time}': '경과 시간 {time}',
   'Translated to English': '영어로 번역됨',
+  'Turn off Readable paragraphs to edit a line.': '줄을 편집하려면 “읽기 쉬운 문단”을 끄세요.',
   'Waiting for the internet connection…': '인터넷 연결을 기다리는 중…',
   'Word document (.docx)': 'Word 문서(.docx)',
   'Transcribed in {time}': '변환 소요 시간: {time}',

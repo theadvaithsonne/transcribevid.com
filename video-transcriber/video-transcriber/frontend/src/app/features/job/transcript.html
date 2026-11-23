@@ -15,6 +15,8 @@
         @if (matches().length) {
           <button type="button" class="btn small icon ghost" (click)="step(-1)" [attr.aria-label]="'Previous match' | t" [attr.title]="'Previous match' | t">↑</button>
           <button type="button" class="btn small icon ghost" (click)="step(1)" [attr.aria-label]="'Next match' | t" [attr.title]="'Next match' | t">↓</button>
+        }
+        @if (replaceCount()) {
           <button type="button" class="btn small ghost" (click)="showReplace.set(!showReplace())" [attr.aria-expanded]="showReplace()">{{ 'Replace…' | t }}</button>
         }
       }
@@ -25,15 +27,37 @@
       <span>{{ 'Underline unsure words' | t }}</span>
       <span class="onoff" aria-hidden="true">{{ uncertain() ? ('On' | t) : ('Off' | t) }}</span>
     </label>
+    <!-- Tidy text: shows (and downloads) the text without "um" and "uh", and with the short lines joined into paragraphs. The stored transcript is never changed. -->
+    <div class="tidy" role="group" [attr.aria-label]="'Tidy text' | t">
+      <label class="switch" [attr.title]="'Hides sounds like um and uh, in English, German, French, Spanish, Portuguese and Italian.' | t">
+        <input type="checkbox" role="switch" [checked]="fillers()" (change)="setTidy('fillers', $any($event.target).checked)" aria-describedby="tidy-fillers-desc" />
+        <span class="track" aria-hidden="true"></span>
+        <span>{{ 'Remove filler sounds' | t }}</span>
+        <span class="onoff" aria-hidden="true">{{ fillers() ? ('On' | t) : ('Off' | t) }}</span>
+      </label>
+      <label class="switch" [attr.title]="'Joins the short lines into paragraphs. A new paragraph starts after a pause or about five sentences.' | t">
+        <input type="checkbox" role="switch" [checked]="paragraphs()" (change)="setTidy('paragraphs', $any($event.target).checked)" aria-describedby="tidy-paragraphs-desc" />
+        <span class="track" aria-hidden="true"></span>
+        <span>{{ 'Readable paragraphs' | t }}</span>
+        <span class="onoff" aria-hidden="true">{{ paragraphs() ? ('On' | t) : ('Off' | t) }}</span>
+      </label>
+    </div>
+    <span id="tidy-fillers-desc" class="visually-hidden">{{ 'Hides sounds like um and uh, in English, German, French, Spanish, Portuguese and Italian.' | t }}</span>
+    <span id="tidy-paragraphs-desc" class="visually-hidden">{{ 'Joins the short lines into paragraphs. A new paragraph starts after a pause or about five sentences.' | t }}</span>
+    <p class="tidy-note" aria-live="polite">
+      <span>{{ 'Tidy text changes only what you see and download. Your saved transcript is not changed.' | t }}</span>
+      @if (noFillerList()) { <span>{{ 'Filler sounds are not removed for this language yet. The text stays as it is.' | t }}</span> }
+      @if (paragraphs()) { <span>{{ 'Turn off Readable paragraphs to edit a line.' | t }}</span> }
+    </p>
   } @else {
     <p class="live-note"><span class="pulse" aria-hidden="true"></span> {{ 'Live: the text appears here as it is recognised' | t }}</p>
   }
 </div>
 }
-@if (showReplace() && query() && matches().length) {
+@if (showReplace() && query() && replaceCount()) {
   <div class="replace">
     <input type="text" [attr.placeholder]="'Replace with…' | t" [attr.aria-label]="'Replace with' | t" [ngModel]="replacement()" (ngModelChange)="replacement.set($event)" (keydown.enter)="replaceAll()" />
-    <button type="button" class="btn primary" (click)="replaceAll()">{{ matches().length === 1 ? ('Replace in 1 line' | t) : ('Replace in {n} lines' | t: { n: matches().length }) }}</button>
+    <button type="button" class="btn primary" (click)="replaceAll()">{{ replaceCount() === 1 ? ('Replace in 1 line' | t) : ('Replace in {n} lines' | t: { n: replaceCount() }) }}</button>
   </div>
 }
 
@@ -59,7 +83,7 @@
             @if (row.flag) { <span class="flag" [title]="'Unsure: worth listening to again' | t">⚠</span> }
             @if (row.seg.edited) { <span class="flag ed" [title]="'Edited by you' | t">✎</span> }
           </div>
-          <button type="button" class="pencil" data-act="edit" [attr.aria-label]="'Edit this line' | t" [attr.title]="'Edit' | t"></button>
+          @if (row.editable) { <button type="button" class="pencil" data-act="edit" [attr.aria-label]="'Edit this line' | t" [attr.title]="'Edit' | t"></button> }
         </div>
       }
     </div>
