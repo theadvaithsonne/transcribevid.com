@@ -1,0 +1,152 @@
+<!doctype html>
+<meta charset="utf-8" />
+<title>burn e2e helpers</title>
+<script type="module">
+  // Helpers for scripts/burn-e2e.mjs, run inside Chrome: a test video made with the same library the site uses, and the
+  // measurements on a finished file (length, sound, caption pixels, picture against sound).
+  import { Output, Mp4OutputFormat, BufferTarget, CanvasSource, AudioBufferSource, Input, ALL_FORMATS, BlobSource, EncodedPacketSink, CanvasSink, AudioBufferSink } from '/vendor/mediabunny.mjs';
+
+  const open = (blob) => new Input({ source: new BlobSource(blob), formats: ALL_FORMATS });
+  const fnv = (u8) => { let h = 2166136261; for (let i = 0; i < u8.length; i++) { h ^= u8[i]; h = Math.imul(h, 16777619); } return h >>> 0; };
+  const put = (name, blob) => fetch('/save/' + name, { method: 'PUT', body: blob });
+  const get = async (url) => (await fetch(url)).blob();
+
+  /**
+   * A test video: moving colour, a running clock, and a white flash together with a 1 kHz beep at 2 s, 7 s, 12 s ... so that
+   * picture and sound can be compared. The sound is the repository's speech fixture, repeated. H.264 + AAC.
+   */
+  window.makeVideo = async ({ w, h, fps, seconds, name, sr = 48000, rotation = 0 }) => {
+    const speech = await (await fetch('/fx/passage-b-video.mp4')).arrayBuffer();
+    const src = await new AudioContext({ sampleRate: sr }).decodeAudioData(speech);
+    const off = new OfflineAudioContext(2, Math.ceil(sr * seconds), sr);
+    for (let t = 0; t < seconds; t += src.duration) { const s = off.createBufferSource(); s.buffer = src; const g = off.createGain(); g.gain.value = 0.5; s.connect(g).connect(off.destination); s.start(t); }
+    for (let t = 2; t < seconds; t += 5) { const o = off.createOscillator(); o.frequency.value = 1000; const g = off.createGain(); g.gain.value = 0.6; o.connect(g).connect(off.destination); o.start(t); o.stop(t + 0.2); }
+    const audio = await off.startRendering();
+    const output = new Output({ format: new Mp4OutputFormat(), target: new BufferTarget() });
+    const canvas = new OffscreenCanvas(w, h);
+    const ctx = canvas.getContext('2d');
+    const vs = new CanvasSource(canvas, { codec: 'avc', bitrate: Math.max(200000, Math.round(w * h * fps * 0.07)) });
+    const as = new AudioBufferSource({ codec: 'aac', bitrate: 128000 });
+    output.addVideoTrack(vs, { frameRate: fps, rotation });
+    output.addAudioTrack(as);
+    await output.start();
+    await as.add(audio);
+    as.close?.();
+    const n = Math.round(seconds * fps);
+    for (let i = 0; i < n; i++) {
+      const t = i / fps;
+      const flash = t >= 2 && ((t - 2) % 5) < 0.2;
+      ctx.fillStyle = flash ? '#fff' : `hsl(${(t * 20) % 360} 55% ${25 + 10 * Math.sin(t)}%)`;
+      ctx.fillRect(0, 0, w, h);
+      if (!flash) {
+        ctx.fillStyle = 'rgba(255,255,255,.35)'; ctx.fillRect((t * 90) % w, h * 0.2, w * 0.12, h * 0.3);
+        ctx.fillStyle = '#fff'; ctx.font = `${Math.round(h / 14)}px sans-serif`; ctx.textAlign = 'left'; ctx.textBaseline = 'top';
+        ctx.fillText(`t=${t.toFixed(2)}s`, 16, 16);
+      }
+      await vs.add(t, 1 / fps);
+    }
+    vs.close?.();
+    await output.finalize();
+    const blob = new Blob([output.target.buffer], { type: 'video/mp4' });
+    await put(name, blob);
+    return { name, bytes: blob.size };
+  };
+
+  /** Length, tracks and size of a finished file. */
+  window.info = async (url) => {
+    const blob = await get(url); const input = open(blob);
+    const vt = await input.getPrimaryVideoTrack(); const at = await input.getPrimaryAudioTrack();
+    const out = { bytes: blob.size, format: (await input.getFormat()).name, duration: await input.computeDuration(),
+      video: vt && { codec: await vt.getCodec(), w: await vt.getDisplayWidth(), h: await vt.getDisplayHeight(), fps: (await vt.computePacketStats(300)).averagePacketRate },
+      audio: at && { codec: await at.getCodec(), sr: await at.getSampleRate?.(), ch: await at.getNumberOfChannels?.() } };
+    input.dispose();
+    return out;
+  };
+
+  /** Are the sound packets of `outUrl` byte for byte those of `srcUrl`? */
+  window.audioSame = async (srcUrl, outUrl) => {
+    const read = async (url) => {
+      const input = open(await get(url)); const t = await input.getPrimaryAudioTrack();
+      if (!t) return null;
+      const arr = []; for await (const p of new EncodedPacketSink(t).packets()) arr.push([+p.timestamp.toFixed(5), fnv(p.data)]);
+      const codec = await t.getCodec(); input.dispose(); return { codec, arr };
+    };
+    const a = await read(srcUrl), b = await read(outUrl);
+    if (!a || !b) return { same: false, reason: 'a track is missing', src: !!a, out: !!b };
+    let same = a.arr.length === b.arr.length && a.codec === b.codec;
+    for (let i = 0; same && i < a.arr.length; i++) if (a.arr[i][0] !== b.arr[i][0] || a.arr[i][1] !== b.arr[i][1]) same = false;
+    return { same, packets: a.arr.length, outPackets: b.arr.length, codec: b.codec, srcCodec: a.codec };
+  };
+
+  /** When the white flashes and the 1 kHz beeps are (seconds). */
+  window.marks = async (url, fps = 30) => {
+    const input = open(await get(url)); const vt = await input.getPrimaryVideoTrack(); const at = await input.getPrimaryAudioTrack(); const dur = await input.computeDuration();
+    const flashes = [], beeps = [];
+    if (vt) {
+      const sink = new CanvasSink(vt, { width: 64, height: 36, fit: 'fill' });
+      let prev = false;
+      for await (const wc of sink.canvasesAtTimestamps(Array.from({ length: Math.floor(dur * fps) }, (_, i) => i / fps))) {
+        if (!wc) continue;
+        const d = wc.canvas.getContext('2d').getImageData(0, 0, 64, 36).data; let s = 0; for (let i = 0; i < d.length; i += 4) s += d[i] + d[i + 1] + d[i + 2];
+        const f = s / (d.length / 4) / 3 > 235; if (f && !prev) flashes.push(+wc.timestamp.toFixed(3)); prev = f;
+      }
+    }
+    if (at) {
+      let prev = false;
+      for await (const { buffer, timestamp } of new AudioBufferSink(at).buffers()) {
+        const x = buffer.getChannelData(0), sr = buffer.sampleRate, win = Math.round(sr * 0.01);
+        for (let o = 0; o + win <= x.length; o += win) {
+          const k = 2 * Math.cos((2 * Math.PI * 1000) / sr); let s1 = 0, s2 = 0, e = 1e-9;
+          for (let i = 0; i < win; i++) { const s0 = x[o + i] + k * s1 - s2; s2 = s1; s1 = s0; e += x[o + i] * x[o + i]; }
+          const p = s1 * s1 + s2 * s2 - k * s1 * s2;
+          const tone = p / ((e / 2) * win) > 0.5 && e / win > 0.02;
+          if (tone && !prev) beeps.push(+(timestamp + o / sr).toFixed(3)); prev = tone;
+        }
+      }
+    }
+    input.dispose();
+    return { duration: dur, flashes, beeps };
+  };
+
+  const frame = async (blob, t, width = 320) => {
+    const input = open(blob); const vt = await input.getPrimaryVideoTrack();
+    const sink = new CanvasSink(vt, { width, fit: 'fill' });
+    const w = await sink.getCanvas(t); const c = w.canvas; const d = c.getContext('2d').getImageData(0, 0, c.width, c.height);
+    input.dispose(); return d;
+  };
+
+  /** How much the output differs from the source in horizontal bands (fractions of the height) at time t: 0 means identical. */
+  window.bandDiff = async (srcUrl, outUrl, t, bands) => {
+    const [a, b] = [await frame(await get(srcUrl), t), await frame(await get(outUrl), t)];
+    const res = {};
+    for (const [name, [y0, y1]] of Object.entries(bands)) {
+      let s = 0, n = 0;
+      for (let y = Math.floor(a.height * y0); y < Math.floor(a.height * y1); y++) for (let x = 0; x < a.width; x++) { const i = (y * a.width + x) * 4; s += Math.abs(a.data[i] - b.data[i]) + Math.abs(a.data[i + 1] - b.data[i + 1]) + Math.abs(a.data[i + 2] - b.data[i + 2]); n += 3; }
+      res[name] = +(s / n).toFixed(2);
+    }
+    return res;
+  };
+
+  /** Loads the file in a <video> element: does it open, how long does it say it is, does it play forward. */
+  window.playCheck = async (url) => {
+    const v = document.createElement('video'); v.muted = true; v.preload = 'auto'; v.src = url;
+    await new Promise((res, rej) => { v.onloadedmetadata = res; v.onerror = () => rej(new Error('the video element could not open the file')); });
+    const out = { duration: v.duration, w: v.videoWidth, h: v.videoHeight };
+    await Promise.race([v.play(), new Promise((_, rej) => setTimeout(() => rej(new Error('the video element did not start playing')), 8000))]);
+    await new Promise((r) => setTimeout(r, 1200)); out.advanced = v.currentTime; v.pause();
+    return out;
+  };
+
+  /** A contact sheet (PNG saved under `name`) of the frames of a file at the given times, decoded by the library. */
+  window.sheet = async (url, name, times, cols = 2) => {
+    const blob = await get(url); const input = open(blob); const vt = await input.getPrimaryVideoTrack(); const sink = new CanvasSink(vt, {});
+    const cw = 640, ch = 360, rows = Math.ceil(times.length / cols);
+    const sheet = document.createElement('canvas'); sheet.width = cw * cols; sheet.height = ch * rows; const sc = sheet.getContext('2d'); sc.fillStyle = '#222'; sc.fillRect(0, 0, sheet.width, sheet.height);
+    for (let i = 0; i < times.length; i++) {
+      const w = await sink.getCanvas(times[i]); if (!w) continue; const c = w.canvas; const k = Math.min(cw / c.width, ch / c.height);
+      sc.drawImage(c, (i % cols) * cw + (cw - c.width * k) / 2, Math.floor(i / cols) * ch + (ch - c.height * k) / 2, c.width * k, c.height * k);
+    }
+    input.dispose();
+    const png = await new Promise((res) => sheet.toBlob(res, 'image/png')); await put(name, png); return png.size;
+  };
+</script>

@@ -1,4 +1,4 @@
-import { MAX_BLOCK_SHARE, MIN_SHRINK, SAFE_SIDE, SAFE_VERTICAL, SIZE_FRACTION, cueAt, fitSize, isRtlText, layoutCaption, wrapText } from './burn-layout';
+import { MAX_BLOCK_SHARE, balancedWrap, MIN_SHRINK, SAFE_SIDE, SAFE_VERTICAL, SIZE_FRACTION, cueAt, fitSize, isRtlText, layoutCaption, wrapText } from './burn-layout';
 import { MAX_DURATION_SECONDS, MAX_FILE_BYTES, checkLimits, estimateOutputBytes, targetBitrate } from './burn-limits';
 import type { BurnStyle } from './burn-types';
 
@@ -87,6 +87,24 @@ describe('wrapText', () => {
   });
 });
 
+describe('balancedWrap', () => {
+  const measure = measureAt(10);
+  it('gives the same number of lines as the plain wrap, but about equally long', () => {
+    const text = 'A short line in a tall picture with some more words after it';
+    const plain = wrapText(text, 140, measure);
+    const balanced = balancedWrap(text, 140, measure);
+    expect(balanced.length).toBe(plain.length);
+    expect(balanced.join(' ')).toBe(text);
+    const spread = (ls: string[]) => Math.max(...ls.map(measure)) - Math.min(...ls.map(measure));
+    expect(spread(balanced)).toBeLessThanOrEqual(spread(plain));
+    for (const l of balanced) expect(measure(l)).toBeLessThanOrEqual(140);
+  });
+  it('leaves one line alone and never makes a line wider than the room', () => {
+    expect(balancedWrap('Short', 200, measure)).toEqual(['Short']);
+    for (const l of balancedWrap('word '.repeat(30).trim(), 90, measure)) expect(measure(l)).toBeLessThanOrEqual(90);
+  });
+});
+
 describe('layoutCaption', () => {
   const W = 1280;
   const H = 720;
@@ -148,6 +166,19 @@ describe('layoutCaption', () => {
     const two = layoutCaption('Line one of a cue\nLine two after a real line break', W, H, style(), measureAt);
     expect(two.lines.map((l) => l.text)).toEqual(['Line one of a cue', 'Line two after a real line break']);
     expect(two.rtl).toBe(false);
+  });
+
+  it('keeps the lines a cue already has while they fit, and sets the cue as one balanced paragraph when one has to be wrapped again', () => {
+    const fits = layoutCaption('First line here\nSecond line here', W, H, style(), measureAt);
+    expect(fits.lines.map((l) => l.text)).toEqual(['First line here', 'Second line here']);
+    // a narrow picture: the same cue no longer keeps its break and its leftovers
+    const narrow = layoutCaption('This second line is long enough that\nit has to wrap inside the picture.', 270, 480, style(), measureAt);
+    expect(narrow.lines.length).toBeGreaterThan(2);
+    expect(narrow.lines.map((l) => l.text).join(' ')).toBe('This second line is long enough that it has to wrap inside the picture.');
+    // one source line that has to wrap does not leave a lone word on the last line
+    const one = layoutCaption('A short line in a tall picture.', 270, 480, style({ size: 'large' }), measureAt);
+    expect(one.lines.length).toBeGreaterThan(1);
+    expect(one.lines.at(-1)!.text.split(' ').length).toBeGreaterThan(1);
   });
 
   it('puts the lines under each other, each centred on the picture', () => {

@@ -114,6 +114,23 @@ export function wrapText(text: string, maxWidth: number, measure: Measure, local
   return out;
 }
 
+/**
+ * Like wrapText, but when the text needs several lines they are made about equally long (the narrowest width that still gives
+ * the same number of lines), so a short last word does not sit alone on a line.
+ */
+export function balancedWrap(text: string, maxWidth: number, measure: Measure, locale?: string): string[] {
+  const greedy = wrapText(text, maxWidth, measure, locale);
+  if (greedy.length <= 1) return greedy;
+  let lo = 0;
+  let hi = maxWidth;
+  for (let i = 0; i < 12 && hi - lo > 1; i++) {
+    const mid = (lo + hi) / 2;
+    if (wrapText(text, mid, measure, locale).length <= greedy.length) hi = mid;
+    else lo = mid;
+  }
+  return wrapText(text, hi, measure, locale);
+}
+
 export interface CaptionLine {
   text: string;
   /** the measured width of the letters */
@@ -153,13 +170,18 @@ export function layoutCaption(
   const side = Math.max(8, width * SAFE_SIDE);
   const vertical = Math.max(8, height * SAFE_VERTICAL);
   const rtl = isRtlText(text);
+  const sourceLines = text.split(/\r?\n/).filter((l) => l.trim()).length;
   let fontPx = base;
   let lines: string[] = [];
   let measure = measureAt(fontPx);
   for (let tries = 0; tries < 12; tries++) {
     measure = measureAt(fontPx);
     const padX = fontPx * 0.45;
-    lines = wrapText(text, Math.max(fontPx, width - 2 * side - 2 * padX), measure, locale);
+    const room = Math.max(fontPx, width - 2 * side - 2 * padX);
+    lines = wrapText(text, room, measure, locale);
+    // A cue's own line breaks are kept while every one of its lines fits. When one has to be wrapped again (a narrow picture, big
+    // letters) the cue is set as one paragraph with evenly long lines instead, not as a long line and a leftover.
+    if (lines.length > sourceLines) lines = balancedWrap(text.replace(/\s*\r?\n\s*/g, ' ').trim(), room, measure, locale);
     const block = lines.length * fontPx * LINE_HEIGHT;
     if (block <= height * MAX_BLOCK_SHARE || fontPx <= base * MIN_SHRINK) break;
     fontPx = Math.max(Math.floor(base * MIN_SHRINK), Math.floor(fontPx * 0.92));

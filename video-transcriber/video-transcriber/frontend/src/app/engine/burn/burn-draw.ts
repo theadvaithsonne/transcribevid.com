@@ -3,7 +3,7 @@
  * the visitor sees in the preview is what is burned. The letters are drawn by the browser's own text engine (`fillText`),
  * which shapes Arabic, Devanagari, Thai and CJK with the fonts already on the device.
  */
-import { layoutCaption } from './burn-layout';
+import { layoutCaption, type CaptionLayout } from './burn-layout';
 import type { BurnStyle } from './burn-types';
 
 export type Ctx2D = CanvasRenderingContext2D | OffscreenCanvasRenderingContext2D;
@@ -17,19 +17,27 @@ const TEXT = '#ffffff';
 const BOX = 'rgba(0, 0, 0, 0.68)';
 const OUTLINE = 'rgba(0, 0, 0, 0.92)';
 
+/** The layout of the cue last drawn on a canvas: every frame of one cue has the same, so it is worked out once. */
+const lastLayout = new WeakMap<object, { key: string; layout: CaptionLayout }>();
+
 export function drawCaption(ctx: Ctx2D, width: number, height: number, text: string, style: BurnStyle, locale?: string): void {
   if (!text.trim()) return;
-  const layout = layoutCaption(
-    text,
-    width,
-    height,
-    style,
-    (px) => {
-      ctx.font = captionFont(px);
-      return (s) => ctx.measureText(s).width;
-    },
-    locale,
-  );
+  const key = [text, width, height, style.size, style.position, locale ?? ''].join('|');
+  let layout = lastLayout.get(ctx)?.key === key ? lastLayout.get(ctx)!.layout : null;
+  if (!layout) {
+    layout = layoutCaption(
+      text,
+      width,
+      height,
+      style,
+      (px) => {
+        ctx.font = captionFont(px);
+        return (s) => ctx.measureText(s).width;
+      },
+      locale,
+    );
+    lastLayout.set(ctx, { key, layout });
+  }
   if (!layout.lines.length) return;
   ctx.save();
   ctx.font = captionFont(layout.fontPx);
