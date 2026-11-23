@@ -394,8 +394,9 @@ check(first.dl.length === 1 && first.dl[0].state === 'completed' && first.dl[0].
 check(first.lag.max < 600, `the page stayed responsive: its longest stall was ${first.lag.max} ms`);
 check(first.lag.samples.some((s) => /% done/.test(s[1])) && first.lag.samples.some((s) => /left/.test(s[1])), 'the progress showed a percentage and a time left');
 check(/video720-subtitled\.mp4/.test(first.message), 'the page says where to find the file', JSON.stringify(first.message));
-const outside = first.net.filter((r) => !r.url.startsWith(origin) && !r.url.startsWith('blob:') && !r.url.startsWith('data:'));
-const writes = first.net.filter((r) => r.method !== 'GET' || r.body);
+// (the site's own anonymous visitor counter, /_live/count, is not part of the burn and is blocked in this test)
+const outside = first.net.filter((r) => !r.url.startsWith(origin) && !r.url.startsWith('blob:') && !r.url.startsWith('data:') && !/\/_live\//.test(r.url));
+const writes = first.net.filter((r) => (r.method !== 'GET' || r.body) && !/\/_live\//.test(r.url));
 check(outside.length === 0 && writes.length === 0, `while burning the page made ${first.net.length} request(s), none to another site and none that sends data`, JSON.stringify([...outside, ...writes].slice(0, 3)));
 const cueTimes = [['English', 4.5], ['Arabic', 9.5], ['Thai', 14.5], ['Hindi', 19.5], ['Chinese / Korean', 24.5], ['a cue with two lines', 29.5]].map(([n, t]) => [n, t, true]);
 const gapTimes = [['before the first cue', 1], ['between cues', 7], ['after the last cue', 33]].map(([n, t]) => [n, t, false]);
@@ -445,6 +446,18 @@ await click('Cancel');
 await app.waitFor(`!document.querySelector('app-burn-panel .run')`, 'the second cancel', 15000, 50);
 await sleep(4000);
 check(downloads.length === dlBefore, 'still nothing downloaded');
+
+section('a phone');
+await app.send('Emulation.setDeviceMetricsOverride', { width: 390, height: 1400, deviceScaleFactor: 2, mobile: true });
+await openJob('multi');
+await click('Burn into video');
+await app.waitFor(`document.querySelector('app-burn-panel canvas.frame') && ${buttonByText('Burn the subtitles')}`, 'the panel on a phone', 30000);
+await sleep(1500);
+const overflow = await app.eval(`(() => { const bad = []; for (const el of document.querySelectorAll('app-burn-panel *')) { const r = el.getBoundingClientRect(); if (r.width && (r.right > innerWidth + 1 || r.left < -1)) bad.push(el.tagName + '.' + el.className + ' ' + Math.round(r.left) + '..' + Math.round(r.right)); } return { width: innerWidth, scrollWidth: document.documentElement.scrollWidth, bad: bad.slice(0, 5) }; })()`);
+check(overflow.bad.length === 0 && overflow.scrollWidth <= overflow.width + 1, 'on a 390 px wide phone nothing in the panel sticks out and the page does not scroll sideways', JSON.stringify(overflow));
+await app.shot('panel-phone.png');
+const btnSizes = await app.eval(`[...document.querySelectorAll('app-burn-panel button, app-burn-panel select')].map((b) => Math.round(b.getBoundingClientRect().height))`);
+check(btnSizes.every((h) => h >= 44), 'every button and menu in the panel is at least 44 px tall', JSON.stringify(btnSizes));
 
 section('the page itself');
 const realErrors = app.errors.filter((e) => !/_live\/ping|ERR_BLOCKED_BY_CLIENT|Failed to load resource/.test(e));
