@@ -318,15 +318,20 @@ function applyToWords<W extends TidyWord>(words: readonly W[], text: string, pla
   const n = text.length;
   let pos = -(joined.length - joined.trimStart().length);
   const out: W[] = [];
+  let carry = ''; // the space of a word that is gone but stays in the text goes to the next word
   for (const w of words) {
-    let s = '';
+    let s = carry;
+    carry = '';
     for (let i = 0; i < w.word.length; i++) {
       const t = pos + i;
       if (t < 0 || t >= n) s += w.word[i];
       else if (!plan.del[t]) s += plan.rep.get(t) ?? w.word[i];
     }
     pos += w.word.length;
-    if (s.trim() === '') continue; // the word is gone, and its space with it
+    if (s.trim() === '') {
+      carry = s; // the word is gone
+      continue;
+    }
     out.push(s === w.word ? w : { ...w, word: s });
   }
   return out;

@@ -237,6 +237,28 @@ describe('tidy text: filler sounds', () => {
       expect((out.words ?? []).map((w) => (w as CueWord).start)).toEqual([1, 2, 3, 5, 6]);
     });
 
+    it.each([
+      'Um, so I think we should go.',
+      'I think, um, we should go.',
+      'I think um we should go.',
+      'It was, um.',
+      'Well, um, uh, you know.',
+      'I was going to, um, uh.',
+      'Uh, the weather is nice.',
+      'Right. Um, so we begin.',
+      'Right. Um. So we begin.',
+      'Well, that is a good question. Hmm, the short answer is that it varies.',
+      'He said — um — hello.',
+      'Um... I do not know.',
+      'Hmm, that is interesting.',
+      'Ummm, well then, uh, yes, er, fine.',
+    ])('the words still add up to the text after cleaning: %s', (text) => {
+      const out = tidy([seg(1, 0, 5, text, { words: wordsOf(text) })], { fillers: true, paragraphs: false, language: 'en' }).segments[0];
+      expect(out.words).not.toBeNull();
+      expect((out.words ?? []).map((w) => w.word).join('').trim()).toBe(out.text);
+      expect((out.words ?? []).map((w) => w.word).join('')).not.toMatch(/\S {2}\S/);
+    });
+
     it('gives a cleaned line no words when they do not add up to its text', () => {
       const line = seg(1, 0, 2, 'Um, so we start.', { words: [{ word: ' Something else', start: 0, end: 1 }] });
       expect(tidy([line], { fillers: true, paragraphs: false, language: 'en' }).segments[0].words).toBeNull();

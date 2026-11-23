@@ -161,6 +161,15 @@ describe('TranscriptView: tidy text', () => {
       expect(rowTexts()).toEqual(['Welcome back']);
     });
 
+    it('keeps the space after a sound removed in the middle of a line that has underlined words', () => {
+      const text = 'Well, that is a good question. Hmm, the short answer is that it varies.';
+      const words = text.split(' ').map((w, i) => ({ start: i, end: i + 1, word: ` ${w}`, probability: w === 'varies.' ? 0.3 : 0.95 }));
+      setup([seg(1, 0, 12, text, { words })]);
+      toggle('Remove filler sounds');
+      expect(rowTexts()[0]?.trim()).toBe('Well, that is a good question. The short answer is that it varies.');
+      expect(Array.from(rowOf(1).querySelectorAll('.w.low')).map((w) => w.textContent?.trim())).toEqual(['varies.']);
+    });
+
     it('the pencil opens the stored line with its sounds, and saving changes that line only', () => {
       setup(interview());
       toggle('Remove filler sounds');
