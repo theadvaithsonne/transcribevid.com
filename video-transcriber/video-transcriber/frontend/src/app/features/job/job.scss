@@ -504,6 +504,10 @@
     > .btn {
       width: 100%;
     }
+    /* with "Burn into video" next to Copy text, More has the next row to itself */
+    > .burn ~ .more {
+      grid-column: 1 / -1;
+    }
   }
   .progress {
     grid-template-columns: minmax(0, 1fr);

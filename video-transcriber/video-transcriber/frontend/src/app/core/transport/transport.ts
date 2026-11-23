@@ -96,6 +96,12 @@ export interface Transport {
    * already points at the preview).
    */
   mediaPreview?(id: string): Observable<MediaPreview | null>;
+
+  /**
+   * In-browser edition only: the original file of a job as the browser stored it (null when it holds none), whatever the
+   * player can show. "Burn into video" reads the video from here, so it also works for files the page can only play as audio.
+   */
+  mediaFile?(id: string): Observable<Blob | null>;
 }
 
 export interface MediaPreview {

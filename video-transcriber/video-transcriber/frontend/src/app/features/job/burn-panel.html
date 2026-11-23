@@ -1,0 +1,90 @@
+<section class="card burn" aria-labelledby="burn-title">
+  <div class="head">
+    <h2 id="burn-title">{{ 'Burn into video' | t }}</h2>
+    <button type="button" class="btn small ghost" (click)="close()" [disabled]="busy()">{{ 'Close' | t }}</button>
+  </div>
+
+  @switch (phase()) {
+    @case ('checking') {
+      <p class="note" role="status">{{ 'Looking at the video…' | t }}</p>
+    }
+    @case ('blocked') {
+      <p class="problem" role="alert">{{ problemText() }}</p>
+    }
+    @default {
+      <p class="intro">{{ 'Makes a copy of your video with the subtitles drawn on it. It is made in this browser: the video is not uploaded, there is no watermark and nothing to sign up for.' | t }}</p>
+
+      <div class="body">
+        <div class="preview">
+          <canvas #preview class="frame" role="img" [attr.aria-label]="'Preview of one frame with the subtitle on it' | t" [style.aspect-ratio]="facts()!.width + ' / ' + facts()!.height"></canvas>
+          @if (cues().length > 1) {
+            <div class="stepper">
+              <button type="button" class="btn small icon ghost" (click)="step(-1)" [attr.aria-label]="'Previous line' | t" [attr.title]="'Previous line' | t">‹</button>
+              <span class="count" aria-live="polite">{{ '{n} of {total}' | t: { n: previewIndex() + 1, total: cues().length } }}</span>
+              <button type="button" class="btn small icon ghost" (click)="step(1)" [attr.aria-label]="'Next line' | t" [attr.title]="'Next line' | t">›</button>
+            </div>
+          }
+        </div>
+
+        <fieldset class="opts" [disabled]="busy()">
+          <div class="field">
+            <label for="burn-size">{{ 'Text size' | t }}</label>
+            <select id="burn-size" [ngModel]="size()" (ngModelChange)="size.set($event)">
+              <option value="small">{{ 'Small' | t }}</option>
+              <option value="medium">{{ 'Medium' | t }}</option>
+              <option value="large">{{ 'Large' | t }}</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="burn-pos">{{ 'Position' | t }}</label>
+            <select id="burn-pos" [ngModel]="position()" (ngModelChange)="position.set($event)">
+              <option value="bottom">{{ 'Bottom' | t }}</option>
+              <option value="middle">{{ 'Middle' | t }}</option>
+              <option value="top">{{ 'Top' | t }}</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="burn-chars">{{ 'Subtitle line length' | t }}</label>
+            <select id="burn-chars" [ngModel]="chars()" (ngModelChange)="chars.set($event)">
+              <option [ngValue]="32">{{ 'Short (32 letters)' | t }}</option>
+              <option [ngValue]="42">{{ 'Standard (42 letters)' | t }}</option>
+              <option [ngValue]="56">{{ 'Long (56 letters)' | t }}</option>
+            </select>
+          </div>
+          <label class="check">
+            <input type="checkbox" [ngModel]="box()" (ngModelChange)="box.set($event)" />
+            <span>{{ 'Dark box behind the text' | t }}</span>
+          </label>
+        </fieldset>
+      </div>
+
+      <p class="facts">{{ factsText() }}</p>
+      @if (scaledNote()) { <p class="note">{{ scaledNote() }}</p> }
+      <p class="note">{{ 'It takes roughly as long as the clip itself: less on a fast computer, more on a slow one or a phone. Videos up to {minutes} minutes work.' | t: { minutes: maxMinutes } }}</p>
+      <p class="note">{{ 'Burned subtitles cannot be turned off. Your original video is not changed.' | t }}</p>
+
+      @if (failed()) {
+        <p class="problem" role="alert">{{ problemText() }}</p>
+      }
+
+      @if (busy()) {
+        <div class="run" role="status">
+          <p class="status"><b>{{ 'Burning the subtitles…' | t }}</b> <span>{{ progressText() }}</span></p>
+          <div class="bar" [class.indeterminate]="!progress()"><i [style.width.%]="(progress()?.fraction ?? 0) * 100"></i></div>
+          <p class="note">{{ 'Keep this page open while it works. If you leave, it stops and nothing is saved.' | t }}</p>
+          <button type="button" class="btn small" (click)="cancel()">{{ 'Cancel' | t }}</button>
+        </div>
+      } @else {
+        @if (result(); as r) {
+          <p class="done" role="status">{{ 'Your video is ready. Look for {name} in your downloads.' | t: { name: r.name } }}</p>
+        }
+        <div class="actions">
+          <button type="button" class="btn primary" (click)="start()">{{ 'Burn the subtitles' | t }}</button>
+          @if (result()) {
+            <button type="button" class="btn" (click)="downloadAgain()">{{ 'Download again' | t }}</button>
+          }
+        </div>
+      }
+    }
+  }
+</section>

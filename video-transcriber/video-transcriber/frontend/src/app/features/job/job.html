@@ -71,6 +71,12 @@
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.9" /><path d="M15 9V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7a2 2 0 002 2h3" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" /></svg>
               {{ copying() ? ('Copying…' | t) : ('Copy text' | t) }}
             </button>
+            @if (showBurn()) {
+              <button type="button" class="btn burn" (click)="menu.set(null); burnOpen.set(!burnOpen())" [attr.aria-expanded]="burnOpen()">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.9" /><path d="M7 15h4M13 15h4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" /></svg>
+                {{ 'Burn into video' | t }}
+              </button>
+            }
           }
           <div class="menu-wrap more">
             <button type="button" class="btn ghost" data-menu="more" (click)="toggleMenu('more', $event)" [attr.aria-expanded]="menu() === 'more' || menu() === 'rerun'" aria-haspopup="menu">
@@ -131,6 +137,10 @@
         </div>
       }
     </header>
+
+    @if (burnOpen() && showBurn()) {
+      <app-burn-panel [fileName]="j.filename" [loadFile]="burnFile" [segments]="j.segments" [language]="j.language" [time]="time()" [(chars)]="subtitleChars" (closed)="burnOpen.set(false)" />
+    }
 
     @if (conversionWarning(); as warning) {
       <section class="card alert warn" role="status"><div class="alert-text"><h2>{{ 'Check Hinglish spelling' | t }}</h2><p>{{ warning | t }}</p></div></section>

@@ -21,6 +21,7 @@ import type { Transport } from '../../core/transport/transport';
 import { I18nService } from '../../i18n/i18n.service';
 import { _t } from '../../i18n/mark';
 import { LocalePathPipe, TPipe } from '../../i18n/t.pipe';
+import { BurnPanel } from './burn-panel';
 import { TranscriptView, findActiveId } from './transcript';
 
 /**
@@ -94,7 +95,7 @@ function copyWithSelection(text: string): boolean {
 
 @Component({
   selector: 'app-job',
-  imports: [FormsModule, RouterLink, TranscriptView, TPipe, LocalePathPipe],
+  imports: [FormsModule, RouterLink, TranscriptView, BurnPanel, TPipe, LocalePathPipe],
   templateUrl: './job.html',
   styleUrl: './job.scss',
   host: {
@@ -149,6 +150,8 @@ export class JobPage {
   rerunEngine: 'whisper' | 'qwen' = 'whisper';
   rerunRomanizer: 'auto' | 'indicxlit' | 'basic' = 'auto';
   restyling = signal(false);
+  /** the "Burn into video" panel is open */
+  burnOpen = signal(false);
 
   /**
    * How many files the visitor just uploaded when this page was opened straight after an upload (0 otherwise). Read
@@ -225,6 +228,24 @@ export class JobPage {
   audioPreview = signal(false);
   private previewSub?: Subscription;
   hasVideo = computed(() => this.hasMedia() && this.job()?.media_kind === 'video' && !this.audioPreview());
+  /** A finished transcript of a video can be burned into a copy of it (in-browser edition: the video never leaves the device). */
+  showBurn = computed(() => {
+    const j = this.job();
+    return this.site.inBrowser() && j?.status === 'done' && j.media_kind === 'video' && j.segments.length > 0;
+  });
+  /** The video for the burner: the original as the browser stored it (also a file the player can only play as audio), else what the player holds. */
+  burnFile = async (): Promise<Blob | null> => {
+    const j = this.job();
+    if (!j) return null;
+    try {
+      const t = this.injector.get(TRANSPORT);
+      const stored = t.mediaFile ? await firstValueFrom(t.mediaFile(j.id)) : null;
+      if (stored) return stored;
+    } catch {
+      // fall through to the player's source
+    }
+    return this.hasVideo() && j.media_url ? (await fetch(j.media_url)).blob() : null;
+  };
   /** Completion means decoding finished; it does not establish transcript accuracy. */
   qualityConcern = computed(() => {
     const j = this.job();
@@ -403,6 +424,7 @@ export class JobPage {
       this.time.set(0);
       this.playing.set(false);
       this.menu.set(null);
+      this.burnOpen.set(false);
       this.renaming.set(false);
       this.cancelling.set(false);
       this.restyling.set(false);

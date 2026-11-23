@@ -370,6 +370,11 @@ export class BrowserTransport implements Transport {
     });
   }
 
+  /** The file as stored (or held by this page), for the subtitle burner. */
+  mediaFile(id: string): Observable<Blob | null> {
+    return call(async () => (await (await this.get()).store.getMedia(id)) ?? null);
+  }
+
   // ------------------------------------------------------------------ logs (this tab only)
   logs(after = 0, limit = 1000): Observable<LogBatch> {
     return of(this.ring.batch(after, limit));
