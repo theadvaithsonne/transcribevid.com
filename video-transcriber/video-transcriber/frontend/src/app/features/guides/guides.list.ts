@@ -113,6 +113,16 @@ export const GUIDES: readonly GuideLink[] = [
     published: '2026-10-29',
     updated: '2026-11-03',
   },
+  {
+    slug: 'whisper-accuracy-more-languages',
+    path: '/guides/whisper-accuracy-more-languages',
+    label: 'Whisper accuracy in 42 more languages',
+    title: 'Whisper Accuracy: 42 More Languages Measured',
+    description:
+      'Measured Whisper error rates in 42 more languages, from Catalan to Malayalam: which are fine, which give a draft and which are not usable, on both models.',
+    published: '2026-11-23',
+    updated: '2026-11-23',
+  },
 ];
 
 export const guideRoutePath = (g: GuideLink) => g.path.replace(/^\//, '');

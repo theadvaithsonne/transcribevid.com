@@ -159,3 +159,35 @@ The new pages, then the three pages whose titles changed (request each of those 
 - [ ] https://transcribevid.com/korean-audio-to-text
 - [ ] https://transcribevid.com/thai-audio-to-text
 - [ ] https://transcribevid.com/vietnamese-audio-to-text
+
+## Added 24 November 2026: 25 more language pages (request after they are live)
+
+- [ ] https://transcribevid.com/catalan-audio-to-text
+- [ ] https://transcribevid.com/chinese-audio-to-text
+- [ ] https://transcribevid.com/czech-audio-to-text
+- [ ] https://transcribevid.com/danish-audio-to-text
+- [ ] https://transcribevid.com/dutch-audio-to-text
+- [ ] https://transcribevid.com/finnish-audio-to-text
+- [ ] https://transcribevid.com/greek-audio-to-text
+- [ ] https://transcribevid.com/gujarati-audio-to-text
+- [ ] https://transcribevid.com/hebrew-audio-to-text
+- [ ] https://transcribevid.com/hungarian-audio-to-text
+- [ ] https://transcribevid.com/kannada-audio-to-text
+- [ ] https://transcribevid.com/malay-audio-to-text
+- [ ] https://transcribevid.com/malayalam-audio-to-text
+- [ ] https://transcribevid.com/marathi-audio-to-text
+- [ ] https://transcribevid.com/norwegian-audio-to-text
+- [ ] https://transcribevid.com/persian-audio-to-text
+- [ ] https://transcribevid.com/polish-audio-to-text
+- [ ] https://transcribevid.com/punjabi-audio-to-text
+- [ ] https://transcribevid.com/romanian-audio-to-text
+- [ ] https://transcribevid.com/russian-audio-to-text
+- [ ] https://transcribevid.com/swedish-audio-to-text
+- [ ] https://transcribevid.com/tagalog-audio-to-text
+- [ ] https://transcribevid.com/tamil-audio-to-text
+- [ ] https://transcribevid.com/telugu-audio-to-text
+- [ ] https://transcribevid.com/ukrainian-audio-to-text
+
+## Added 24 November 2026: the accuracy guide for 42 more languages (request after it is live)
+
+- [ ] https://transcribevid.com/guides/whisper-accuracy-more-languages

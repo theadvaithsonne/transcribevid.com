@@ -66,13 +66,14 @@ APP_PAGES = (
     "translate-audio-to-english", "spanish-audio-to-text", "portuguese-audio-to-text",
     "french-audio-to-text", "german-audio-to-text", "arabic-audio-to-text", "urdu-audio-to-text",
     "bengali-audio-to-text", "indonesian-audio-to-text", "turkish-audio-to-text", "japanese-audio-to-text", "italian-audio-to-text", "korean-audio-to-text", "thai-audio-to-text", "vietnamese-audio-to-text",
+    "catalan-audio-to-text", "chinese-audio-to-text", "czech-audio-to-text", "danish-audio-to-text", "dutch-audio-to-text", "finnish-audio-to-text", "greek-audio-to-text", "gujarati-audio-to-text", "hebrew-audio-to-text", "hungarian-audio-to-text", "kannada-audio-to-text", "malay-audio-to-text", "malayalam-audio-to-text", "marathi-audio-to-text", "norwegian-audio-to-text", "persian-audio-to-text", "polish-audio-to-text", "punjabi-audio-to-text", "romanian-audio-to-text", "russian-audio-to-text", "swedish-audio-to-text", "tagalog-audio-to-text", "tamil-audio-to-text", "telugu-audio-to-text", "ukrainian-audio-to-text",
     "translate-hindi-audio-to-english", "subtitle-generator-for-reels", "whatsapp-voice-note-to-text",
     "podcast-to-text", "private-transcription", "turboscribe-alternative", "otter-ai-alternative",
     "speech-to-text", "whisper-online", "avi-to-text", "mkv-to-text", "flac-to-text", "ogg-to-text", "call-recording-to-text", "research-interview-transcription", "transcribe-video-to-text", "notta-alternative",
     "tools", "guides",
     "guides/srt-vs-vtt", "guides/how-to-add-subtitles-to-a-video",
     "guides/transcribe-video-without-uploading", "guides/accurate-transcripts", "guides/what-is-whisper",
-    "guides/whisper-accuracy-by-language", "guides/free-video-to-text-tools-compared", "guides/how-to-transcribe-video-to-text", "guides/is-transcribevid-safe",
+    "guides/whisper-accuracy-by-language", "guides/free-video-to-text-tools-compared", "guides/how-to-transcribe-video-to-text", "guides/is-transcribevid-safe", "guides/whisper-accuracy-more-languages",
 )
 # Old addresses of pages that moved: one permanent redirect (301) to the new address, so links and search engines move
 # along at once. Empty since /about became a page of its own again (it used to point at /how-it-works).

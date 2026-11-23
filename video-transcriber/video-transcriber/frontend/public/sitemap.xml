@@ -6496,6 +6496,81 @@
     <loc>https://transcribevid.com/vietnamese-audio-to-text</loc>
   </url>
   <url>
+    <loc>https://transcribevid.com/catalan-audio-to-text</loc>
+  </url>
+  <url>
+    <loc>https://transcribevid.com/chinese-audio-to-text</loc>
+  </url>
+  <url>
+    <loc>https://transcribevid.com/czech-audio-to-text</loc>
+  </url>
+  <url>
+    <loc>https://transcribevid.com/danish-audio-to-text</loc>
+  </url>
+  <url>
+    <loc>https://transcribevid.com/dutch-audio-to-text</loc>
+  </url>
+  <url>
+    <loc>https://transcribevid.com/finnish-audio-to-text</loc>
+  </url>
+  <url>
+    <loc>https://transcribevid.com/greek-audio-to-text</loc>
+  </url>
+  <url>
+    <loc>https://transcribevid.com/gujarati-audio-to-text</loc>
+  </url>
+  <url>
+    <loc>https://transcribevid.com/hebrew-audio-to-text</loc>
+  </url>
+  <url>
+    <loc>https://transcribevid.com/hungarian-audio-to-text</loc>
+  </url>
+  <url>
+    <loc>https://transcribevid.com/kannada-audio-to-text</loc>
+  </url>
+  <url>
+    <loc>https://transcribevid.com/malay-audio-to-text</loc>
+  </url>
+  <url>
+    <loc>https://transcribevid.com/malayalam-audio-to-text</loc>
+  </url>
+  <url>
+    <loc>https://transcribevid.com/marathi-audio-to-text</loc>
+  </url>
+  <url>
+    <loc>https://transcribevid.com/norwegian-audio-to-text</loc>
+  </url>
+  <url>
+    <loc>https://transcribevid.com/persian-audio-to-text</loc>
+  </url>
+  <url>
+    <loc>https://transcribevid.com/polish-audio-to-text</loc>
+  </url>
+  <url>
+    <loc>https://transcribevid.com/punjabi-audio-to-text</loc>
+  </url>
+  <url>
+    <loc>https://transcribevid.com/romanian-audio-to-text</loc>
+  </url>
+  <url>
+    <loc>https://transcribevid.com/russian-audio-to-text</loc>
+  </url>
+  <url>
+    <loc>https://transcribevid.com/swedish-audio-to-text</loc>
+  </url>
+  <url>
+    <loc>https://transcribevid.com/tagalog-audio-to-text</loc>
+  </url>
+  <url>
+    <loc>https://transcribevid.com/tamil-audio-to-text</loc>
+  </url>
+  <url>
+    <loc>https://transcribevid.com/telugu-audio-to-text</loc>
+  </url>
+  <url>
+    <loc>https://transcribevid.com/ukrainian-audio-to-text</loc>
+  </url>
+  <url>
     <loc>https://transcribevid.com/turboscribe-alternative</loc>
   </url>
   <url>
@@ -9072,6 +9147,9 @@
   </url>
   <url>
     <loc>https://transcribevid.com/guides/is-transcribevid-safe</loc>
+  </url>
+  <url>
+    <loc>https://transcribevid.com/guides/whisper-accuracy-more-languages</loc>
   </url>
   <url>
     <loc>https://transcribevid.com/how-it-works</loc>

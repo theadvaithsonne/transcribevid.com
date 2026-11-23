@@ -819,13 +819,43 @@
       "description": "Turn a recorded phone call into text for free. Timestamped transcript in 50+ languages, no login, no daily limit. Edit it and download TXT, PDF or SRT.",
       "label": "Call recording to text"
     },
+    "/catalan-audio-to-text": {
+      "title": "Catalan Audio to Text: Free, No Login",
+      "description": "Convert Catalan audio and video to text (convertir àudio en text) for free, with accents, apostrophes and timestamps. No login. Download TXT, SRT, VTT or PDF.",
+      "label": "Catalan audio to text"
+    },
+    "/chinese-audio-to-text": {
+      "title": "Chinese Audio to Text: Free, No Login",
+      "description": "Convert Chinese audio and video to text (音频转文字) for free: Mandarin speech as characters with timestamps, no login. Download TXT, SRT, VTT or PDF transcripts.",
+      "label": "Chinese audio to text"
+    },
     "/contact": {
       "title": "Contact",
       "description": "How to reach TranscribeVid: e-mail for questions, bug reports, feature ideas and privacy requests, and who runs the website."
     },
+    "/czech-audio-to-text": {
+      "title": "Czech Audio to Text: Free, No Login",
+      "description": "Convert Czech audio and video to text (převod audia na text) for free, with háčky, čárky and timestamps, no login. Download TXT, SRT, VTT or PDF transcripts.",
+      "label": "Czech audio to text"
+    },
+    "/danish-audio-to-text": {
+      "title": "Danish Audio to Text: Free, No Login",
+      "description": "Convert Danish audio and video to text (lyd til tekst) for free, with æ, ø, å and timestamps, no login. Download TXT, SRT, VTT or PDF transcripts.",
+      "label": "Danish audio to text"
+    },
+    "/dutch-audio-to-text": {
+      "title": "Dutch Audio to Text: Free, No Login",
+      "description": "Convert Dutch audio and video to text (audio naar tekst) for free, with ij, compound words and timestamps, no login. Download TXT, SRT, VTT or PDF.",
+      "label": "Dutch audio to text"
+    },
     "/faq": {
       "title": "Frequently asked questions",
       "description": "Answers to common questions about TranscribeVid: accuracy, languages, supported files and limits, speed, privacy and editing."
+    },
+    "/finnish-audio-to-text": {
+      "title": "Finnish Audio to Text: Free, No Login",
+      "description": "Convert Finnish audio and video to text (ääni tekstiksi) for free, with ä, ö and timestamps, no login. Download TXT, SRT, VTT or PDF transcripts and subtitles.",
+      "label": "Finnish audio to text"
     },
     "/flac-to-text": {
       "title": "FLAC to Text Converter: Free, No Login",
@@ -841,6 +871,11 @@
       "title": "German Audio to Text: Free Transcriber",
       "description": "Transcribe German audio and video to text for free: Germany, Austria and Switzerland. Timestamps, no login. Download TXT, SRT, VTT or PDF.",
       "label": "German audio to text"
+    },
+    "/greek-audio-to-text": {
+      "title": "Greek Audio to Text: Free, No Login",
+      "description": "Convert Greek audio and video to text (μετατροπή ήχου σε κείμενο) for free, with accents and timestamps, no login. Download TXT, SRT, VTT or PDF transcripts.",
+      "label": "Greek audio to text"
     },
     "/guides": {
       "title": "Guides",
@@ -891,6 +926,21 @@
       "description": "Whisper's measured error rate in 16 languages on 480 test clips, clean and phone-quality: which languages are fine on Standard and which need High accuracy.",
       "label": "Whisper accuracy by language"
     },
+    "/guides/whisper-accuracy-more-languages": {
+      "title": "Whisper Accuracy: 42 More Languages Measured",
+      "description": "Measured Whisper error rates in 42 more languages, from Catalan to Malayalam: which are fine, which give a draft and which are not usable, on both models.",
+      "label": "Whisper accuracy in 42 more languages"
+    },
+    "/gujarati-audio-to-text": {
+      "title": "Gujarati Audio to Text: Free, No Login",
+      "description": "Convert Gujarati audio and video to text (ઓડિયોને ટેક્સ્ટમાં ફેરવો) for free, with an honest look at accuracy. Timestamps, no login. TXT, SRT, VTT or PDF.",
+      "label": "Gujarati audio to text"
+    },
+    "/hebrew-audio-to-text": {
+      "title": "Hebrew Audio to Text: Free, No Login",
+      "description": "Convert Hebrew audio and video to text (המרת אודיו לטקסט) for free, with timestamps and no login. Download TXT, SRT, VTT or PDF transcripts.",
+      "label": "Hebrew audio to text"
+    },
     "/hindi-audio-to-text": {
       "title": "Hindi Audio to Text: Free, No Login",
       "description": "Convert Hindi audio or video to text for free. Get Devanagari or Hinglish (Roman) output with timestamps. No login, no daily limit. Export TXT, SRT, PDF.",
@@ -904,6 +954,11 @@
     "/how-it-works": {
       "title": "How it works",
       "description": "How TranscribeVid turns video and audio into accurate, timestamped text in three simple steps, what you get, and tips for the best results."
+    },
+    "/hungarian-audio-to-text": {
+      "title": "Hungarian Audio to Text: Free, No Login",
+      "description": "Convert Hungarian audio and video to text (hang szöveggé alakítása) for free, with ő, ű and timestamps, no login. Get TXT, SRT, VTT or PDF files.",
+      "label": "Hungarian audio to text"
     },
     "/indonesian-audio-to-text": {
       "title": "Indonesian Audio to Text: Free, No Login",
@@ -925,6 +980,11 @@
       "description": "Convert Japanese audio and video to text (文字起こし) for free: kanji, kana and timestamps, no login. Download TXT, SRT, VTT or PDF subtitles and transcripts.",
       "label": "Japanese audio to text"
     },
+    "/kannada-audio-to-text": {
+      "title": "Kannada Audio to Text: Free, No Login",
+      "description": "Convert Kannada audio and video to text (ಆಡಿಯೋವನ್ನು ಪಠ್ಯಕ್ಕೆ ಪರಿವರ್ತಿಸಿ) for free, with timestamps and no login. Rough notes only; honest accuracy figures.",
+      "label": "Kannada audio to text"
+    },
     "/korean-audio-to-text": {
       "title": "Korean Audio to Text: Free, No Login",
       "description": "Convert Korean audio and video to text (음성 텍스트 변환) for free, in Hangul with timestamps and no login. Download TXT, SRT, VTT or PDF subtitles and transcripts.",
@@ -939,6 +999,21 @@
       "title": "M4A to Text: Transcribe iPhone Voice Memos",
       "description": "Convert M4A files, like iPhone voice memos, to text for free. No login, no daily limit, 50+ languages. Timestamps, editing, and TXT, SRT or PDF downloads.",
       "label": "M4A to text"
+    },
+    "/malay-audio-to-text": {
+      "title": "Malay Audio to Text: Free, No Login",
+      "description": "Convert Malay audio and video to text (tukar audio kepada teks) for free, with timestamps and no login. Download TXT, SRT, VTT or PDF transcripts.",
+      "label": "Malay audio to text"
+    },
+    "/malayalam-audio-to-text": {
+      "title": "Malayalam Audio to Text: Free, No Login",
+      "description": "Convert Malayalam audio to text (ഓഡിയോ ടെക്സ്റ്റാക്കി മാറ്റുക) for free, no login. Accuracy is low, so expect a rough draft with timestamps. TXT, SRT, VTT, PDF.",
+      "label": "Malayalam audio to text"
+    },
+    "/marathi-audio-to-text": {
+      "title": "Marathi Audio to Text: Free, No Login",
+      "description": "Convert Marathi audio and video to text (ऑडिओचे मजकुरात रूपांतर) for free, with honest accuracy figures and timestamps. No login. Download TXT, SRT, VTT or PDF.",
+      "label": "Marathi audio to text"
     },
     "/meeting-recording-to-text": {
       "title": "Meeting Recording to Text: Zoom, Meet, Teams",
@@ -965,6 +1040,11 @@
       "description": "Convert an MP4 video to text with timestamps. Free, no login, no daily limit, 50+ languages. Download TXT, SRT, VTT, Markdown, JSON or PDF.",
       "label": "MP4 to text"
     },
+    "/norwegian-audio-to-text": {
+      "title": "Norwegian Audio to Text: Free, No Login",
+      "description": "Convert Norwegian audio and video to text (lyd til tekst) for free, with æ, ø and å and timestamps, no login. Download TXT, SRT, VTT or PDF.",
+      "label": "Norwegian audio to text"
+    },
     "/notta-alternative": {
       "title": "Free Notta Alternative, No Monthly Minutes",
       "description": "Notta's free plan stops at 3 minutes per recording. A free alternative with no account and no monthly minutes, compared fairly with Notta's own pages.",
@@ -980,6 +1060,11 @@
       "description": "Need to transcribe a recording without Otter's monthly minutes or import limits? A free alternative with no account and no daily cap, compared fairly.",
       "label": "Otter.ai alternative"
     },
+    "/persian-audio-to-text": {
+      "title": "Persian Audio to Text: Free, No Login",
+      "description": "Convert Persian audio and video to text (تبدیل صدا به متن) for free, in Persian script with timestamps and no login. Download TXT, SRT, VTT or PDF transcripts.",
+      "label": "Persian audio to text"
+    },
     "/podcast-to-text": {
       "title": "Podcast to Text: Free Podcast Transcription",
       "description": "Transcribe a podcast episode to text for show notes, blogs and captions. Free, no login, no limit on episodes. Word timing, editing, SRT, VTT and PDF.",
@@ -989,6 +1074,11 @@
       "title": "Free Podcast Transcript Generator",
       "description": "Generate a podcast transcript from an MP3 or WAV for free. Timestamps, 50+ languages, no login. Edit it, then download TXT, Markdown, SRT, VTT or PDF.",
       "label": "Podcast transcript generator"
+    },
+    "/polish-audio-to-text": {
+      "title": "Polish Audio to Text: Free, No Login",
+      "description": "Convert Polish audio and video to text (zamiana mowy na tekst) for free, with ą, ę, ł, ż and timestamps, no login. Download TXT, SRT, VTT or PDF transcripts.",
+      "label": "Polish audio to text"
     },
     "/portuguese-audio-to-text": {
       "title": "Portuguese Audio to Text: Free, No Login",
@@ -1004,10 +1094,25 @@
       "description": "Transcribe confidential audio and video with no account. Your file is used only for your transcript and deleted when your session ends. Free, no login.",
       "label": "Private transcription"
     },
+    "/punjabi-audio-to-text": {
+      "title": "Punjabi Audio to Text: Free, No Login",
+      "description": "Convert Punjabi audio and video to text (ਆਡੀਓ ਤੋਂ ਟੈਕਸਟ) in Gurmukhi with timestamps. Free, no login. Accuracy is low: a rough guide, not a final text.",
+      "label": "Punjabi audio to text"
+    },
     "/research-interview-transcription": {
       "title": "Research Interview Transcription, Free",
       "description": "Transcribe research interviews and focus groups for free. Timestamps, 50+ languages, no per-hour fee, no login. Edit and download TXT, Markdown or SRT.",
       "label": "Research interview transcription"
+    },
+    "/romanian-audio-to-text": {
+      "title": "Romanian Audio to Text: Free, No Login",
+      "description": "Convert Romanian audio and video to text (transcriere audio în text) for free, with ă, â, î, ș and ț. Timestamps, no login. Download TXT, SRT, VTT or PDF.",
+      "label": "Romanian audio to text"
+    },
+    "/russian-audio-to-text": {
+      "title": "Russian Audio to Text: Free, No Login",
+      "description": "Convert Russian audio and video to text (аудио в текст) for free, with timestamps and no login. Download TXT, SRT, VTT or PDF transcripts.",
+      "label": "Russian audio to text"
     },
     "/spanish-audio-to-text": {
       "title": "Spanish Audio to Text: Free Transcriber",
@@ -1028,6 +1133,26 @@
       "title": "Subtitle Generator for Reels, No Watermark",
       "description": "Make captions for Instagram Reels, YouTube Shorts and other short videos. Free, no watermark, no login. Hindi, Hinglish and 50+ languages. SRT or VTT.",
       "label": "Subtitles for Reels"
+    },
+    "/swedish-audio-to-text": {
+      "title": "Swedish Audio to Text: Free, No Login",
+      "description": "Convert Swedish audio and video to text (ljud till text) for free, with å, ä and ö. Timestamps, no login. Download TXT, SRT, VTT or PDF.",
+      "label": "Swedish audio to text"
+    },
+    "/tagalog-audio-to-text": {
+      "title": "Tagalog Audio to Text: Free, No Login",
+      "description": "Convert Tagalog audio and video to text (gawing teksto ang audio) for free, with timestamps and no login. Download TXT, SRT, VTT or PDF transcripts.",
+      "label": "Tagalog audio to text"
+    },
+    "/tamil-audio-to-text": {
+      "title": "Tamil Audio to Text: Free, No Login",
+      "description": "Convert Tamil audio and video to text (ஆடியோவை உரையாக மாற்றுதல்) for free, with honest accuracy figures and timestamps, no login. TXT, SRT, VTT or PDF.",
+      "label": "Tamil audio to text"
+    },
+    "/telugu-audio-to-text": {
+      "title": "Telugu Audio to Text: Free, No Login",
+      "description": "Convert Telugu audio and video to text (ఆడియో నుండి టెక్స్ట్) for free, with timestamps and no login. Most words were wrong in our test: a rough draft only.",
+      "label": "Telugu audio to text"
     },
     "/terms": {
       "title": "Terms of use",
@@ -1066,6 +1191,11 @@
       "title": "Turkish Audio to Text: Free, No Login",
       "description": "Convert Turkish audio and video to text (ses yazıya çevirme) for free, with ç, ğ, ı, İ and ş. Timestamps, no login. Download TXT, SRT, VTT or PDF.",
       "label": "Turkish audio to text"
+    },
+    "/ukrainian-audio-to-text": {
+      "title": "Ukrainian Audio to Text: Free, No Login",
+      "description": "Convert Ukrainian audio and video to text (аудіо в текст) for free, with і, ї, є and ґ in place. Timestamps, no login. Download TXT, SRT, VTT or PDF.",
+      "label": "Ukrainian audio to text"
     },
     "/urdu-audio-to-text": {
       "title": "Urdu Audio to Text: Free, No Login",
