@@ -244,6 +244,14 @@
     cursor: pointer;
   }
 }
+/* one quiet line under the options of the Export menu */
+.menu-note {
+  margin: 0;
+  padding: 4px 14px 8px;
+  font-size: 16px;
+  line-height: 1.45;
+  color: var(--muted);
+}
 /* the parts of a menu that only exist on a phone, where it is a bottom sheet; ".menu > .menu-close" outranks ".menu > button" */
 .menu > .menu-close,
 .sheet-title,

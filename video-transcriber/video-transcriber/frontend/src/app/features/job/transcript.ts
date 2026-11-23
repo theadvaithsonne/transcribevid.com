@@ -19,6 +19,8 @@ import {
 import { FormsModule } from '@angular/forms';
 import { fmtTime, prefersReducedMotion } from '../../core/format';
 import { Segment, SegmentEdit } from '../../core/models';
+import { TidyService } from '../../core/tidy.service';
+import { hasFillerList, tidy } from '../../engine/export/tidy';
 import { I18nService } from '../../i18n/i18n.service';
 import { TPipe } from '../../i18n/t.pipe';
 
@@ -38,6 +40,8 @@ interface Row {
   uncertain: boolean;
   /** a warning mark after the line: it is unsure, and no single word in it is marked (there are no word timings) */
   flag: boolean;
+  /** the pencil is offered: false for a paragraph made of several lines (the tidy view), which has no single line to edit */
+  editable: boolean;
 }
 
 interface Block {
@@ -95,6 +99,8 @@ export class TranscriptView implements AfterViewChecked, AfterViewInit {
   hasMedia = input(false);
   /** the media is playing right now: only then is the "Follow playback" switch worth showing */
   playing = input(false);
+  /** the language the text is written in (its primary code, e.g. 'en'; 'en' after a translation): decides which filler sounds are removed */
+  language = input<string | null>(null);
 
   seek = output<number>();
   save = output<SegmentEdit[]>();
@@ -107,6 +113,19 @@ export class TranscriptView implements AfterViewChecked, AfterViewInit {
   editingId = signal<number | null>(null);
   draft = '';
   matchIdx = signal(0);
+
+  private tidySvc = inject(TidyService);
+  /** the "Remove filler sounds" and "Readable paragraphs" switches (kept for the session, off at first) */
+  fillers = this.tidySvc.fillers;
+  paragraphs = this.tidySvc.paragraphs;
+  /** the tidy copy is what is shown: a switch is on and the transcript is finished (a live one is shown as it arrives) */
+  tidyOn = computed(() => !this.live() && (this.fillers() || this.paragraphs()));
+  /** "Remove filler sounds" is on, but this language has no list, so the text stays as it is (the page says so) */
+  noFillerList = computed(() => this.fillers() && !hasFillerList(this.language()));
+  private tidyCache = new WeakMap<object, object | null>();
+  private tidyCacheLanguage = '';
+  /** the row at the top of the list when a switch was flipped: it is shown again at the top afterwards */
+  private anchorId: number | null = null;
 
   fmtTime = fmtTime;
   private injector = inject(Injector);
@@ -135,6 +154,54 @@ export class TranscriptView implements AfterViewChecked, AfterViewInit {
     return q ? new RegExp(escapeRe(q), 'gi') : null;
   });
 
+  /**
+   * The lines as they are shown: the stored lines, or their tidy copy (filler sounds removed, short lines joined into
+   * paragraphs; engine/export/tidy.ts). The stored lines are never changed: editing, Replace and saving work on them.
+   * `ids` are the ids of the shown rows, `owner` maps a stored line to the paragraph it is part of, `merged` are the
+   * paragraphs made of more than one line. All three are null while the stored lines are shown.
+   */
+  private view = computed(() => {
+    const stored = this.segments();
+    const none = { segs: stored, ids: null, owner: null, merged: null } as {
+      segs: Segment[];
+      ids: Set<number> | null;
+      owner: Map<number, number> | null;
+      merged: Set<number> | null;
+    };
+    if (!this.tidyOn()) return none;
+    const language = this.language();
+    if ((language ?? '') !== this.tidyCacheLanguage) {
+      this.tidyCacheLanguage = language ?? '';
+      this.tidyCache = new WeakMap();
+    }
+    const r = tidy(stored, { fillers: this.fillers(), paragraphs: this.paragraphs(), language, cache: this.tidyCache });
+    if (r.segments === stored) return none; // nothing to tidy (no list for this language, no paragraphs asked)
+    const ids = new Set(r.segments.map((s) => s.id));
+    const owner = new Map<number, number>();
+    const merged = new Set<number>();
+    r.sources?.forEach((lines, i) => {
+      if (lines.length < 2) return;
+      merged.add(r.segments[i].id);
+      for (const l of lines) owner.set(l.id, r.segments[i].id);
+    });
+    return { segs: r.segments, ids, owner, merged };
+  });
+  /** the lines that are on screen (see `view`) */
+  private shown = computed(() => this.view().segs);
+
+  /** The id of the shown row that carries stored line `id` (a paragraph carries all of its lines); null when that line is not shown. */
+  private shownId(id: number | null): number | null {
+    if (id === null) return null;
+    const v = this.view();
+    if (!v.ids) return id;
+    return v.owner?.get(id) ?? (v.ids.has(id) ? id : null);
+  }
+
+  /** The stored line `id`. */
+  private stored(id: number): Segment | undefined {
+    return this.segments().find((s) => s.id === id);
+  }
+
   /** The rows in the page. Unchanged segments keep the very same row object, so a live append only builds the new rows. */
   rows = computed<Row[]>(() => {
     const re = this.regex();
@@ -144,7 +211,8 @@ export class TranscriptView implements AfterViewChecked, AfterViewInit {
       this.cacheKey = key;
       this.cache = new WeakMap();
     }
-    const segs = this.segments();
+    const segs = this.shown();
+    const merged = this.view().merged;
     const n = Math.min(segs.length, this.limit());
     const out = new Array<Row>(n);
     for (let i = 0; i < n; i++) {
@@ -154,7 +222,7 @@ export class TranscriptView implements AfterViewChecked, AfterViewInit {
         const parts = this.buildParts(seg, re, showWords);
         const uncertain = seg.confidence != null && seg.confidence < 0.6;
         const marked = parts.some((p) => p.level);
-        row = { seg, time: fmtTime(seg.start), parts, rich: parts.length > 1 || !!parts[0]?.hit || marked, uncertain, flag: showWords && uncertain && !marked };
+        row = { seg, time: fmtTime(seg.start), parts, rich: parts.length > 1 || !!parts[0]?.hit || marked, uncertain, flag: showWords && uncertain && !marked, editable: !merged?.has(seg.id) };
         this.cache.set(seg, row);
       }
       out[i] = row;
@@ -173,9 +241,15 @@ export class TranscriptView implements AfterViewChecked, AfterViewInit {
     return out;
   });
 
+  /** the shown lines that contain the search text (what is highlighted and stepped through) */
   matches = computed(() => {
     const re = this.regex();
-    return re ? this.segments().filter((s) => { re.lastIndex = 0; return re.test(s.text); }).map((s) => s.id) : [];
+    return re ? this.shown().filter((s) => { re.lastIndex = 0; return re.test(s.text); }).map((s) => s.id) : [];
+  });
+  /** how many stored lines Replace would change (the same as `matches` unless a tidy switch is on) */
+  replaceCount = computed(() => {
+    const re = this.regex();
+    return re ? this.segments().filter((s) => { re.lastIndex = 0; return re.test(s.text); }).length : 0;
   });
   private currentMatchId = computed(() => this.matches()[this.matchIdx()] ?? null);
 
@@ -186,7 +260,7 @@ export class TranscriptView implements AfterViewChecked, AfterViewInit {
    */
   activeId = computed(() => {
     const forced = this.activeSegment();
-    return forced !== undefined ? forced : findActiveId(this.segments(), this.time());
+    return forced !== undefined ? this.shownId(forced) : findActiveId(this.shown(), this.time());
   });
 
   constructor() {
@@ -196,7 +270,7 @@ export class TranscriptView implements AfterViewChecked, AfterViewInit {
     });
     // new segments join the page at once when the page already shows everything (or the transcript is live)
     effect(() => {
-      const total = this.segments().length;
+      const total = this.shown().length;
       untracked(() => this.fill(total));
     });
     this.destroyRef.onDestroy(() => {
@@ -227,7 +301,7 @@ export class TranscriptView implements AfterViewChecked, AfterViewInit {
     if (!l) return;
     const left = this.distanceToEnd(l);
     this.stick = left < 140;
-    if (left < NEAR_END && !this.loadingMore && this.limit() < this.segments().length) {
+    if (left < NEAR_END && !this.loadingMore && this.limit() < this.shown().length) {
       this.loadingMore = true; // cleared once the new rows are in the page
       this.limit.update((n) => n + MORE_ROWS);
     }
@@ -285,7 +359,7 @@ export class TranscriptView implements AfterViewChecked, AfterViewInit {
 
   /** Makes sure the row for `id` is in the page; true when it already was. */
   private reveal(id: number) {
-    const segs = this.segments();
+    const segs = this.shown();
     const idx = segs.findIndex((s) => s.id === id);
     if (idx < 0 || idx < this.limit()) return idx >= 0;
     const want = Math.min(segs.length, idx + 40);
@@ -345,6 +419,52 @@ export class TranscriptView implements AfterViewChecked, AfterViewInit {
     clearTimeout(this.searchTimer);
     const n = value.trim().length;
     this.searchTimer = setTimeout(() => this.query.set(value), n === 0 ? 0 : n < 2 ? 350 : 140);
+  }
+
+  // ------------------------------------------------------------------ tidy text
+  /**
+   * Flips a "tidy text" switch. A line that is open in its editor is saved first (a paragraph has no single line to edit),
+   * and the line at the top of the list is shown at the top again afterwards, so the visitor does not lose their place.
+   */
+  setTidy(which: 'fillers' | 'paragraphs', on: boolean) {
+    const open = this.editingId();
+    if (open !== null) {
+      const seg = this.stored(open);
+      if (seg) this.commit(seg);
+      else this.editingId.set(null);
+    }
+    this.anchorId = this.topRowId();
+    (which === 'fillers' ? this.fillers : this.paragraphs).set(on);
+    afterNextRender(() => this.restoreAnchor(), { injector: this.injector });
+  }
+
+  /** The id of the row at the top of the list, null when there is none. */
+  private topRowId(): number | null {
+    const host = this.list()?.nativeElement;
+    if (!host || !this.selfScrolls(host)) return null;
+    const top = host.getBoundingClientRect().top;
+    for (const el of Array.from(host.querySelectorAll<HTMLElement>('.seg'))) {
+      if (el.getBoundingClientRect().bottom > top + 1) return Number(el.dataset['id']);
+    }
+    return null;
+  }
+
+  private restoreAnchor(retry = true) {
+    const id = this.anchorId;
+    this.anchorId = null;
+    const host = this.list()?.nativeElement;
+    if (id === null || !host || this.destroyed) return;
+    const target = this.shownId(id);
+    if (target === null || target === this.rows()[0]?.seg.id) return;
+    if (!this.reveal(target)) {
+      // the row is not in the page yet: draw it, then come back (once)
+      if (retry) {
+        this.anchorId = id;
+        afterNextRender(() => this.restoreAnchor(false), { injector: this.injector });
+      }
+      return;
+    }
+    this.rowEl(host, target)?.scrollIntoView({ block: 'start', behavior: 'auto' });
   }
 
   /** Escape in the search box empties it (and with it the highlighting) */
@@ -414,8 +534,9 @@ export class TranscriptView implements AfterViewChecked, AfterViewInit {
   commit(seg: Segment) {
     if (this.editingId() !== seg.id) return; // already committed/cancelled (blur fires after Enter)
     const text = this.draft.trim();
+    const stored = this.stored(seg.id) ?? seg; // a tidy row shows a copy: the change is compared with the stored line
     this.editingId.set(null);
-    if (text && text !== seg.text) this.save.emit([{ id: seg.id, text }]);
+    if (text && text !== stored.text) this.save.emit([{ id: seg.id, text }]);
   }
 
   /** Closes the editor without saving (its Cancel button; Escape does the same). */
@@ -427,7 +548,7 @@ export class TranscriptView implements AfterViewChecked, AfterViewInit {
   remove(seg: Segment) {
     if (!confirm(this.i18n.t('Delete this line from the transcript?'))) return;
     this.editingId.set(null);
-    this.save.emit([{ id: seg.id, text: seg.text, deleted: true }]);
+    this.save.emit([{ id: seg.id, text: (this.stored(seg.id) ?? seg).text, deleted: true }]);
   }
 
   /** The change in the open editor that is not saved yet (null when there is none): the page saves it when it is left. */
@@ -462,7 +583,7 @@ export class TranscriptView implements AfterViewChecked, AfterViewInit {
     const rowEl = target?.closest<HTMLElement>('.seg');
     if (!target || !rowEl) return;
     const id = Number(rowEl.dataset['id']);
-    const seg = this.segments().find((s) => s.id === id);
+    const seg = this.shown().find((s) => s.id === id);
     if (!seg) return;
     const btn = target.closest('button');
     if (btn) {
@@ -470,7 +591,9 @@ export class TranscriptView implements AfterViewChecked, AfterViewInit {
       if (act === 'seek') {
         if (this.hasMedia()) this.seek.emit(seg.start);
       } else if (act === 'edit') {
-        this.edit(seg);
+        // the editor opens on the stored line (a tidy row only shows a copy); a paragraph of several lines is not edited
+        const stored = this.stored(id);
+        if (stored && !this.view().merged?.has(id)) this.edit(stored);
       }
       return; // any other button (Delete segment) has its own handler
     }
