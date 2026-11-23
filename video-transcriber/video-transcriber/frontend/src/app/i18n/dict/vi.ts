@@ -377,6 +377,8 @@ const dict: Record<string, string> = {
   'File skipped': 'Đã bỏ qua tệp',
   'Files and transcripts exist only for your session. Export what you need before you leave. The only thing we keep is one anonymous running total of how many files have been transcribed on the site (a single number, shown in the page header); it is not linked to you, your files or your session. Details are in the [Privacy policy](/privacy).':
     'Tệp và bản gỡ băng chỉ tồn tại trong phiên của bạn. Hãy xuất những gì bạn cần trước khi rời đi. Thứ duy nhất chúng tôi giữ lại là một tổng số ẩn danh về số tệp đã được chuyển thành văn bản trên trang (chỉ một con số, hiển thị ở đầu trang); nó không liên kết với bạn, tệp hay phiên của bạn. Chi tiết có trong [Chính sách quyền riêng tư](/privacy).',
+  'Filler sounds are not removed for this language yet. The text stays as it is.':
+    'Chưa xóa tiếng ậm ừ cho ngôn ngữ này. Văn bản được giữ nguyên.',
   'Find it automatically': 'Tìm tự động',
   'first time only, also downloads the {size} MB word-timing model':
     'chỉ lần đầu, đồng thời tải mô hình mốc thời gian theo từng từ ({size} MB)',
@@ -414,6 +416,8 @@ const dict: Record<string, string> = {
   'Have a question, found a bug or want to suggest a feature? Write to {email}. Every message is read by the person who builds {brand}, and you will usually get an answer within a few working days.':
     'Bạn có câu hỏi, phát hiện lỗi hoặc muốn đề xuất tính năng? Hãy viết cho {email}. Mọi tin nhắn đều do người xây dựng {brand} đọc, và thường bạn sẽ nhận được phản hồi trong vòng vài ngày làm việc.',
   'Helps spell uncommon words correctly.': 'Giúp viết đúng các từ ít gặp.',
+  'Hides sounds like um and uh, in English, German, French, Spanish, Portuguese and Italian.':
+    'Ẩn các âm như “um” và “uh” trong tiếng Anh, Đức, Pháp, Tây Ban Nha, Bồ Đào Nha và Ý.',
   'High accuracy': 'Độ chính xác cao',
   'High accuracy (Large v3 Turbo) was not trained to translate and may give you the original language. For translation choose Standard or Best accuracy.':
     'Độ chính xác cao (Large v3 Turbo) không được huấn luyện để dịch và có thể trả về ngôn ngữ gốc. Để dịch, hãy chọn Tiêu chuẩn hoặc Độ chính xác cao nhất.',
@@ -457,6 +461,8 @@ const dict: Record<string, string> = {
   'Its data was deleted, including this transcript. Transcripts are only kept for the session that created them.':
     'Dữ liệu của nó đã bị xóa, bao gồm cả bản gỡ băng này. Bản gỡ băng chỉ được giữ trong phiên đã tạo ra chúng.',
   'Job not found': 'Không tìm thấy tác vụ',
+  'Joins the short lines into paragraphs. A new paragraph starts after a pause or about five sentences.':
+    'Gộp các dòng ngắn thành đoạn văn. Đoạn mới bắt đầu sau một quãng nghỉ hoặc khoảng năm câu.',
   'JSON (.json)': 'JSON (.json)',
   'just now': 'vừa xong',
   'Just the words, in paragraphs': 'Chỉ lời nói, chia theo đoạn',
@@ -608,6 +614,7 @@ const dict: Record<string, string> = {
   'Read the transcript with timestamps, see which words the model was unsure of, and correct them in place.':
     'Đọc bản gỡ băng có mốc thời gian, xem những từ mô hình chưa chắc chắn và sửa ngay tại chỗ.',
   'Read, edit, download': 'Đọc, sửa, tải xuống',
+  'Readable paragraphs': 'Đoạn văn dễ đọc',
   Ready: 'Sẵn sàng',
   'Ready to print or share': 'Sẵn sàng để in hoặc chia sẻ',
   'Ready to try it? [See all free tools](/tools) or [transcribe a file now](/).':
@@ -623,6 +630,7 @@ const dict: Record<string, string> = {
   'Related reading': 'Bài đọc liên quan',
   Remove: 'Gỡ bỏ',
   'Remove {name}': 'Gỡ bỏ {name}',
+  'Remove filler sounds': 'Xóa tiếng ậm ừ',
   'Removes it for good': 'Xóa vĩnh viễn',
   Rename: 'Đổi tên',
   Renamed: 'Đã đổi tên',
@@ -788,6 +796,11 @@ const dict: Record<string, string> = {
     'Bản gỡ băng này có độ tin cậy của mô hình thấp. Hãy nghe bản ghi và kiểm tra ngôn ngữ được nói trước khi dùng văn bản.',
   'This will take {wait} on this device (estimate). Keep the tab open until it finishes.':
     'Việc này sẽ mất {wait} trên thiết bị này (ước tính). Hãy để tab mở cho đến khi hoàn tất.',
+  'Tidy text': 'Chỉnh gọn văn bản',
+  'Tidy text changes only what you see and download. Your saved transcript is not changed.':
+    'Chỉnh gọn văn bản chỉ thay đổi những gì bạn thấy và tải xuống. Bản gỡ băng đã lưu của bạn không bị thay đổi.',
+  'Tidy text choices apply to downloads and Copy text. Subtitle files only lose the filler sounds.':
+    'Các lựa chọn này áp dụng cho các tệp tải xuống và “Sao chép văn bản”. Tệp phụ đề chỉ bị bỏ các tiếng ậm ừ.',
   Timestamps: 'Mốc thời gian',
   'Tips for the best results': 'Mẹo để có kết quả tốt nhất',
   'Tips for the best transcript': 'Mẹo để có bản gỡ băng tốt nhất',
@@ -838,6 +851,7 @@ const dict: Record<string, string> = {
   'The download stalled.': 'Quá trình tải xuống bị đình trệ.',
   'Time so far {time}': 'Thời gian đã qua {time}',
   'Translated to English': 'Đã dịch sang tiếng Anh',
+  'Turn off Readable paragraphs to edit a line.': 'Hãy tắt “Đoạn văn dễ đọc” để sửa một dòng.',
   'Waiting for the internet connection…': 'Đang chờ kết nối internet…',
   'Word document (.docx)': 'Tài liệu Word (.docx)',
   'Transcribed in {time}': 'Chuyển thành văn bản trong {time}',

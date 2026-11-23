@@ -377,6 +377,8 @@ const dict: Record<string, string> = {
   'File skipped': 'File ignorato',
   'Files and transcripts exist only for your session. Export what you need before you leave. The only thing we keep is one anonymous running total of how many files have been transcribed on the site (a single number, shown in the page header); it is not linked to you, your files or your session. Details are in the [Privacy policy](/privacy).':
     "File e trascrizioni esistono solo per la tua sessione. Esporta ciò che ti serve prima di andare via. L'unica cosa che conserviamo è un totale anonimo di quanti file sono stati trascritti sul sito (un solo numero, mostrato nell'intestazione della pagina); non è collegato a te, ai tuoi file né alla tua sessione. I dettagli sono nell'[Informativa sulla privacy](/privacy).",
+  'Filler sounds are not removed for this language yet. The text stays as it is.':
+    'I suoni di riempimento non vengono ancora rimossi per questa lingua. Il testo resta com’è.',
   'Find it automatically': 'Rilevala automaticamente',
   'first time only, also downloads the {size} MB word-timing model':
     'solo la prima volta, scarica anche il modello per i tempi per parola da {size} MB',
@@ -414,6 +416,8 @@ const dict: Record<string, string> = {
   'Have a question, found a bug or want to suggest a feature? Write to {email}. Every message is read by the person who builds {brand}, and you will usually get an answer within a few working days.':
     'Hai una domanda, hai trovato un errore o vuoi suggerire una funzione? Scrivi a {email}. Ogni messaggio viene letto da chi realizza {brand} e di solito ricevi una risposta entro pochi giorni lavorativi.',
   'Helps spell uncommon words correctly.': 'Aiuta a scrivere correttamente le parole insolite.',
+  'Hides sounds like um and uh, in English, German, French, Spanish, Portuguese and Italian.':
+    'Nasconde suoni come “um” e “uh” in inglese, tedesco, francese, spagnolo, portoghese e italiano.',
   'High accuracy': 'Alta precisione',
   'High accuracy (Large v3 Turbo) was not trained to translate and may give you the original language. For translation choose Standard or Best accuracy.':
     'Alta precisione (Large v3 Turbo) non è stato addestrato per tradurre e potrebbe restituire la lingua originale. Per la traduzione scegli Standard o Massima precisione.',
@@ -458,6 +462,8 @@ const dict: Record<string, string> = {
   'Its data was deleted, including this transcript. Transcripts are only kept for the session that created them.':
     'I suoi dati sono stati eliminati, compresa questa trascrizione. Le trascrizioni vengono conservate solo per la sessione che le ha create.',
   'Job not found': 'Lavoro non trovato',
+  'Joins the short lines into paragraphs. A new paragraph starts after a pause or about five sentences.':
+    'Unisce le righe brevi in paragrafi. Un nuovo paragrafo inizia dopo una pausa o dopo circa cinque frasi.',
   'JSON (.json)': 'JSON (.json)',
   'just now': 'proprio adesso',
   'Just the words, in paragraphs': 'Solo le parole, in paragrafi',
@@ -609,6 +615,7 @@ const dict: Record<string, string> = {
   'Read the transcript with timestamps, see which words the model was unsure of, and correct them in place.':
     'Leggi la trascrizione con i timestamp, vedi di quali parole il modello era incerto e correggile direttamente.',
   'Read, edit, download': 'Leggi, modifica, scarica',
+  'Readable paragraphs': 'Paragrafi leggibili',
   Ready: 'Pronto',
   'Ready to print or share': 'Pronto per stampare o condividere',
   'Ready to try it? [See all free tools](/tools) or [transcribe a file now](/).':
@@ -625,6 +632,7 @@ const dict: Record<string, string> = {
   'Related reading': 'Letture correlate',
   Remove: 'Rimuovi',
   'Remove {name}': 'Rimuovi {name}',
+  'Remove filler sounds': 'Rimuovi i suoni di riempimento',
   'Removes it for good': 'La elimina definitivamente',
   Rename: 'Rinomina',
   Renamed: 'Rinominata',
@@ -792,6 +800,11 @@ const dict: Record<string, string> = {
     'Questa trascrizione ha una bassa affidabilità del modello. Ascolta la registrazione e controlla la lingua parlata prima di usare il testo.',
   'This will take {wait} on this device (estimate). Keep the tab open until it finishes.':
     'Su questo dispositivo ci vorranno {wait} (stima). Tieni aperta la scheda finché non finisce.',
+  'Tidy text': 'Ripulisci il testo',
+  'Tidy text changes only what you see and download. Your saved transcript is not changed.':
+    'Ripulire il testo cambia solo ciò che vedi e scarichi. La trascrizione salvata non viene modificata.',
+  'Tidy text choices apply to downloads and Copy text. Subtitle files only lose the filler sounds.':
+    'Queste scelte valgono per i download e per “Copia il testo”. I file dei sottotitoli perdono solo i suoni di riempimento.',
   Timestamps: 'Timestamp',
   'Tips for the best results': 'Consigli per ottenere i migliori risultati',
   'Tips for the best transcript': 'Consigli per ottenere la trascrizione migliore',
@@ -842,6 +855,7 @@ const dict: Record<string, string> = {
   'The download stalled.': 'Il download si è bloccato.',
   'Time so far {time}': 'Tempo trascorso {time}',
   'Translated to English': 'Tradotto in inglese',
+  'Turn off Readable paragraphs to edit a line.': 'Disattiva “Paragrafi leggibili” per modificare una riga.',
   'Waiting for the internet connection…': 'In attesa della connessione a internet…',
   'Word document (.docx)': 'Documento Word (.docx)',
   'Transcribed in {time}': 'Trascritto in {time}',

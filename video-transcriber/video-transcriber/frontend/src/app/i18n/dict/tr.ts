@@ -373,6 +373,8 @@ const dict: Record<string, string> = {
   'File skipped': 'Dosya atlandı',
   'Files and transcripts exist only for your session. Export what you need before you leave. The only thing we keep is one anonymous running total of how many files have been transcribed on the site (a single number, shown in the page header); it is not linked to you, your files or your session. Details are in the [Privacy policy](/privacy).':
     'Dosyalar ve transkriptler yalnızca oturumunuz boyunca vardır. Ayrılmadan önce ihtiyacınız olanı dışa aktarın. Tuttuğumuz tek şey, sitede kaç dosyanın yazıya döküldüğünün anonim bir toplam sayısıdır (tek bir sayı, sayfa başlığında gösterilir); sizinle, dosyalarınızla veya oturumunuzla ilişkilendirilmez. Ayrıntılar [Gizlilik politikası](/privacy) sayfasındadır.',
+  'Filler sounds are not removed for this language yet. The text stays as it is.':
+    'Dolgu sesleri bu dil için henüz kaldırılmıyor. Metin olduğu gibi kalır.',
   'Find it automatically': 'Otomatik algılansın',
   'first time only, also downloads the {size} MB word-timing model':
     'yalnızca ilk seferde, ayrıca {size} MB’lık kelime zamanlama modelini de indirir',
@@ -411,6 +413,8 @@ const dict: Record<string, string> = {
     'Bir sorunuz mu var, bir hata mı buldunuz ya da bir özellik mi önermek istiyorsunuz? {email} adresine yazın. Her mesaj, {brand} uygulamasını geliştiren kişi tarafından okunur ve genellikle birkaç iş günü içinde yanıt alırsınız.',
   'Helps spell uncommon words correctly.':
     'Alışılmadık kelimelerin doğru yazılmasına yardımcı olur.',
+  'Hides sounds like um and uh, in English, German, French, Spanish, Portuguese and Italian.':
+    'İngilizce, Almanca, Fransızca, İspanyolca, Portekizce ve İtalyancada “um” ve “uh” gibi sesleri gizler.',
   'High accuracy': 'Yüksek doğruluk',
   'High accuracy (Large v3 Turbo) was not trained to translate and may give you the original language. For translation choose Standard or Best accuracy.':
     'Yüksek doğruluk (Large v3 Turbo) çeviri için eğitilmemiştir ve size özgün dili verebilir. Çeviri için Standart veya En yüksek doğruluk seçin.',
@@ -454,6 +458,8 @@ const dict: Record<string, string> = {
   'Its data was deleted, including this transcript. Transcripts are only kept for the session that created them.':
     'Verileri, bu transkript dahil, silindi. Transkriptler yalnızca onları oluşturan oturum boyunca saklanır.',
   'Job not found': 'İş bulunamadı',
+  'Joins the short lines into paragraphs. A new paragraph starts after a pause or about five sentences.':
+    'Kısa satırları paragraflara birleştirir. Yeni paragraf bir duraklamadan veya yaklaşık beş cümleden sonra başlar.',
   'JSON (.json)': 'JSON (.json)',
   'just now': 'az önce',
   'Just the words, in paragraphs': 'Yalnızca kelimeler, paragraflar hâlinde',
@@ -604,6 +610,7 @@ const dict: Record<string, string> = {
   'Read the transcript with timestamps, see which words the model was unsure of, and correct them in place.':
     'Transkripti zaman damgalarıyla okuyun, modelin emin olmadığı kelimeleri görün ve bunları yerinde düzeltin.',
   'Read, edit, download': 'Oku, düzenle, indir',
+  'Readable paragraphs': 'Okunaklı paragraflar',
   Ready: 'Hazır',
   'Ready to print or share': 'Yazdırmaya veya paylaşmaya hazır',
   'Ready to try it? [See all free tools](/tools) or [transcribe a file now](/).':
@@ -619,6 +626,7 @@ const dict: Record<string, string> = {
   'Related reading': 'İlgili okumalar',
   Remove: 'Kaldır',
   'Remove {name}': '{name} dosyasını kaldır',
+  'Remove filler sounds': 'Dolgu seslerini kaldır',
   'Removes it for good': 'Kalıcı olarak kaldırır',
   Rename: 'Yeniden adlandır',
   Renamed: 'Yeniden adlandırıldı',
@@ -783,6 +791,11 @@ const dict: Record<string, string> = {
     'Bu transkriptin model güveni düşük. Metni kullanmadan önce kaydı dinleyin ve konuşulan dili kontrol edin.',
   'This will take {wait} on this device (estimate). Keep the tab open until it finishes.':
     'Bu işlem bu cihazda {wait} sürecek (tahmini). Bitene kadar sekmeyi açık tutun.',
+  'Tidy text': 'Metni düzenle',
+  'Tidy text changes only what you see and download. Your saved transcript is not changed.':
+    'Metni düzenle seçeneği yalnızca gördüğünüz ve indirdiğiniz metni değiştirir. Kayıtlı transkriptiniz değişmez.',
+  'Tidy text choices apply to downloads and Copy text. Subtitle files only lose the filler sounds.':
+    'Bu seçimler indirmelere ve “Metni kopyala” düğmesine uygulanır. Altyazı dosyalarından yalnızca dolgu sesleri çıkarılır.',
   Timestamps: 'Zaman damgaları',
   'Tips for the best results': 'En iyi sonuçlar için ipuçları',
   'Tips for the best transcript': 'En iyi transkript için ipuçları',
@@ -832,6 +845,8 @@ const dict: Record<string, string> = {
   'The download stalled.': 'İndirme takıldı.',
   'Time so far {time}': 'Şimdiye kadar geçen süre {time}',
   'Translated to English': 'İngilizceye çevrildi',
+  'Turn off Readable paragraphs to edit a line.':
+    'Bir satırı düzenlemek için “Okunaklı paragraflar” seçeneğini kapatın.',
   'Waiting for the internet connection…': 'İnternet bağlantısı bekleniyor…',
   'Word document (.docx)': 'Word belgesi (.docx)',
   'Transcribed in {time}': '{time} içinde yazıya döküldü',

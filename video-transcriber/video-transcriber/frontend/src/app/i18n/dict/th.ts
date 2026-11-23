@@ -371,6 +371,8 @@ const dict: Record<string, string> = {
   'File skipped': 'ข้ามไฟล์แล้ว',
   'Files and transcripts exist only for your session. Export what you need before you leave. The only thing we keep is one anonymous running total of how many files have been transcribed on the site (a single number, shown in the page header); it is not linked to you, your files or your session. Details are in the [Privacy policy](/privacy).':
     'ไฟล์และข้อความถอดเสียงมีอยู่เฉพาะในเซสชันของคุณ ส่งออกสิ่งที่ต้องการก่อนออกจากหน้านี้ สิ่งเดียวที่เราเก็บไว้คือยอดรวมแบบไม่ระบุตัวตนหนึ่งตัวเลขว่ามีการถอดเสียงไฟล์บนเว็บไซต์ไปแล้วกี่ไฟล์ (ตัวเลขเดียว แสดงในส่วนหัวของหน้า) ซึ่งไม่เชื่อมโยงกับคุณ ไฟล์ของคุณ หรือเซสชันของคุณ รายละเอียดอยู่ใน[นโยบายความเป็นส่วนตัว](/privacy)',
+  'Filler sounds are not removed for this language yet. The text stays as it is.':
+    'ยังไม่ลบเสียงอ้ำอึ้งสำหรับภาษานี้ ข้อความจะคงเดิม',
   'Find it automatically': 'ตรวจจับอัตโนมัติ',
   'first time only, also downloads the {size} MB word-timing model':
     'ครั้งแรกเท่านั้น และจะดาวน์โหลดโมเดลเวลาระดับคำ {size} MB ด้วย',
@@ -408,6 +410,8 @@ const dict: Record<string, string> = {
   'Have a question, found a bug or want to suggest a feature? Write to {email}. Every message is read by the person who builds {brand}, and you will usually get an answer within a few working days.':
     'มีคำถาม พบข้อบกพร่อง หรืออยากเสนอฟีเจอร์ใช่ไหม? ส่งอีเมลถึง {email} ทุกข้อความมีคนที่สร้าง {brand} อ่านเอง และมักจะได้คำตอบภายในไม่กี่วันทำการ',
   'Helps spell uncommon words correctly.': 'ช่วยให้สะกดคำที่ไม่ค่อยพบได้ถูกต้อง',
+  'Hides sounds like um and uh, in English, German, French, Spanish, Portuguese and Italian.':
+    'ซ่อนเสียงเช่น “um” และ “uh” ในภาษาอังกฤษ เยอรมัน ฝรั่งเศส สเปน โปรตุเกส และอิตาลี',
   'High accuracy': 'แม่นยำสูง',
   'High accuracy (Large v3 Turbo) was not trained to translate and may give you the original language. For translation choose Standard or Best accuracy.':
     'แม่นยำสูง (Large v3 Turbo) ไม่ได้รับการฝึกให้แปล และอาจให้ผลเป็นภาษาต้นฉบับ สำหรับการแปล ให้เลือกมาตรฐานหรือแม่นยำที่สุด',
@@ -451,6 +455,8 @@ const dict: Record<string, string> = {
   'Its data was deleted, including this transcript. Transcripts are only kept for the session that created them.':
     'ข้อมูลของเซสชันถูกลบแล้ว รวมถึงข้อความถอดเสียงนี้ ข้อความถอดเสียงถูกเก็บไว้เฉพาะเซสชันที่สร้างขึ้นเท่านั้น',
   'Job not found': 'ไม่พบงาน',
+  'Joins the short lines into paragraphs. A new paragraph starts after a pause or about five sentences.':
+    'รวมบรรทัดสั้นๆ เป็นย่อหน้า ย่อหน้าใหม่จะเริ่มหลังหยุดพักหรือประมาณห้าประโยค',
   'JSON (.json)': 'JSON (.json)',
   'just now': 'เมื่อสักครู่',
   'Just the words, in paragraphs': 'เฉพาะคำพูด แบ่งเป็นย่อหน้า',
@@ -596,6 +602,7 @@ const dict: Record<string, string> = {
   'Read the transcript with timestamps, see which words the model was unsure of, and correct them in place.':
     'อ่านข้อความถอดเสียงพร้อมไทม์สแตมป์ ดูว่าโมเดลไม่มั่นใจคำใด และแก้ไขได้ตรงนั้นเลย',
   'Read, edit, download': 'อ่าน แก้ไข ดาวน์โหลด',
+  'Readable paragraphs': 'ย่อหน้าที่อ่านง่าย',
   Ready: 'พร้อม',
   'Ready to print or share': 'พร้อมพิมพ์หรือแชร์',
   'Ready to try it? [See all free tools](/tools) or [transcribe a file now](/).':
@@ -611,6 +618,7 @@ const dict: Record<string, string> = {
   'Related reading': 'บทความที่เกี่ยวข้อง',
   Remove: 'นำออก',
   'Remove {name}': 'นำ {name} ออก',
+  'Remove filler sounds': 'ลบเสียงอ้ำอึ้ง',
   'Removes it for good': 'ลบทิ้งถาวร',
   Rename: 'เปลี่ยนชื่อ',
   Renamed: 'เปลี่ยนชื่อแล้ว',
@@ -771,6 +779,11 @@ const dict: Record<string, string> = {
     'ข้อความถอดเสียงนี้โมเดลมีความมั่นใจต่ำ ฟังการบันทึกและตรวจสอบภาษาที่พูดก่อนนำข้อความไปใช้',
   'This will take {wait} on this device (estimate). Keep the tab open until it finishes.':
     'จะใช้เวลา {wait} บนอุปกรณ์นี้ (ค่าประมาณ) เปิดแท็บค้างไว้จนกว่าจะเสร็จ',
+  'Tidy text': 'จัดข้อความให้เรียบร้อย',
+  'Tidy text changes only what you see and download. Your saved transcript is not changed.':
+    'การจัดข้อความเปลี่ยนเฉพาะสิ่งที่คุณเห็นและดาวน์โหลด ข้อความถอดเสียงที่บันทึกไว้จะไม่เปลี่ยน',
+  'Tidy text choices apply to downloads and Copy text. Subtitle files only lose the filler sounds.':
+    'ตัวเลือกนี้ใช้กับไฟล์ที่ดาวน์โหลดและ “คัดลอกข้อความ” ไฟล์ซับไตเติ้ลจะถูกลบเฉพาะเสียงอ้ำอึ้ง',
   Timestamps: 'ไทม์สแตมป์',
   'Tips for the best results': 'เคล็ดลับเพื่อผลลัพธ์ที่ดีที่สุด',
   'Tips for the best transcript': 'เคล็ดลับเพื่อข้อความถอดเสียงที่ดีที่สุด',
@@ -820,6 +833,7 @@ const dict: Record<string, string> = {
   'The download stalled.': 'การดาวน์โหลดหยุดชะงัก',
   'Time so far {time}': 'เวลาที่ผ่านไป {time}',
   'Translated to English': 'แปลเป็นภาษาอังกฤษแล้ว',
+  'Turn off Readable paragraphs to edit a line.': 'ปิด “ย่อหน้าที่อ่านง่าย” เพื่อแก้ไขบรรทัด',
   'Waiting for the internet connection…': 'กำลังรอการเชื่อมต่ออินเทอร์เน็ต…',
   'Word document (.docx)': 'เอกสาร Word (.docx)',
   'Transcribed in {time}': 'ถอดเสียงเสร็จใน {time}',

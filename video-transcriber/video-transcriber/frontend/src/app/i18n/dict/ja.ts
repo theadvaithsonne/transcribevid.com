@@ -379,6 +379,8 @@ const dict: Record<string, string> = {
   'File skipped': 'ファイルをスキップしました',
   'Files and transcripts exist only for your session. Export what you need before you leave. The only thing we keep is one anonymous running total of how many files have been transcribed on the site (a single number, shown in the page header); it is not linked to you, your files or your session. Details are in the [Privacy policy](/privacy).':
     'ファイルと文字起こしは、そのセッションの間だけ存在します。ページを離れる前に、必要なものを書き出してください。当社が保持するのは、サイトで文字起こしされたファイルの数の匿名の累計1つだけです（ページ上部に表示される単一の数字）。これはお客様、お客様のファイル、セッションのいずれにも結び付けられていません。詳しくは[プライバシーポリシー](/privacy)をご覧ください。',
+  'Filler sounds are not removed for this language yet. The text stays as it is.':
+    'この言語では、フィラー音はまだ削除されません。テキストはそのまま表示されます。',
   'Find it automatically': '自動で見つける',
   'first time only, also downloads the {size} MB word-timing model':
     '初回のみ。単語ごとのタイミング用モデル（{size} MB）もダウンロードします',
@@ -416,6 +418,8 @@ const dict: Record<string, string> = {
   'Have a question, found a bug or want to suggest a feature? Write to {email}. Every message is read by the person who builds {brand}, and you will usually get an answer within a few working days.':
     'ご質問、不具合の発見、機能のご提案はありませんか？{email}までご連絡ください。すべてのメッセージは{brand}を作っている本人が読み、通常は数営業日以内に返信します。',
   'Helps spell uncommon words correctly.': 'めずらしい言葉を正しく表記するのに役立ちます。',
+  'Hides sounds like um and uh, in English, German, French, Spanish, Portuguese and Italian.':
+    '英語、ドイツ語、フランス語、スペイン語、ポルトガル語、イタリア語の「um」「uh」のような音を非表示にします。',
   'High accuracy': '高精度',
   'High accuracy (Large v3 Turbo) was not trained to translate and may give you the original language. For translation choose Standard or Best accuracy.':
     '「高精度」（Large v3 Turbo）は翻訳向けに訓練されておらず、元の言語のまま出力されることがあります。翻訳には「標準」または「最高精度」を選んでください。',
@@ -459,6 +463,8 @@ const dict: Record<string, string> = {
   'Its data was deleted, including this transcript. Transcripts are only kept for the session that created them.':
     'この文字起こしを含め、データは削除されました。文字起こしは、作成したセッションの間だけ保存されます。',
   'Job not found': 'ジョブが見つかりません',
+  'Joins the short lines into paragraphs. A new paragraph starts after a pause or about five sentences.':
+    '短い行を段落にまとめます。一定の間が空いたとき、または約5文ごとに新しい段落が始まります。',
   'JSON (.json)': 'JSON（.json）',
   'just now': 'たった今',
   'Just the words, in paragraphs': '言葉だけを、段落にまとめて',
@@ -608,6 +614,7 @@ const dict: Record<string, string> = {
   'Read the transcript with timestamps, see which words the model was unsure of, and correct them in place.':
     'タイムスタンプ付きの文字起こしを読み、モデルが自信を持てなかった単語を確認して、その場で直せます。',
   'Read, edit, download': '読む、直す、ダウンロードする',
+  'Readable paragraphs': '読みやすい段落',
   Ready: '準備完了',
   'Ready to print or share': '印刷や共有の準備ができました',
   'Ready to try it? [See all free tools](/tools) or [transcribe a file now](/).':
@@ -623,6 +630,7 @@ const dict: Record<string, string> = {
   'Related reading': '関連記事',
   Remove: '外す',
   'Remove {name}': '{name}を外す',
+  'Remove filler sounds': 'フィラー音を削除',
   'Removes it for good': '完全に削除されます',
   Rename: '名前を変更',
   Renamed: '名前を変更しました',
@@ -788,6 +796,11 @@ const dict: Record<string, string> = {
     'この文字起こしは、モデルの確信度が低くなっています。テキストを使う前に、録音を聞いて、話されている言語を確認してください。',
   'This will take {wait} on this device (estimate). Keep the tab open until it finishes.':
     'この端末では{wait}かかります（目安）。終わるまで、タブを開いたままにしてください。',
+  'Tidy text': 'テキストを整える',
+  'Tidy text changes only what you see and download. Your saved transcript is not changed.':
+    'テキストを整える設定は、画面の表示とダウンロードにのみ反映されます。保存された文字起こしは変更されません。',
+  'Tidy text choices apply to downloads and Copy text. Subtitle files only lose the filler sounds.':
+    'この設定はダウンロードと「テキストをコピー」に適用されます。字幕ファイルでは、フィラー音だけが取り除かれます。',
   Timestamps: 'タイムスタンプ',
   'Tips for the best results': '最良の結果を得るためのコツ',
   'Tips for the best transcript': '最良の文字起こしのためのコツ',
@@ -837,6 +850,7 @@ const dict: Record<string, string> = {
   'The download stalled.': 'ダウンロードが止まりました。',
   'Time so far {time}': '経過時間 {time}',
   'Translated to English': '英語に翻訳済み',
+  'Turn off Readable paragraphs to edit a line.': '行を編集するには、「読みやすい段落」をオフにしてください。',
   'Waiting for the internet connection…': 'インターネット接続を待っています…',
   'Word document (.docx)': 'Wordドキュメント（.docx）',
   'Transcribed in {time}': '文字起こし所要時間: {time}',

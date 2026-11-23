@@ -377,6 +377,8 @@ const dict: Record<string, string> = {
   'File skipped': 'File dilewati',
   'Files and transcripts exist only for your session. Export what you need before you leave. The only thing we keep is one anonymous running total of how many files have been transcribed on the site (a single number, shown in the page header); it is not linked to you, your files or your session. Details are in the [Privacy policy](/privacy).':
     'File dan transkrip hanya ada selama sesi Anda. Ekspor yang Anda perlukan sebelum pergi. Satu-satunya yang kami simpan adalah satu total berjalan anonim jumlah file yang telah ditranskripsikan di situs ini (satu angka, ditampilkan di header halaman); angka itu tidak terkait dengan Anda, file Anda, atau sesi Anda. Rinciannya ada di [Kebijakan privasi](/privacy).',
+  'Filler sounds are not removed for this language yet. The text stays as it is.':
+    'Bunyi pengisi belum dihapus untuk bahasa ini. Teksnya tetap apa adanya.',
   'Find it automatically': 'Temukan otomatis',
   'first time only, also downloads the {size} MB word-timing model':
     'hanya pertama kali, juga mengunduh model waktu per kata {size} MB',
@@ -414,6 +416,8 @@ const dict: Record<string, string> = {
   'Have a question, found a bug or want to suggest a feature? Write to {email}. Every message is read by the person who builds {brand}, and you will usually get an answer within a few working days.':
     'Punya pertanyaan, menemukan bug, atau ingin mengusulkan fitur? Tulis ke {email}. Setiap pesan dibaca oleh orang yang membuat {brand}, dan biasanya Anda akan mendapat jawaban dalam beberapa hari kerja.',
   'Helps spell uncommon words correctly.': 'Membantu mengeja kata yang tidak umum dengan benar.',
+  'Hides sounds like um and uh, in English, German, French, Spanish, Portuguese and Italian.':
+    'Menyembunyikan bunyi seperti “um” dan “uh” dalam bahasa Inggris, Jerman, Prancis, Spanyol, Portugis, dan Italia.',
   'High accuracy': 'Akurasi tinggi',
   'High accuracy (Large v3 Turbo) was not trained to translate and may give you the original language. For translation choose Standard or Best accuracy.':
     'Akurasi tinggi (Large v3 Turbo) tidak dilatih untuk menerjemahkan dan mungkin memberi Anda bahasa aslinya. Untuk terjemahan, pilih Standar atau Akurasi terbaik.',
@@ -457,6 +461,8 @@ const dict: Record<string, string> = {
   'Its data was deleted, including this transcript. Transcripts are only kept for the session that created them.':
     'Datanya telah dihapus, termasuk transkrip ini. Transkrip hanya disimpan selama sesi yang membuatnya.',
   'Job not found': 'Tugas tidak ditemukan',
+  'Joins the short lines into paragraphs. A new paragraph starts after a pause or about five sentences.':
+    'Menggabungkan baris-baris pendek menjadi paragraf. Paragraf baru dimulai setelah jeda atau sekitar lima kalimat.',
   'JSON (.json)': 'JSON (.json)',
   'just now': 'baru saja',
   'Just the words, in paragraphs': 'Hanya kata-katanya, dalam paragraf',
@@ -608,6 +614,7 @@ const dict: Record<string, string> = {
   'Read the transcript with timestamps, see which words the model was unsure of, and correct them in place.':
     'Baca transkrip dengan penanda waktu, lihat kata mana yang diragukan model, dan koreksi langsung di tempat.',
   'Read, edit, download': 'Baca, sunting, unduh',
+  'Readable paragraphs': 'Paragraf yang mudah dibaca',
   Ready: 'Siap',
   'Ready to print or share': 'Siap dicetak atau dibagikan',
   'Ready to try it? [See all free tools](/tools) or [transcribe a file now](/).':
@@ -623,6 +630,7 @@ const dict: Record<string, string> = {
   'Related reading': 'Bacaan terkait',
   Remove: 'Singkirkan',
   'Remove {name}': 'Singkirkan {name}',
+  'Remove filler sounds': 'Hapus bunyi pengisi',
   'Removes it for good': 'Dihapus selamanya',
   Rename: 'Ganti nama',
   Renamed: 'Nama diganti',
@@ -788,6 +796,11 @@ const dict: Record<string, string> = {
     'Transkrip ini memiliki keyakinan model yang rendah. Dengarkan rekaman dan periksa bahasa yang diucapkan sebelum menggunakan teksnya.',
   'This will take {wait} on this device (estimate). Keep the tab open until it finishes.':
     'Ini akan memakan waktu {wait} di perangkat ini (perkiraan). Biarkan tab terbuka sampai selesai.',
+  'Tidy text': 'Rapikan teks',
+  'Tidy text changes only what you see and download. Your saved transcript is not changed.':
+    'Rapikan teks hanya mengubah apa yang Anda lihat dan unduh. Transkrip tersimpan Anda tidak diubah.',
+  'Tidy text choices apply to downloads and Copy text. Subtitle files only lose the filler sounds.':
+    'Pilihan ini berlaku untuk unduhan dan “Salin teks”. File subtitle hanya kehilangan bunyi pengisinya.',
   Timestamps: 'Penanda waktu',
   'Tips for the best results': 'Tips untuk hasil terbaik',
   'Tips for the best transcript': 'Tips untuk transkrip terbaik',
@@ -837,6 +850,7 @@ const dict: Record<string, string> = {
   'The download stalled.': 'Pengunduhan terhenti.',
   'Time so far {time}': 'Waktu sejauh ini {time}',
   'Translated to English': 'Diterjemahkan ke bahasa Inggris',
+  'Turn off Readable paragraphs to edit a line.': 'Matikan “Paragraf yang mudah dibaca” untuk menyunting satu baris.',
   'Waiting for the internet connection…': 'Menunggu koneksi internet…',
   'Word document (.docx)': 'Dokumen Word (.docx)',
   'Transcribed in {time}': 'Ditranskripsikan dalam {time}',

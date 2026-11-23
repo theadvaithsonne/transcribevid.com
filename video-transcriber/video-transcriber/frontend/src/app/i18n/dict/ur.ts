@@ -375,6 +375,8 @@ const dict: Record<string, string> = {
   'File skipped': 'فائل چھوڑ دی گئی',
   'Files and transcripts exist only for your session. Export what you need before you leave. The only thing we keep is one anonymous running total of how many files have been transcribed on the site (a single number, shown in the page header); it is not linked to you, your files or your session. Details are in the [Privacy policy](/privacy).':
     'فائلیں اور ٹرانسکرپٹس صرف آپ کے سیشن کے لیے رہتے ہیں۔ جانے سے پہلے جو چاہیں ایکسپورٹ کر لیں۔ ہم صرف ایک چیز رکھتے ہیں: سائٹ پر اب تک کتنی فائلیں ٹرانسکرائب ہوئیں اس کا ایک گمنام مجموعہ (ایک ہی عدد، جو صفحے کے ہیڈر میں دکھایا جاتا ہے)؛ یہ آپ، آپ کی فائلوں یا آپ کے سیشن سے منسلک نہیں۔ تفصیل [رازداری کی پالیسی](/privacy) میں ہے۔',
+  'Filler sounds are not removed for this language yet. The text stays as it is.':
+    'اس زبان کے لیے ہچکچاہٹ کی آوازیں ابھی نہیں ہٹائی جاتیں۔ متن جیسا ہے ویسا ہی رہتا ہے۔',
   'Find it automatically': 'اسے خودکار طور پر تلاش کریں',
   'first time only, also downloads the {size} MB word-timing model':
     'صرف پہلی بار، ہر لفظ کے وقت کا {size} MB ماڈل بھی ڈاؤن لوڈ ہوتا ہے',
@@ -412,6 +414,8 @@ const dict: Record<string, string> = {
   'Have a question, found a bug or want to suggest a feature? Write to {email}. Every message is read by the person who builds {brand}, and you will usually get an answer within a few working days.':
     'کوئی سوال ہے، کوئی خرابی ملی ہے یا کوئی فیچر تجویز کرنا چاہتے ہیں؟ {email} پر لکھیں۔ ہر پیغام اسی شخص کے پاس پہنچتا ہے جو {brand} بناتا ہے، اور آپ کو عموماً چند کام کے دنوں میں جواب مل جاتا ہے۔',
   'Helps spell uncommon words correctly.': 'غیر معمولی الفاظ کے درست ہجے میں مدد کرتا ہے۔',
+  'Hides sounds like um and uh, in English, German, French, Spanish, Portuguese and Italian.':
+    'انگریزی، جرمن، فرانسیسی، ہسپانوی، پرتگالی اور اطالوی میں “um” اور “uh” جیسی آوازیں چھپاتا ہے۔',
   'High accuracy': 'اعلیٰ درستگی',
   'High accuracy (Large v3 Turbo) was not trained to translate and may give you the original language. For translation choose Standard or Best accuracy.':
     'اعلیٰ درستگی (Large v3 Turbo) کو ترجمہ کرنا نہیں سکھایا گیا تھا اور یہ آپ کو اصل زبان ہی دے سکتی ہے۔ ترجمے کے لیے معیاری یا بہترین درستگی چنیں۔',
@@ -455,6 +459,8 @@ const dict: Record<string, string> = {
   'Its data was deleted, including this transcript. Transcripts are only kept for the session that created them.':
     'اس کا ڈیٹا، بشمول یہ ٹرانسکرپٹ، حذف کر دیا گیا۔ ٹرانسکرپٹس صرف اسی سیشن کے لیے رکھے جاتے ہیں جس نے انہیں بنایا۔',
   'Job not found': 'ٹرانسکرپٹ نہیں ملا',
+  'Joins the short lines into paragraphs. A new paragraph starts after a pause or about five sentences.':
+    'چھوٹی لائنوں کو پیراگراف میں جوڑتا ہے۔ وقفے کے بعد یا تقریباً پانچ جملوں کے بعد نیا پیراگراف شروع ہوتا ہے۔',
   'JSON (.json)': 'JSON (.json)',
   'just now': 'ابھی ابھی',
   'Just the words, in paragraphs': 'صرف الفاظ، پیراگراف کی شکل میں',
@@ -605,6 +611,7 @@ const dict: Record<string, string> = {
   'Read the transcript with timestamps, see which words the model was unsure of, and correct them in place.':
     'ٹرانسکرپٹ کو ٹائم اسٹیمپ کے ساتھ پڑھیں، دیکھیں کہ ماڈل کن الفاظ پر غیر یقینی تھا، اور انہیں وہیں درست کریں۔',
   'Read, edit, download': 'پڑھیں، ایڈٹ کریں، ڈاؤن لوڈ کریں',
+  'Readable paragraphs': 'آسانی سے پڑھنے والے پیراگراف',
   Ready: 'تیار',
   'Ready to print or share': 'پرنٹ یا شیئر کرنے کے لیے تیار',
   'Ready to try it? [See all free tools](/tools) or [transcribe a file now](/).':
@@ -620,6 +627,7 @@ const dict: Record<string, string> = {
   'Related reading': 'متعلقہ مطالعہ',
   Remove: 'ہٹائیں',
   'Remove {name}': '{name} ہٹائیں',
+  'Remove filler sounds': 'ہچکچاہٹ کی آوازیں ہٹائیں',
   'Removes it for good': 'اسے ہمیشہ کے لیے ہٹا دیتا ہے',
   Rename: 'نام تبدیل کریں',
   Renamed: 'نام تبدیل ہو گیا',
@@ -782,6 +790,11 @@ const dict: Record<string, string> = {
     'اس ٹرانسکرپٹ پر ماڈل کا اعتماد کم ہے۔ متن استعمال کرنے سے پہلے ریکارڈنگ سنیں اور بولی جانے والی زبان جانچ لیں۔',
   'This will take {wait} on this device (estimate). Keep the tab open until it finishes.':
     'اس ڈیوائس پر اس میں {wait} لگیں گے (تخمینہ)۔ ختم ہونے تک ٹیب کھلا رکھیں۔',
+  'Tidy text': 'متن کو صاف کریں',
+  'Tidy text changes only what you see and download. Your saved transcript is not changed.':
+    'متن کو صاف کرنے کا اثر صرف اس پر ہوتا ہے جو آپ دیکھتے اور ڈاؤن لوڈ کرتے ہیں۔ آپ کا محفوظ شدہ ٹرانسکرپٹ نہیں بدلتا۔',
+  'Tidy text choices apply to downloads and Copy text. Subtitle files only lose the filler sounds.':
+    'یہ انتخاب ڈاؤن لوڈز اور “متن کاپی کریں” پر لاگو ہوتے ہیں۔ سب ٹائٹل فائلوں سے صرف ہچکچاہٹ کی آوازیں ہٹتی ہیں۔',
   Timestamps: 'ٹائم اسٹیمپ',
   'Tips for the best results': 'بہترین نتائج کے لیے مشورے',
   'Tips for the best transcript': 'بہترین ٹرانسکرپٹ کے لیے مشورے',
@@ -831,6 +844,7 @@ const dict: Record<string, string> = {
   'The download stalled.': 'ڈاؤن لوڈ اٹک گیا۔',
   'Time so far {time}': 'اب تک کا وقت {time}',
   'Translated to English': 'انگریزی میں ترجمہ کیا گیا',
+  'Turn off Readable paragraphs to edit a line.': 'کوئی لائن ایڈٹ کرنے کے لیے “آسانی سے پڑھنے والے پیراگراف” بند کریں۔',
   'Waiting for the internet connection…': 'انٹرنیٹ کنکشن کا انتظار ہے…',
   'Word document (.docx)': 'Word دستاویز (.docx)',
   'Transcribed in {time}': '{time} میں ٹرانسکرائب ہوا',
