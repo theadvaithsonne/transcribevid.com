@@ -26,6 +26,7 @@ import { RichText } from './i18n/rich-text';
 import { LocalePathPipe, TPipe } from './i18n/t.pipe';
 import { AdSlot } from './shared/ad-slot';
 import { Logo } from './shared/logo';
+import { SISTER_LINKS, SISTER_TITLE } from './shared/sister-site';
 import { ToolLabelPipe } from './shared/tool-label';
 import { Toasts } from './shared/toasts';
 
@@ -67,6 +68,10 @@ export class App {
   popOpen = signal(false);
   deleting = signal(false);
   readonly tagline = TAGLINE;
+  /** the link to the owner's other free tool (shared/sister-site.ts): public website only, never the self-hosted edition */
+  readonly sister = computed(() => (this.site.inBrowser() ? SISTER_LINKS[this.i18n.locale()] : null));
+  readonly sisterTitle = SISTER_TITLE;
+  readonly onHome = computed(() => this.i18n.page() === '/');
   readonly year = new Date().getFullYear();
   /** the page is shown in a translation (written with AI): the end of the page says so, with a way to report a mistake */
   readonly translated = computed(() => this.i18n.locale() !== DEFAULT_LOCALE);

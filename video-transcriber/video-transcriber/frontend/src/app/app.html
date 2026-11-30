@@ -66,13 +66,19 @@
 
 <div class="shell" [class.has-rail]="ads.reserved()">
   <header class="topbar">
-    <a [routerLink]="'/' | lp" class="brand" [attr.aria-label]="'{name} home' | t: { name: site.brand().name }" (click)="closeAll()">
-      <app-logo [size]="40" />
-      <span class="brand-text">
-        <span class="wordmark">Transcribe<b>Vid</b></span>
-        <span class="tagline">{{ tagline | t }}</span>
-      </span>
-    </a>
+    <div class="brand-block" [class.has-sister]="sister()">
+      <a [routerLink]="'/' | lp" class="brand" [attr.aria-label]="'{name} home' | t: { name: site.brand().name }" (click)="closeAll()">
+        <app-logo [size]="40" />
+        <span class="brand-text">
+          <span class="wordmark">Transcribe<b>Vid</b></span>
+          <span class="tagline">{{ tagline | t }}</span>
+        </span>
+      </a>
+      <!-- a new tab: leaving this one would stop a transcription that is running here -->
+      @if (sister(); as s) {
+        <a class="sister" [href]="s.href" target="_blank" [attr.rel]="onHome() ? 'noopener' : 'noopener nofollow'" [title]="sisterTitle" (click)="closeAll()">{{ s.label }}<span class="out" aria-hidden="true">↗</span></a>
+      }
+    </div>
     <span class="spacer"></span>
     <nav class="mainnav" [attr.aria-label]="'Main' | t">
       <a [routerLink]="'/' | lp" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }" class="navlink nav-home" (click)="closeAll()">{{ 'Transcribe' | t }}</a>
@@ -185,6 +191,9 @@
       @if (site.contactEmail(); as mail) {
         <a class="foot-mail" [href]="'mailto:' + mail">{{ mail }}</a>
       }
+      @if (sister(); as s) {
+        <a class="foot-sister" [href]="s.href" target="_blank" rel="noopener nofollow" [title]="sisterTitle">{{ s.label }}<span class="out" aria-hidden="true">↗</span></a>
+      }
     </nav>
     <nav class="foot-tools" [attr.aria-label]="'Free tools' | t">
       <span class="foot-tools-label">{{ 'Free tools:' | t }}</span>
@@ -206,6 +215,9 @@
         <a [routerLink]="'/guides' | lp" routerLinkActive="active" class="sheet-link" (click)="closeAll()">{{ 'Guides' | t }}</a>
         @if (site.logsEnabled() && !site.inBrowser()) {
           <a routerLink="/logs" routerLinkActive="active" class="sheet-link" (click)="closeAll()">Logs</a>
+        }
+        @if (sister(); as s) {
+          <a class="sheet-link sheet-sister" [href]="s.href" target="_blank" rel="noopener nofollow" [title]="sisterTitle" (click)="closeAll()">{{ s.label }}<span class="out" aria-hidden="true">↗</span></a>
         }
       </nav>
       @if (stats.visible()) {

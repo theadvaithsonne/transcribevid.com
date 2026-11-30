@@ -179,7 +179,7 @@ describe('App shell', () => {
       store.upsert(makeSummary({ id: 'a' }));
       stats(makeStats({ transcribed: 10 }));
       const order = Array.from(q('header.topbar')!.children).map((c) => c.className.split(' ')[0]);
-      expect(order[0]).toBe('brand');
+      expect(order[0]).toBe('brand-block'); // the brand link and, under it, the link to the owner's other tool
       expect(order.indexOf('spacer')).toBe(1);
       const after = order.slice(2);
       expect(after.indexOf('mainnav')).toBeLessThan(after.indexOf('counter'));
