@@ -1,5 +1,5 @@
 import { NgTemplateOutlet } from '@angular/common';
-import { Component, ElementRef, HostListener, afterNextRender, computed, inject, signal, viewChild } from '@angular/core';
+import { Component, DestroyRef, ElementRef, HostListener, afterNextRender, computed, inject, signal, viewChild } from '@angular/core';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { NavigationEnd, Router, RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 import { filter } from 'rxjs';
@@ -72,6 +72,10 @@ export class App {
   readonly sister = computed(() => (this.site.inBrowser() ? SISTER_LINKS[this.i18n.locale()] : null));
   readonly sisterTitle = SISTER_TITLE;
   readonly onHome = computed(() => this.i18n.page() === '/');
+  /** the header has room beside the logo for the link and its intro (otherwise it shows under the name) */
+  readonly promoFits = signal(false);
+  private spacer = viewChild<ElementRef<HTMLElement>>('spacer');
+  private promo = viewChild<ElementRef<HTMLElement>>('promo');
   readonly year = new Date().getFullYear();
   /** the page is shown in a translation (written with AI): the end of the page says so, with a way to report a mistake */
   readonly translated = computed(() => this.i18n.locale() !== DEFAULT_LOCALE);
@@ -124,6 +128,18 @@ export class App {
   readonly onJobPage = signal(false);
 
   constructor() {
+    // The room beside the logo changes with the window, the language and the counters' numbers, so it is measured:
+    // the link there is out of the flow (it never pushes anything), and is shown only while it fits.
+    const destroyed = inject(DestroyRef);
+    afterNextRender(() => {
+      const spacer = this.spacer()?.nativeElement;
+      const promo = this.promo()?.nativeElement;
+      if (!spacer || !promo || typeof ResizeObserver === 'undefined') return;
+      const watch = new ResizeObserver(() => this.promoFits.set(promo.offsetWidth > 0 && spacer.offsetWidth >= promo.offsetWidth + 4));
+      watch.observe(spacer);
+      watch.observe(promo);
+      destroyed.onDestroy(() => watch.disconnect());
+    });
     // any navigation (a row, a link, back/forward) closes whatever is open
     this.router.events
       .pipe(

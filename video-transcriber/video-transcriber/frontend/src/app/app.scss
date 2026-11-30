@@ -136,21 +136,12 @@ summary:focus-visible {
     .tagline {
       display: none;
     }
-    /* the logo sits in the middle of the two lines (a phone puts the link under the logo, so not there) */
-    @media (min-width: 561px) {
-      app-logo {
-        position: relative;
-        top: 8px;
-      }
-    }
   }
 }
 .sister {
-  /* a 24 px target, tucked into the free space under the name (which starts after the 40 px logo and the 12 px gap) */
+  /* only where there is no room beside the logo: a 24 px target under logo and name, never wider than the two */
   display: inline-block;
-  margin-top: -7px;
-  margin-inline-start: 52px;
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 600;
   line-height: 24px;
   white-space: nowrap;
@@ -174,8 +165,76 @@ summary:focus-visible {
   transform: scaleX(-1);
 }
 .spacer {
+  position: relative;
+  align-self: stretch;
   flex: 1;
   min-width: 0;
+}
+/* beside the logo: "Explore our other tool:" over the link, behind a thin divider. Out of the flow, so it pushes
+   nothing; hidden until it is known to fit (app.ts). */
+.promo {
+  position: absolute;
+  top: 50%;
+  inset-inline-start: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-inline-start: 10px;
+  border-inline-start: 1px solid var(--line-strong);
+  white-space: nowrap;
+  transform: translateY(-50%);
+  visibility: hidden;
+}
+.promo-intro {
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--muted);
+}
+.promo-link {
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 24px;
+  color: var(--text-strong);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  border-radius: 4px;
+  &:hover {
+    text-decoration-thickness: 2px;
+  }
+}
+.topbar.promo-fits {
+  .promo {
+    visibility: visible;
+  }
+  .sister {
+    display: none;
+  }
+}
+/* a little less air inside the tabs and a quieter "online now" pill make that room on laptop screens */
+@media (min-width: 1281px) {
+  .topbar.has-sister .navlink {
+    padding-inline: 11px;
+  }
+}
+@media (max-width: 1440px) {
+  .topbar.has-sister .counter.live .clabel {
+    display: none;
+  }
+}
+.sister-short {
+  display: inline-block; /* its own box: no underline under the prefix */
+  margin-inline-end: 4px;
+  font-weight: 500;
+  color: var(--muted);
+}
+.sheet-intro {
+  display: block;
+  margin-top: 8px;
+  padding: 8px 20px 0;
+  font-size: var(--fs-sm);
+  color: var(--muted);
 }
 .mainnav {
   display: flex;
@@ -742,9 +801,6 @@ summary:focus-visible {
   .topbar {
     gap: 8px;
   }
-  .sister {
-    margin-inline-start: 50px;
-  }
   .mainnav,
   .tmenu {
     display: none;
@@ -891,14 +947,6 @@ summary:focus-visible {
   .foot a.foot-mail,
   .foot a.foot-x {
     display: none;
-  }
-}
-@media (max-width: 560px) {
-  /* a phone: from the left edge, under logo and name, so it never makes the brand wider than they are */
-  .sister {
-    margin-top: 0;
-    margin-inline-start: 0;
-    font-size: 13px;
   }
 }
 @media (max-width: 400px) {

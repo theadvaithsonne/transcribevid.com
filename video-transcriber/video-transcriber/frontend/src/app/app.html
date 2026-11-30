@@ -65,7 +65,7 @@
 </ng-template>
 
 <div class="shell" [class.has-rail]="ads.reserved()">
-  <header class="topbar">
+  <header class="topbar" [class.has-sister]="sister()" [class.promo-fits]="promoFits()">
     <div class="brand-block" [class.has-sister]="sister()">
       <a [routerLink]="'/' | lp" class="brand" [attr.aria-label]="'{name} home' | t: { name: site.brand().name }" (click)="closeAll()">
         <app-logo [size]="40" />
@@ -76,10 +76,18 @@
       </a>
       <!-- a new tab: leaving this one would stop a transcription that is running here -->
       @if (sister(); as s) {
-        <a class="sister" [href]="s.href" target="_blank" [attr.rel]="onHome() ? 'noopener' : 'noopener nofollow'" [title]="sisterTitle" (click)="closeAll()">{{ s.label }}<span class="out" aria-hidden="true">↗</span></a>
+        <a class="sister" [href]="s.href" target="_blank" [attr.rel]="onHome() ? 'noopener' : 'noopener nofollow'" [title]="sisterTitle" (click)="closeAll()"><span class="sister-short">{{ s.short }}</span>{{ s.label }}<span class="out" aria-hidden="true">↗</span></a>
       }
     </div>
-    <span class="spacer"></span>
+    <!-- the free room between the logo and the tabs: the link with its intro stands here whenever it fits (fitPromo) -->
+    <span class="spacer" #spacer>
+      @if (sister(); as s) {
+        <span class="promo" #promo>
+          <span class="promo-intro">{{ s.intro }}</span>
+          <a class="promo-link" [href]="s.href" target="_blank" [attr.rel]="onHome() ? 'noopener' : 'noopener nofollow'" [title]="sisterTitle" (click)="closeAll()">{{ s.label }}<span class="out" aria-hidden="true">↗</span></a>
+        </span>
+      }
+    </span>
     <nav class="mainnav" [attr.aria-label]="'Main' | t">
       <a [routerLink]="'/' | lp" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }" class="navlink nav-home" (click)="closeAll()">{{ 'Transcribe' | t }}</a>
       <a [routerLink]="'/how-it-works' | lp" routerLinkActive="active" class="navlink" (click)="closeAll()">{{ 'How it works' | t }}</a>
@@ -217,6 +225,7 @@
           <a routerLink="/logs" routerLinkActive="active" class="sheet-link" (click)="closeAll()">Logs</a>
         }
         @if (sister(); as s) {
+          <span class="sheet-intro">{{ s.intro }}</span>
           <a class="sheet-link sheet-sister" [href]="s.href" target="_blank" rel="noopener nofollow" [title]="sisterTitle" (click)="closeAll()">{{ s.label }}<span class="out" aria-hidden="true">↗</span></a>
         }
       </nav>
