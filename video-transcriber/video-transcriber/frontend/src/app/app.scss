@@ -728,7 +728,8 @@ summary:focus-visible {
 
 /* ---------------------------------------------------------------------------------------- mobile menu sheet (only on narrow windows) */
 .scrim,
-.sheet {
+.sheet,
+.sheet-theme {
   display: none;
 }
 
@@ -949,25 +950,54 @@ summary:focus-visible {
     display: none;
   }
 }
-@media (max-width: 400px) {
-  .wordmark {
-    font-size: 23px;
-  }
-}
-/* the very smallest phones: a slightly tighter header so nothing runs off the side */
-@media (max-width: 350px) {
+/* phones: logo and name, language, theme and menu buttons must fit every width from 320 px up, in all 16 languages.
+   Measured before this block (the website before the resizer link had the same numbers): the row needed 372 px at 320-350
+   and 404 px at 351-400, so on a 360 px phone the menu button was half outside the screen and at 320 px it was gone. Now:
+   a 4 px gap, 44 px buttons and a name that scales with the screen (23 px at 420 px wide, 18 px at 340 px and below);
+   under 360 px even that is too wide for four buttons, so the theme button moves into the menu (.sheet-theme). */
+@media (max-width: 420px) {
   .topbar {
-    gap: 6px;
+    gap: 4px;
   }
   .brand {
     gap: 8px;
   }
   .wordmark {
-    font-size: 20px;
+    font-size: clamp(18px, 5.3vw, 23px);
   }
-  .theme-btn,
+  .theme-btn {
+    min-width: 44px;
+    min-height: 44px;
+    padding: 8px 10px;
+  }
   .menu-btn {
     min-width: 44px;
     min-height: 44px;
+  }
+}
+@media (max-width: 359px) {
+  .theme-btn {
+    display: none;
+  }
+  .sheet-theme {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    min-height: 56px;
+    margin: 14px 0 0;
+    padding: 0 18px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--r-md);
+    background: var(--surface);
+    color: var(--text-strong);
+    font: inherit;
+    font-size: 19px;
+    font-weight: 600;
+    text-align: start;
+    cursor: pointer;
+    &:hover {
+      background: var(--surface-2);
+    }
   }
 }

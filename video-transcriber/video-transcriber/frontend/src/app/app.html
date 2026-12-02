@@ -229,6 +229,18 @@
           <a class="sheet-link sheet-sister" [href]="s.href" target="_blank" rel="noopener nofollow" [title]="sisterTitle" (click)="closeAll()">{{ s.label }}<span class="out" aria-hidden="true">↗</span></a>
         }
       </nav>
+      <!-- phones under 360 px: the header has no room for the theme button, so it is a row here (app.scss, .sheet-theme) -->
+      <button type="button" class="sheet-theme" (click)="toggleTheme()">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          @if (theme.theme() === 'dark') {
+            <circle cx="12" cy="12" r="4.2" />
+            <path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7" />
+          } @else {
+            <path d="M20 14.2A8.2 8.2 0 019.8 4a8.2 8.2 0 1010.2 10.2z" />
+          }
+        </svg>
+        <span>{{ theme.theme() === 'dark' ? ('Switch to light theme' | t) : ('Switch to dark theme' | t) }}</span>
+      </button>
       @if (stats.visible()) {
         <div class="sheet-counter" role="img" [attr.aria-label]="stats.ariaLabel()" [attr.title]="stats.title()">
           <ng-container *ngTemplateOutlet="counterBody" />

@@ -107,3 +107,10 @@
     display: none;
   }
 }
+/* phones: a 44 px button (22 px globe, 10 px each side, 1 px border) so the header fits from 320 px up (see app.scss) */
+@media (max-width: 420px) {
+  .lang > summary {
+    min-height: 44px;
+    padding: 0 10px;
+  }
+}
