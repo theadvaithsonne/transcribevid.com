@@ -22,7 +22,8 @@ Git push never deploys. A deploy happens only when the owner says "deploy" for t
    2026, 510 kB until the 29 pages, the tidy-text switches and the burn-in feature of 24 November 2026 took the build to 532 kB raw and
    139 kB compressed). The route table (title, description and browser description of every tool page) is what grows with each page:
    before the next batch of pages move the page descriptions out of the first download instead of raising the line again.
-5. `node ../scripts/audit-prerender.mjs` must say every page is clean.
+5. `node scripts/audit-prerender.mjs`, run from `video-transcriber/video-transcriber` (not from `frontend`: it looks for `frontend/dist/frontend/browser`
+   under the current folder), must say every page is clean.
 
 ## Keep the earlier versions' files (so open pages do not break)
 
