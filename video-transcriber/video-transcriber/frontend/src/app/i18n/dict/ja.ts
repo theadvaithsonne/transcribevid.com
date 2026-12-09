@@ -66,20 +66,14 @@ const dict: Record<string, string> = {
     '{brand}は、{city}を拠点とする**{name}**（{role}）が作り、運営しています。誰もが最高の文字起こし体験を得られるように作りました。最初のクリックからスムーズで、アカウントの作成は不要、じゃまにならないすっきりした画面です。',
   '{brand} is for a general audience and is not directed to children under 13.':
     '{brand}は一般のお客様向けで、13歳未満のお子様を対象としていません。',
-  '{brand} is free because it shows ads, served by Google AdSense. Ads appear only on information pages (home, How it works, FAQ and the tool pages). No ad is shown while a file is being transcribed or beside your transcript, and never on the privacy, terms or logs pages.':
-    '{brand}は、Google AdSenseで配信される広告によって無料で提供されています。広告は、情報ページ（ホーム、使い方、よくある質問、各ツールのページ）にのみ表示されます。ファイルの文字起こし中や、文字起こし結果のそばには広告を表示せず、プライバシー、利用規約、ログのページにも表示しません。',
   '{brand} is free to use. The [Privacy policy](/privacy) explains what happens to your files.':
     '{brand}は無料でご利用いただけます。ファイルがどう扱われるかは、[プライバシーポリシー](/privacy)で説明しています。',
   '{brand} is funded by ads shown on its information pages (Google AdSense). Because your own device does the transcription, there is no server cost for each file, and that is what keeps the service free and unlimited. The [Privacy policy](/privacy) explains what the ads use and how to choose your settings.':
     '{brand}は、情報ページに表示される広告（Google AdSense）で運営されています。文字起こしはお使いの端末で行われるため、ファイルごとのサーバー費用がかからず、それがサービスを無料かつ無制限に保っています。広告が何を利用し、設定をどう選べるかは、[プライバシーポリシー](/privacy)で説明しています。',
   '{brand} turns the speech in a video or audio file into text with timestamps, in three simple steps.':
     '{brand}は、動画や音声ファイルの話し声を、3つの簡単なステップでタイムスタンプ付きのテキストにします。',
-  '{brand} turns the speech in videos, audio files and voice recordings into accurate, timestamped text. It is free, there is no limit on how many files you transcribe, and you do not need an account: choose a file above, press Transcribe and read the result.':
-    '{brand}は、動画、音声ファイル、ボイスレコーディングの話し声を、正確でタイムスタンプ付きのテキストにします。無料で、文字起こしできるファイル数に上限はなく、アカウントも不要です。上でファイルを選び、「文字起こしを開始」を押して、結果をお読みください。',
   '{brand} turns video and audio files into text, right in your browser: the recognition runs on your device, and your files are not uploaded to us. It is free to use and needs no account. It is funded by ads on information pages (Google AdSense; see the [Privacy policy](/privacy)). We may change, limit or stop features at any time.':
     '{brand}は、動画や音声ファイルをブラウザー上でテキストにします。認識はお使いの端末で行われ、ファイルが当社にアップロードされることはありません。無料で、アカウントも不要です。情報ページに表示される広告（Google AdSense。[プライバシーポリシー](/privacy)をご覧ください）で運営されています。当社は、機能をいつでも変更、制限、または終了することがあります。',
-  '{brand} turns video and audio into accurate, timestamped text for free. There is no sign-up, no sign-in and no watermark: open the page, choose a file and read your transcript.':
-    '{brand}は、動画や音声を、正確でタイムスタンプ付きのテキストに無料で変換します。登録もログインも透かしもありません。ページを開き、ファイルを選んで、文字起こしをお読みください。',
   '{brand} turns video and audio into text, right in your browser. This page explains what that involves for your data, in plain words. In short: Your file never leaves your device. Your transcripts are kept in this browser only, there is no account, and the site sets no cookies of its own. Ads appear only on information pages, and are served by Google, which uses cookies.':
     '{brand}は、動画や音声をブラウザー上でテキストにします。このページでは、それがお客様のデータにとって何を意味するのかを、わかりやすい言葉で説明します。要点は次のとおりです。ファイルがお使いの端末から出ることはありません。文字起こしはこのブラウザー内にのみ保存され、アカウントはなく、当サイト自身はCookieを設定しません。広告は情報ページにのみ表示され、Cookieを使用するGoogleによって配信されます。',
   '{done} of {total}': '{done} / {total}',
@@ -389,8 +383,6 @@ const dict: Record<string, string> = {
   'Enter saves · Esc cancels': 'Enterで保存 · Escでキャンセル',
   'Every line has a time. Play the media from any line to hear what was said.':
     'すべての行に時刻が付きます。任意の行からメディアを再生すると、話された内容を聞けます。',
-  'Every page does the same job: it turns the speech in a video or audio file into text with a timestamp on each line, in more than 50 languages, with no sign-up. Pick the one that matches the file you have or what you want to make.':
-    'どのページも同じ働きをします。動画や音声ファイルの話し声を、各行にタイムスタンプを付けたテキストにします。50を超える言語に対応し、登録は不要です。お手持ちのファイルや作りたいものに合うページを選んでください。',
   'Experimental: compare on your audio; chunk timestamps':
     '実験的：お使いの音声で比較してください。チャンク単位のタイムスタンプ',
   'Experimental: larger model; chunk timestamps':
@@ -972,8 +964,6 @@ const dict: Record<string, string> = {
     'これらのルールに違反した場合、当社はアクセスをブロックすることがあります。',
   'We may update these terms. The new version appears on this page with a new "Last updated" date, and applies from then on.':
     '当社は、本規約を更新することがあります。新しい版は、新しい「最終更新日」とともにこのページに掲載され、その時点から適用されます。',
-  'We never send your file, your transcript or any personal information to Google.':
-    'お客様のファイル、文字起こし、個人情報をGoogleに送信することは一切ありません。',
   'Web subtitles (.vtt)': 'Web字幕（.vtt）',
   'What people use it for': '主な使い道',
   'What you can do with it': 'できること',

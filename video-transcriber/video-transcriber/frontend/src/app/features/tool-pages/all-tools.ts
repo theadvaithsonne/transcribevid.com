@@ -24,7 +24,7 @@ import { TOOL_GROUPS, TOOL_PAGES } from './tool-pages.list';
         <h1 class="page-title">{{ 'All free video and audio to text tools' | t }}</h1>
         <p class="lede">
           {{
-            'Every page does the same job: it turns the speech in a video or audio file into text with a timestamp on each line, in more than 50 languages, with no sign-up. Pick the one that matches the file you have or what you want to make.'
+            'Choose a workflow by file type, spoken language or output. Language tools select the spoken language for you, and subtitle tools put the matching download format first.'
               | t
           }}
         </p>

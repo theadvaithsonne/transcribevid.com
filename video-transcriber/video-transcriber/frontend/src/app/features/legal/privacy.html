@@ -77,7 +77,7 @@
 
     <h2>{{ '6. Advertising' | t }}</h2>
     <p>
-      {{ '{brand} is free because it shows ads, served by Google AdSense. Ads appear only on information pages (home, How it works, FAQ and the tool pages). No ad is shown while a file is being transcribed or beside your transcript, and never on the privacy, terms or logs pages.' | t: { brand: site.brand().name } }}
+      {{ '{brand} is free because it shows ads, served by Google AdSense. Ads can appear on the home page, How it works, the FAQ, tool pages and guides. No ad is shown while a file is being transcribed or beside your transcript, and never on the privacy, terms or logs pages.' | t: { brand: site.brand().name } }}
     </p>
     <ul>
       <li>
@@ -86,7 +86,7 @@
       <li>
         <app-rich [text]="T.optOut | t" />
       </li>
-      <li>{{ 'We never send your file, your transcript or any personal information to Google.' | t }}</li>
+      <li>{{ 'Your media files and transcripts stay in your browser. When ads load, Google and other advertising partners may place or read cookies, use web beacons and collect IP addresses, device or browser identifiers, and interactions with ads. They use this data to deliver and measure ads, prevent fraud, and personalise ads where permitted.' | t }}</li>
       <li>
         {{ 'In the EEA, the UK and Switzerland, and in some US states, Google\'s certified consent message asks for your choice when ads load.' | t }}
         @if (ads.configured) {

@@ -72,7 +72,6 @@ export const TOOL_CONTENT_LOADERS: Readonly<Record<string, Loader>> = {
   'translate-hindi-audio-to-english': () => import('./translate-hindi-audio-to-english'),
   'subtitle-generator-for-reels': () => import('./subtitle-generator-for-reels'),
   'speech-to-text': () => import('./speech-to-text'),
-  'whisper-online': () => import('./whisper-online'),
   'avi-to-text': () => import('./avi-to-text'),
   'mkv-to-text': () => import('./mkv-to-text'),
   'flac-to-text': () => import('./flac-to-text'),

@@ -67,20 +67,14 @@ const dict: Record<string, string> = {
     '{brand} do **{name}**, {role} tại {city}, xây dựng và vận hành. Tôi tạo ra nó để mang đến cho mọi người trải nghiệm chuyển giọng nói thành văn bản tốt nhất có thể: liền mạch từ cú nhấp đầu tiên, không cần tạo tài khoản, và một giao diện gọn gàng không gây vướng víu.',
   '{brand} is for a general audience and is not directed to children under 13.':
     '{brand} dành cho mọi đối tượng và không hướng đến trẻ em dưới 13 tuổi.',
-  '{brand} is free because it shows ads, served by Google AdSense. Ads appear only on information pages (home, How it works, FAQ and the tool pages). No ad is shown while a file is being transcribed or beside your transcript, and never on the privacy, terms or logs pages.':
-    '{brand} miễn phí vì có hiển thị quảng cáo, do Google AdSense cung cấp. Quảng cáo chỉ xuất hiện ở các trang thông tin (Trang chủ, Cách hoạt động, Câu hỏi thường gặp và các trang công cụ). Không có quảng cáo nào hiển thị khi tệp đang được chuyển thành văn bản, cũng như bên cạnh bản gỡ băng của bạn, và không bao giờ xuất hiện ở các trang quyền riêng tư, điều khoản hay nhật ký (logs).',
   '{brand} is free to use. The [Privacy policy](/privacy) explains what happens to your files.':
     '{brand} miễn phí sử dụng. [Chính sách quyền riêng tư](/privacy) giải thích điều gì xảy ra với tệp của bạn.',
   '{brand} is funded by ads shown on its information pages (Google AdSense). Because your own device does the transcription, there is no server cost for each file, and that is what keeps the service free and unlimited. The [Privacy policy](/privacy) explains what the ads use and how to choose your settings.':
     '{brand} được tài trợ bằng quảng cáo hiển thị trên các trang thông tin (Google AdSense). Vì chính thiết bị của bạn thực hiện việc chuyển thành văn bản nên không phát sinh chi phí máy chủ cho mỗi tệp, và đó là điều giúp dịch vụ luôn miễn phí và không giới hạn. [Chính sách quyền riêng tư](/privacy) giải thích quảng cáo sử dụng những gì và cách chọn thiết lập của bạn.',
   '{brand} turns the speech in a video or audio file into text with timestamps, in three simple steps.':
     '{brand} chuyển giọng nói trong tệp video hoặc âm thanh thành văn bản có mốc thời gian, qua ba bước đơn giản.',
-  '{brand} turns the speech in videos, audio files and voice recordings into accurate, timestamped text. It is free, there is no limit on how many files you transcribe, and you do not need an account: choose a file above, press Transcribe and read the result.':
-    '{brand} chuyển giọng nói trong video, tệp âm thanh và bản ghi âm thành văn bản chính xác, có mốc thời gian. Dịch vụ miễn phí, không giới hạn số tệp bạn chuyển và bạn không cần tài khoản: hãy chọn tệp ở trên, nhấn Chuyển thành văn bản rồi đọc kết quả.',
   '{brand} turns video and audio files into text, right in your browser: the recognition runs on your device, and your files are not uploaded to us. It is free to use and needs no account. It is funded by ads on information pages (Google AdSense; see the [Privacy policy](/privacy)). We may change, limit or stop features at any time.':
     '{brand} chuyển tệp video và âm thanh thành văn bản ngay trong trình duyệt của bạn: quá trình nhận dạng chạy trên thiết bị của bạn và tệp của bạn không được tải lên chỗ chúng tôi. Dịch vụ miễn phí và không cần tài khoản. Dịch vụ được tài trợ bằng quảng cáo trên các trang thông tin (Google AdSense; xem [Chính sách quyền riêng tư](/privacy)). Chúng tôi có thể thay đổi, hạn chế hoặc ngừng các tính năng bất cứ lúc nào.',
-  '{brand} turns video and audio into accurate, timestamped text for free. There is no sign-up, no sign-in and no watermark: open the page, choose a file and read your transcript.':
-    '{brand} chuyển video và âm thanh thành văn bản chính xác, có mốc thời gian, hoàn toàn miễn phí. Không cần đăng ký, không cần đăng nhập và không có hình mờ: mở trang, chọn tệp và đọc bản gỡ băng của bạn.',
   '{brand} turns video and audio into text, right in your browser. This page explains what that involves for your data, in plain words. In short: Your file never leaves your device. Your transcripts are kept in this browser only, there is no account, and the site sets no cookies of its own. Ads appear only on information pages, and are served by Google, which uses cookies.':
     '{brand} chuyển video và âm thanh thành văn bản ngay trong trình duyệt của bạn. Trang này giải thích bằng ngôn từ đơn giản điều đó có ý nghĩa gì với dữ liệu của bạn. Tóm lại: Tệp của bạn không bao giờ rời khỏi thiết bị. Bản gỡ băng của bạn chỉ được lưu trong trình duyệt này, không có tài khoản và trang web không tự đặt cookie. Quảng cáo chỉ xuất hiện ở các trang thông tin, do Google cung cấp và Google sử dụng cookie.',
   '{done} of {total}': '{done}/{total}',
@@ -387,8 +381,6 @@ const dict: Record<string, string> = {
   'Enter saves · Esc cancels': 'Enter để lưu · Esc để hủy',
   'Every line has a time. Play the media from any line to hear what was said.':
     'Mỗi dòng đều có thời gian. Hãy phát tệp từ bất kỳ dòng nào để nghe lại điều đã nói.',
-  'Every page does the same job: it turns the speech in a video or audio file into text with a timestamp on each line, in more than 50 languages, with no sign-up. Pick the one that matches the file you have or what you want to make.':
-    'Trang nào cũng làm cùng một việc: chuyển giọng nói trong tệp video hoặc âm thanh thành văn bản có mốc thời gian ở mỗi dòng, bằng hơn 50 ngôn ngữ, không cần đăng ký. Hãy chọn trang phù hợp với tệp bạn có hoặc thứ bạn muốn tạo.',
   'Experimental: compare on your audio; chunk timestamps':
     'Thử nghiệm: hãy so sánh trên âm thanh của bạn; mốc thời gian theo đoạn',
   'Experimental: larger model; chunk timestamps':
@@ -974,8 +966,6 @@ const dict: Record<string, string> = {
     'Chúng tôi có thể chặn quyền truy cập nếu các quy tắc này bị vi phạm.',
   'We may update these terms. The new version appears on this page with a new "Last updated" date, and applies from then on.':
     'Chúng tôi có thể cập nhật các điều khoản này. Phiên bản mới xuất hiện trên trang này kèm ngày “Cập nhật lần cuối” mới và có hiệu lực từ thời điểm đó.',
-  'We never send your file, your transcript or any personal information to Google.':
-    'Chúng tôi không bao giờ gửi tệp, bản gỡ băng hay bất kỳ thông tin cá nhân nào của bạn cho Google.',
   'Web subtitles (.vtt)': 'Phụ đề web (.vtt)',
   'What people use it for': 'Mọi người dùng nó để làm gì',
   'What you can do with it': 'Bạn có thể làm gì với nó',

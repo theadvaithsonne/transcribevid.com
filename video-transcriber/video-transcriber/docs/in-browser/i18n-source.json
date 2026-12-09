@@ -14,14 +14,14 @@
     "{brand} is a general-audience service and is not directed to children under 13 (or under 16 in the EU where applicable).",
     "{brand} is built and run by **{name}**, {role} based in {city}. I built it to give people the best possible transcription experience: seamless from the first click, with no account to create, and a clean interface that stays out of the way.",
     "{brand} is for a general audience and is not directed to children under 13.",
-    "{brand} is free because it shows ads, served by Google AdSense. Ads appear only on information pages (home, How it works, FAQ and the tool pages). No ad is shown while a file is being transcribed or beside your transcript, and never on the privacy, terms or logs pages.",
+    "{brand} is free because it shows ads, served by Google AdSense. Ads can appear on the home page, How it works, the FAQ, tool pages and guides. No ad is shown while a file is being transcribed or beside your transcript, and never on the privacy, terms or logs pages.",
     "{brand} is free to use. The [Privacy policy](/privacy) explains what happens to your files.",
     "{brand} is funded by ads shown on its information pages (Google AdSense). Because your own device does the transcription, there is no server cost for each file, and that is what keeps the service free and unlimited. The [Privacy policy](/privacy) explains what the ads use and how to choose your settings.",
+    "{brand} turns speech in videos, audio files and voice recordings into timestamped text. Accuracy varies by language, audio quality and the model you select. Choose a file above and press Transcribe to get a draft you can review and edit.",
     "{brand} turns the speech in a video or audio file into text with timestamps, in three simple steps.",
-    "{brand} turns the speech in videos, audio files and voice recordings into accurate, timestamped text. It is free, there is no limit on how many files you transcribe, and you do not need an account: choose a file above, press Transcribe and read the result.",
     "{brand} turns video and audio files into text, right in your browser: the recognition runs on your device, and your files are not uploaded to us. It is free to use and needs no account. It is funded by ads on information pages (Google AdSense; see the [Privacy policy](/privacy)). We may change, limit or stop features at any time.",
-    "{brand} turns video and audio into accurate, timestamped text for free. There is no sign-up, no sign-in and no watermark: open the page, choose a file and read your transcript.",
     "{brand} turns video and audio into text, right in your browser. This page explains what that involves for your data, in plain words. In short: Your file never leaves your device. Your transcripts are kept in this browser only, there is no account, and the site sets no cookies of its own. Ads appear only on information pages, and are served by Google, which uses cookies.",
+    "{brand} turns video and audio into timestamped text for free. Transcription accuracy varies by language and recording quality. Choose a file to start, with no account or watermark.",
     "{done} of {total}",
     "{duration} (estimate)",
     "{formats} and more.",
@@ -209,6 +209,7 @@
     "Choose a file",
     "Choose a file first",
     "Choose a format",
+    "Choose a workflow by file type, spoken language or output. Language tools select the spoken language for you, and subtitle tools put the matching download format first.",
     "Choose between faster and more accurate models, depending on your device and how much time you have.",
     "Choose Fastest, Standard, High accuracy or Best accuracy: Fastest is quickest, Best accuracy makes the fewest mistakes.",
     "Choose the spoken language or leave it on auto-detect. You can also translate speech into English.",
@@ -276,7 +277,6 @@
     "Enter saves · Esc cancels",
     "Every language in its own script: English in English letters, Hindi in Devanagari. Choose Hinglish to write Hindi in English letters.",
     "Every line has a time. Play the media from any line to hear what was said.",
-    "Every page does the same job: it turns the speech in a video or audio file into text with a timestamp on each line, in more than 50 languages, with no sign-up. Pick the one that matches the file you have or what you want to make.",
     "Experimental: compare on your audio; chunk timestamps",
     "Experimental: larger model; chunk timestamps",
     "Export",
@@ -733,7 +733,6 @@
     "We keep nothing of yours on our side: apart from the single running total, nothing about your use is stored by us.",
     "We may block access if these rules are broken.",
     "We may update these terms. The new version appears on this page with a new \"Last updated\" date, and applies from then on.",
-    "We never send your file, your transcript or any personal information to Google.",
     "Web subtitles (.vtt)",
     "What people use it for",
     "What you can do with it",
@@ -779,6 +778,7 @@
     "Your files are uploaded to our server so they can be processed there. They are kept only for your session and deleted automatically when it ends, or right away when you press **Delete my data now** in the Transcripts menu. There is no account and no tracking, and the only cookie is one essential session cookie (no analytics or advertising cookies).",
     "Your files never leave this device. Transcripts are kept in this browser only and deleted automatically after {idle} of inactivity, or when you press \"Delete my data now\". Export what you need before you leave.",
     "Your files never leave this device. Transcripts are kept in this browser only and deleted automatically when the session ends, or when you press \"Delete my data now\". Export what you need before you leave.",
+    "Your media files and transcripts stay in your browser. When ads load, Google and other advertising partners may place or read cookies, use web beacons and collect IP addresses, device or browser identifiers, and interactions with ads. They use this data to deliver and measure ads, prevent fraud, and personalise ads where permitted.",
     "Your session ends in {mins} min. Export what you need.",
     "Your session has ended",
     "Your session has ended and its data was deleted. You can start a new transcription.",
@@ -1197,7 +1197,7 @@
     },
     "/video-to-text": {
       "title": "Free Video to Text Converter, No Login",
-      "description": "Convert video to text for free. Get an accurate, timestamped transcript in 50+ languages. No login, no daily limit. Download SRT, VTT, TXT or PDF.",
+      "description": "Convert video to a timestamped transcript in 50+ languages. Review the draft and download SRT, VTT, TXT or PDF. Free, with no login.",
       "label": "Video to text"
     },
     "/vietnamese-audio-to-text": {
@@ -1229,11 +1229,6 @@
       "title": "WhatsApp Voice Message to Text, Free",
       "description": "Turn a WhatsApp voice message into text for free. Save the voice note, drop it in, read it in 50+ languages including Hindi. No login, no account.",
       "label": "WhatsApp voice message to text"
-    },
-    "/whisper-online": {
-      "title": "Whisper Online: Free Transcription, No Login",
-      "description": "Use the open Whisper speech model online: add audio or video, get a timestamped transcript in 50+ languages. Free, no login, no install. TXT, SRT, VTT, PDF.",
-      "label": "Whisper online"
     },
     "/youtube-subtitle-generator": {
       "title": "YouTube Subtitle Generator: Free SRT File",

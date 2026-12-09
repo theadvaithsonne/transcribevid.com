@@ -108,6 +108,7 @@ describe('routes', () => {
         'transcribe-video-to-text',
         'whatsapp-voice-note-to-text',
         'podcast-to-text',
+        'whisper-online',
         '',
         'jobs/:id',
         'how-it-works',

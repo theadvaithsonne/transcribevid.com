@@ -2252,9 +2252,6 @@
     <loc>https://transcribevid.com/speech-to-text</loc>
   </url>
   <url>
-    <loc>https://transcribevid.com/whisper-online</loc>
-  </url>
-  <url>
     <loc>https://transcribevid.com/wav-to-text</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://transcribevid.com/wav-to-text"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://transcribevid.com/es/wav-a-texto"/>

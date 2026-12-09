@@ -140,6 +140,7 @@ const HEADERS =
   I18N.languages.map((l) => `\n# A visitor's own transcript page in ${l}: never indexed, always revalidated.\n/${l}/jobs/*\n  X-Robots-Tag: noindex, nofollow\n  Cache-Control: no-cache\n`).join('') +
   I18N.languages.map((l) => `\n# Every ${l} page names its language (the home page is /${l}, the others are below it).\n/${l}\n  Content-Language: ${l}\n/${l}/*\n  Content-Language: ${l}\n`).join('');
 const MERGED_PAGES = [
+  ['/whisper-online', '/guides/what-is-whisper'],
   ['/transcribe-video-to-text', '/video-to-text'],
   ['/whatsapp-voice-note-to-text', '/whatsapp-voice-message-to-text'],
   ['/podcast-to-text', '/podcast-transcript-generator'],

@@ -155,6 +155,7 @@ export const routes: Routes = [
   { path: 'transcribe-video-to-text', redirectTo: 'video-to-text', pathMatch: 'full' },
   { path: 'whatsapp-voice-note-to-text', redirectTo: 'whatsapp-voice-message-to-text', pathMatch: 'full' },
   { path: 'podcast-to-text', redirectTo: 'podcast-transcript-generator', pathMatch: 'full' },
+  { path: 'whisper-online', redirectTo: 'guides/what-is-whisper', pathMatch: 'full' },
   ...appPages,
   ...(environment.languages ? localizedRoutes(appPages, { available: AVAILABLE, notFound: notFoundRoute }) : []),
   notFoundRoute,

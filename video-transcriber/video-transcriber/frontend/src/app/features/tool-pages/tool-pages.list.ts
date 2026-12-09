@@ -50,7 +50,7 @@ export const TOOL_PAGE_ENTRIES: readonly ToolPageLink[] = [
     label: 'Video to text',
     title: 'Free Video to Text Converter, No Login',
     description:
-      'Convert video to text for free. Get an accurate, timestamped transcript in 50+ languages. No login, no daily limit. Download SRT, VTT, TXT or PDF.',
+      'Convert video to a timestamped transcript in 50+ languages. Review the draft and download SRT, VTT, TXT or PDF. Free, with no login.',
     footer: true,
     browser: {
       title: 'Video to Text: Free, No Upload, No Login',
@@ -124,18 +124,6 @@ export const TOOL_PAGE_ENTRIES: readonly ToolPageLink[] = [
       title: 'Speech to Text Converter: Free, No Limit',
       description:
         'Convert speech to text from any recording or video. Free, no login, no upload, 50+ languages. Timestamps, editing, and TXT, SRT, VTT or PDF downloads.',
-    },
-  },
-  {
-    path: '/whisper-online',
-    group: 'core',
-    label: 'Whisper online',
-    title: 'Whisper Online: Free Transcription, No Login',
-    description:
-      'Use the open Whisper speech model online: add audio or video, get a timestamped transcript in 50+ languages. Free, no login, no install. TXT, SRT, VTT, PDF.',
-    browser: {
-      description:
-        'Run the open Whisper speech model in your browser: add audio or video, get a timestamped transcript in 50+ languages. Free, no login, no upload. TXT, SRT, PDF.',
     },
   },
   // ---------------------------------------------------------------- by file type
@@ -331,6 +319,7 @@ export const TOOL_PAGE_ENTRIES: readonly ToolPageLink[] = [
   },
   {
     path: '/youtube-subtitle-generator',
+    preset: { subtitleFormat: 'srt' },
     group: 'subtitles',
     label: 'YouTube subtitle generator',
     title: 'YouTube Subtitle Generator: Free SRT File',

@@ -66,20 +66,14 @@ const dict: Record<string, string> = {
     '{brand} को **{name}** ने बनाया है और वही इसे चलाते हैं ({role}, {city} में स्थित)। मैंने इसे इसलिए बनाया कि लोगों को ट्रांसक्रिप्शन का सबसे अच्छा अनुभव मिले: पहले क्लिक से ही आसान, बिना अकाउंट बनाए, और एक साफ़-सुथरे इंटरफ़ेस के साथ जो रास्ते में न आए।',
   '{brand} is for a general audience and is not directed to children under 13.':
     '{brand} आम लोगों के लिए है और 13 साल से कम उम्र के बच्चों के लिए नहीं है।',
-  '{brand} is free because it shows ads, served by Google AdSense. Ads appear only on information pages (home, How it works, FAQ and the tool pages). No ad is shown while a file is being transcribed or beside your transcript, and never on the privacy, terms or logs pages.':
-    '{brand} मुफ़्त है क्योंकि इसमें विज्ञापन दिखते हैं, जो Google AdSense से आते हैं। विज्ञापन सिर्फ़ जानकारी वाले पेजों (होम, यह कैसे काम करता है, अक्सर पूछे जाने वाले सवाल और टूल पेज) पर दिखते हैं। फ़ाइल ट्रांसक्राइब होते समय या आपकी ट्रांसक्रिप्ट के बगल में कोई विज्ञापन नहीं दिखता, और प्राइवेसी, शर्तों या लॉग पेज पर कभी नहीं।',
   '{brand} is free to use. The [Privacy policy](/privacy) explains what happens to your files.':
     '{brand} इस्तेमाल करने के लिए मुफ़्त है। आपकी फ़ाइलों का क्या होता है, यह [प्राइवेसी पॉलिसी](/privacy) में बताया गया है।',
   '{brand} is funded by ads shown on its information pages (Google AdSense). Because your own device does the transcription, there is no server cost for each file, and that is what keeps the service free and unlimited. The [Privacy policy](/privacy) explains what the ads use and how to choose your settings.':
     '{brand} का खर्च जानकारी वाले पेजों पर दिखने वाले विज्ञापनों (Google AdSense) से चलता है। ट्रांसक्रिप्शन आपका अपना डिवाइस करता है, इसलिए हर फ़ाइल के लिए सर्वर का कोई खर्च नहीं आता, और यही सेवा को मुफ़्त और असीमित रखता है। विज्ञापन क्या इस्तेमाल करते हैं और आप अपनी सेटिंग कैसे चुन सकते हैं, यह [प्राइवेसी पॉलिसी](/privacy) में बताया गया है।',
   '{brand} turns the speech in a video or audio file into text with timestamps, in three simple steps.':
     '{brand} तीन आसान चरणों में किसी वीडियो या ऑडियो फ़ाइल की बोली को टाइमस्टैम्प वाले टेक्स्ट में बदलता है।',
-  '{brand} turns the speech in videos, audio files and voice recordings into accurate, timestamped text. It is free, there is no limit on how many files you transcribe, and you do not need an account: choose a file above, press Transcribe and read the result.':
-    '{brand} वीडियो, ऑडियो फ़ाइलों और वॉइस रिकॉर्डिंग की बोली को सटीक, टाइमस्टैम्प वाले टेक्स्ट में बदलता है। यह मुफ़्त है, कितनी भी फ़ाइलें ट्रांसक्राइब करने की कोई सीमा नहीं है, और अकाउंट की ज़रूरत नहीं: ऊपर फ़ाइल चुनें, ट्रांसक्राइब करें दबाएँ और नतीजा पढ़ें।',
   '{brand} turns video and audio files into text, right in your browser: the recognition runs on your device, and your files are not uploaded to us. It is free to use and needs no account. It is funded by ads on information pages (Google AdSense; see the [Privacy policy](/privacy)). We may change, limit or stop features at any time.':
     '{brand} वीडियो और ऑडियो फ़ाइलों को सीधे आपके ब्राउज़र में टेक्स्ट में बदलता है: पहचान का काम आपके डिवाइस पर होता है, और आपकी फ़ाइलें हमें अपलोड नहीं होतीं। इसका इस्तेमाल मुफ़्त है और अकाउंट की ज़रूरत नहीं। इसका खर्च जानकारी वाले पेजों पर दिखने वाले विज्ञापनों (Google AdSense; [प्राइवेसी पॉलिसी](/privacy) देखें) से चलता है। हम किसी भी समय सुविधाएँ बदल, सीमित या बंद कर सकते हैं।',
-  '{brand} turns video and audio into accurate, timestamped text for free. There is no sign-up, no sign-in and no watermark: open the page, choose a file and read your transcript.':
-    '{brand} वीडियो और ऑडियो को मुफ़्त में सटीक, टाइमस्टैम्प वाले टेक्स्ट में बदलता है। न साइन-अप, न साइन-इन और न कोई वॉटरमार्क: पेज खोलें, फ़ाइल चुनें और अपनी ट्रांसक्रिप्ट पढ़ें।',
   '{brand} turns video and audio into text, right in your browser. This page explains what that involves for your data, in plain words. In short: Your file never leaves your device. Your transcripts are kept in this browser only, there is no account, and the site sets no cookies of its own. Ads appear only on information pages, and are served by Google, which uses cookies.':
     '{brand} वीडियो और ऑडियो को सीधे आपके ब्राउज़र में टेक्स्ट में बदलता है। यह पेज आम भाषा में बताता है कि इसमें आपके डेटा का क्या होता है। संक्षेप में: आपकी फ़ाइल आपके डिवाइस से बाहर नहीं जाती। आपकी ट्रांसक्रिप्ट सिर्फ़ इसी ब्राउज़र में रहती हैं, कोई अकाउंट नहीं है, और साइट अपनी कोई कुकी नहीं लगाती। विज्ञापन सिर्फ़ जानकारी वाले पेजों पर दिखते हैं, और Google उन्हें दिखाता है, जो कुकी का इस्तेमाल करता है।',
   '{done} of {total}': '{total} में से {done}',
@@ -389,8 +383,6 @@ const dict: Record<string, string> = {
   'Enter saves · Esc cancels': 'Enter से सेव, Esc से रद्द',
   'Every line has a time. Play the media from any line to hear what was said.':
     'हर लाइन के साथ समय होता है। किसी भी लाइन से मीडिया चलाकर सुनें कि क्या कहा गया।',
-  'Every page does the same job: it turns the speech in a video or audio file into text with a timestamp on each line, in more than 50 languages, with no sign-up. Pick the one that matches the file you have or what you want to make.':
-    'हर पेज एक ही काम करता है: वह वीडियो या ऑडियो फ़ाइल की बोली को टेक्स्ट में बदलता है, हर लाइन पर टाइमस्टैम्प के साथ, 50 से ज़्यादा भाषाओं में, बिना साइन-अप के। वह पेज चुनें जो आपकी फ़ाइल या आपके बनाने के मक़सद से मेल खाता हो।',
   'Experimental: compare on your audio; chunk timestamps':
     'प्रयोगात्मक: अपनी ऑडियो पर तुलना करें; खंड-स्तर के टाइमस्टैम्प',
   'Experimental: larger model; chunk timestamps': 'प्रयोगात्मक: बड़ा मॉडल; खंड-स्तर के टाइमस्टैम्प',
@@ -967,8 +959,6 @@ const dict: Record<string, string> = {
   'We may block access if these rules are broken.': 'ये नियम टूटने पर हम पहुँच रोक सकते हैं।',
   'We may update these terms. The new version appears on this page with a new "Last updated" date, and applies from then on.':
     'हम ये शर्तें अपडेट कर सकते हैं। नया संस्करण इसी पेज पर नई "आख़िरी बार अपडेट" तारीख के साथ दिखता है, और तभी से लागू होता है।',
-  'We never send your file, your transcript or any personal information to Google.':
-    'हम आपकी फ़ाइल, ट्रांसक्रिप्ट या कोई निजी जानकारी Google को कभी नहीं भेजते।',
   'Web subtitles (.vtt)': 'वेब सबटाइटल (.vtt)',
   'What people use it for': 'लोग इसे किसलिए इस्तेमाल करते हैं',
   'What you can do with it': 'आप इससे क्या कर सकते हैं',

@@ -66,20 +66,14 @@ const dict: Record<string, string> = {
     '{brand} তৈরি ও পরিচালনা করেন **{name}**, {role} (অবস্থান: {city})। আমি এটি তৈরি করেছি মানুষকে সম্ভাব্য সেরা ট্রান্সক্রিপশনের অভিজ্ঞতা দিতে: প্রথম ক্লিক থেকেই মসৃণ, কোনো অ্যাকাউন্ট তৈরির ঝামেলা ছাড়া, আর এমন একটি পরিচ্ছন্ন ইন্টারফেস যা কাজের পথে বাধা হয়ে দাঁড়ায় না।',
   '{brand} is for a general audience and is not directed to children under 13.':
     '{brand} সাধারণ দর্শকদের জন্য এবং এটি 13 বছরের কম বয়সী শিশুদের উদ্দেশে নয়।',
-  '{brand} is free because it shows ads, served by Google AdSense. Ads appear only on information pages (home, How it works, FAQ and the tool pages). No ad is shown while a file is being transcribed or beside your transcript, and never on the privacy, terms or logs pages.':
-    '{brand} বিনামূল্যে, কারণ এতে বিজ্ঞাপন দেখানো হয়, যা পরিবেশন করে Google AdSense। বিজ্ঞাপন দেখা যায় কেবল তথ্যের পৃষ্ঠায় (হোম, কীভাবে কাজ করে, সচরাচর প্রশ্ন ও টুলের পৃষ্ঠা)। ফাইল ট্রান্সক্রাইব হওয়ার সময় বা আপনার ট্রান্সক্রিপ্টের পাশে কোনো বিজ্ঞাপন দেখানো হয় না, আর গোপনীয়তা, শর্তাবলি বা লগের পৃষ্ঠায় কখনোই নয়।',
   '{brand} is free to use. The [Privacy policy](/privacy) explains what happens to your files.':
     '{brand} ব্যবহার বিনামূল্যে। আপনার ফাইলের কী হয়, তা ব্যাখ্যা করা আছে [গোপনীয়তা নীতি](/privacy) পৃষ্ঠায়।',
   '{brand} is funded by ads shown on its information pages (Google AdSense). Because your own device does the transcription, there is no server cost for each file, and that is what keeps the service free and unlimited. The [Privacy policy](/privacy) explains what the ads use and how to choose your settings.':
     '{brand}-এর অর্থায়ন আসে তথ্যের পৃষ্ঠায় দেখানো বিজ্ঞাপন থেকে (Google AdSense)। যেহেতু ট্রান্সক্রিপশন আপনার নিজের ডিভাইসেই হয়, তাই প্রতিটি ফাইলের জন্য সার্ভারের কোনো খরচ নেই, আর সেটাই সেবাটিকে বিনামূল্যে ও সীমাহীন রাখে। বিজ্ঞাপন কী ব্যবহার করে এবং আপনার সেটিং কীভাবে বেছে নেবেন, তা ব্যাখ্যা করা আছে [গোপনীয়তা নীতি](/privacy) পৃষ্ঠায়।',
   '{brand} turns the speech in a video or audio file into text with timestamps, in three simple steps.':
     '{brand} তিনটি সহজ ধাপে ভিডিও বা অডিও ফাইলের কথাকে টাইমস্ট্যাম্পসহ টেক্সটে রূপান্তর করে।',
-  '{brand} turns the speech in videos, audio files and voice recordings into accurate, timestamped text. It is free, there is no limit on how many files you transcribe, and you do not need an account: choose a file above, press Transcribe and read the result.':
-    '{brand} ভিডিও, অডিও ফাইল ও ভয়েস রেকর্ডিংয়ের কথাকে নির্ভুল, টাইমস্ট্যাম্পযুক্ত টেক্সটে রূপান্তর করে। এটি বিনামূল্যে, কত ফাইল ট্রান্সক্রাইব করবেন তার কোনো সীমা নেই, আর অ্যাকাউন্টও লাগে না: ওপরে একটি ফাইল বেছে নিন, ট্রান্সক্রাইব করুন চাপুন এবং ফলাফল পড়ুন।',
   '{brand} turns video and audio files into text, right in your browser: the recognition runs on your device, and your files are not uploaded to us. It is free to use and needs no account. It is funded by ads on information pages (Google AdSense; see the [Privacy policy](/privacy)). We may change, limit or stop features at any time.':
     '{brand} আপনার ব্রাউজারেই ভিডিও ও অডিও ফাইলকে টেক্সটে রূপান্তর করে: শনাক্তকরণ চলে আপনার ডিভাইসে, আর আপনার ফাইল আমাদের কাছে আপলোড হয় না। এটি ব্যবহার বিনামূল্যে এবং অ্যাকাউন্ট লাগে না। এর অর্থায়ন আসে তথ্যের পৃষ্ঠার বিজ্ঞাপন থেকে (Google AdSense; দেখুন [গোপনীয়তা নীতি](/privacy))। আমরা যেকোনো সময় বৈশিষ্ট্য বদলাতে, সীমিত করতে বা বন্ধ করতে পারি।',
-  '{brand} turns video and audio into accurate, timestamped text for free. There is no sign-up, no sign-in and no watermark: open the page, choose a file and read your transcript.':
-    '{brand} বিনামূল্যে ভিডিও ও অডিওকে নির্ভুল, টাইমস্ট্যাম্পযুক্ত টেক্সটে রূপান্তর করে। সাইন-আপ নেই, সাইন-ইন নেই, ওয়াটারমার্কও নেই: পৃষ্ঠাটি খুলুন, একটি ফাইল বেছে নিন এবং আপনার ট্রান্সক্রিপ্ট পড়ুন।',
   '{brand} turns video and audio into text, right in your browser. This page explains what that involves for your data, in plain words. In short: Your file never leaves your device. Your transcripts are kept in this browser only, there is no account, and the site sets no cookies of its own. Ads appear only on information pages, and are served by Google, which uses cookies.':
     '{brand} আপনার ব্রাউজারেই ভিডিও ও অডিওকে টেক্সটে রূপান্তর করে। এই পৃষ্ঠায় সহজ ভাষায় ব্যাখ্যা করা হয়েছে এতে আপনার ডেটার কী হয়। সংক্ষেপে: আপনার ফাইল কখনো আপনার ডিভাইস ছেড়ে যায় না। আপনার ট্রান্সক্রিপ্ট কেবল এই ব্রাউজারেই থাকে, কোনো অ্যাকাউন্ট নেই, আর সাইটটি নিজে থেকে কোনো কুকি সেট করে না। বিজ্ঞাপন দেখা যায় কেবল তথ্যের পৃষ্ঠায়; সেগুলো পরিবেশন করে Google, যা কুকি ব্যবহার করে।',
   '{done} of {total}': '{total}-এর মধ্যে {done}',
@@ -385,8 +379,6 @@ const dict: Record<string, string> = {
   'Enter saves · Esc cancels': 'Enter সেভ করে · Esc বাতিল করে',
   'Every line has a time. Play the media from any line to hear what was said.':
     'প্রতিটি লাইনের একটি সময় আছে। যেকোনো লাইন থেকে মিডিয়া চালিয়ে শুনে নিন কী বলা হয়েছিল।',
-  'Every page does the same job: it turns the speech in a video or audio file into text with a timestamp on each line, in more than 50 languages, with no sign-up. Pick the one that matches the file you have or what you want to make.':
-    'প্রতিটি পৃষ্ঠার কাজ একই: ভিডিও বা অডিও ফাইলের কথাকে প্রতিটি লাইনে টাইমস্ট্যাম্পসহ টেক্সটে রূপান্তর করা, 50-এর বেশি ভাষায়, সাইন-আপ ছাড়াই। আপনার হাতে থাকা ফাইল বা আপনি যা বানাতে চান, তার সঙ্গে মেলে এমন পৃষ্ঠাটি বেছে নিন।',
   'Experimental: compare on your audio; chunk timestamps':
     'পরীক্ষামূলক: আপনার অডিওতে তুলনা করে দেখুন; অংশভিত্তিক টাইমস্ট্যাম্প',
   'Experimental: larger model; chunk timestamps': 'পরীক্ষামূলক: বড় মডেল; অংশভিত্তিক টাইমস্ট্যাম্প',
@@ -967,8 +959,6 @@ const dict: Record<string, string> = {
     'এই নিয়ম ভাঙা হলে আমরা প্রবেশাধিকার বন্ধ করে দিতে পারি।',
   'We may update these terms. The new version appears on this page with a new "Last updated" date, and applies from then on.':
     'আমরা এই শর্তাবলি হালনাগাদ করতে পারি। নতুন সংস্করণটি এই পৃষ্ঠায় নতুন "সর্বশেষ হালনাগাদ" তারিখসহ প্রকাশিত হবে এবং তখন থেকে প্রযোজ্য হবে।',
-  'We never send your file, your transcript or any personal information to Google.':
-    'আমরা কখনোই আপনার ফাইল, ট্রান্সক্রিপ্ট বা কোনো ব্যক্তিগত তথ্য Google-কে পাঠাই না।',
   'Web subtitles (.vtt)': 'ওয়েব সাবটাইটেল (.vtt)',
   'What people use it for': 'মানুষ এটি কীসের জন্য ব্যবহার করে',
   'What you can do with it': 'এটি দিয়ে আপনি কী করতে পারেন',

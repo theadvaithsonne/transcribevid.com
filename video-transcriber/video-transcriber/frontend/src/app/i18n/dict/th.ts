@@ -65,20 +65,14 @@ const dict: Record<string, string> = {
     '{brand} สร้างและดูแลโดย **{name}** ซึ่งเป็น{role}ที่อาศัยอยู่ใน {city} เว็บไซต์นี้สร้างขึ้นเพื่อมอบประสบการณ์การถอดเสียงที่ดีที่สุด: ราบรื่นตั้งแต่คลิกแรก ไม่ต้องสร้างบัญชี และหน้าตาเรียบง่ายที่ไม่เกะกะสายตา',
   '{brand} is for a general audience and is not directed to children under 13.':
     '{brand} มีไว้สำหรับผู้ใช้ทั่วไป และไม่ได้มุ่งเป้าไปที่เด็กอายุต่ำกว่า 13 ปี',
-  '{brand} is free because it shows ads, served by Google AdSense. Ads appear only on information pages (home, How it works, FAQ and the tool pages). No ad is shown while a file is being transcribed or beside your transcript, and never on the privacy, terms or logs pages.':
-    '{brand} ให้ใช้ฟรีเพราะมีโฆษณา ซึ่งแสดงโดย Google AdSense โฆษณาจะปรากฏเฉพาะในหน้าข้อมูล (หน้าแรก วิธีการทำงาน คำถามที่พบบ่อย และหน้าเครื่องมือ) เท่านั้น จะไม่แสดงโฆษณาขณะกำลังถอดเสียงไฟล์หรือข้างข้อความถอดเสียงของคุณ และไม่แสดงในหน้านโยบายความเป็นส่วนตัว ข้อกำหนด หรือบันทึก (Logs) เลย',
   '{brand} is free to use. The [Privacy policy](/privacy) explains what happens to your files.':
     '{brand} ใช้งานได้ฟรี [นโยบายความเป็นส่วนตัว](/privacy) อธิบายว่าไฟล์ของคุณจะถูกจัดการอย่างไร',
   '{brand} is funded by ads shown on its information pages (Google AdSense). Because your own device does the transcription, there is no server cost for each file, and that is what keeps the service free and unlimited. The [Privacy policy](/privacy) explains what the ads use and how to choose your settings.':
     '{brand} ได้รับเงินทุนจากโฆษณาที่แสดงในหน้าข้อมูล (Google AdSense) เนื่องจากอุปกรณ์ของคุณเป็นผู้ถอดเสียงเอง จึงไม่มีค่าเซิร์ฟเวอร์ต่อไฟล์ และนี่คือสิ่งที่ทำให้บริการฟรีและไม่จำกัด [นโยบายความเป็นส่วนตัว](/privacy) อธิบายว่าโฆษณาใช้ข้อมูลอะไรและคุณเลือกตั้งค่าได้อย่างไร',
   '{brand} turns the speech in a video or audio file into text with timestamps, in three simple steps.':
     '{brand} เปลี่ยนเสียงพูดในไฟล์วิดีโอหรือไฟล์เสียงให้เป็นข้อความพร้อมไทม์สแตมป์ ใน 3 ขั้นตอนง่าย ๆ',
-  '{brand} turns the speech in videos, audio files and voice recordings into accurate, timestamped text. It is free, there is no limit on how many files you transcribe, and you do not need an account: choose a file above, press Transcribe and read the result.':
-    '{brand} เปลี่ยนเสียงพูดในวิดีโอ ไฟล์เสียง และการบันทึกเสียงให้เป็นข้อความที่แม่นยำพร้อมไทม์สแตมป์ ใช้ฟรี ไม่จำกัดจำนวนไฟล์ที่ถอดเสียง และไม่ต้องมีบัญชี: เลือกไฟล์ด้านบน กดถอดเสียง แล้วอ่านผลลัพธ์ได้เลย',
   '{brand} turns video and audio files into text, right in your browser: the recognition runs on your device, and your files are not uploaded to us. It is free to use and needs no account. It is funded by ads on information pages (Google AdSense; see the [Privacy policy](/privacy)). We may change, limit or stop features at any time.':
     '{brand} เปลี่ยนไฟล์วิดีโอและไฟล์เสียงให้เป็นข้อความได้ในเบราว์เซอร์ของคุณเลย: การรู้จำเสียงทำงานบนอุปกรณ์ของคุณ และไฟล์ของคุณจะไม่ถูกอัปโหลดมาที่เรา ใช้ฟรีและไม่ต้องมีบัญชี ได้รับเงินทุนจากโฆษณาในหน้าข้อมูล (Google AdSense ดู [นโยบายความเป็นส่วนตัว](/privacy)) เราอาจเปลี่ยนแปลง จำกัด หรือหยุดฟีเจอร์ได้ทุกเมื่อ',
-  '{brand} turns video and audio into accurate, timestamped text for free. There is no sign-up, no sign-in and no watermark: open the page, choose a file and read your transcript.':
-    '{brand} เปลี่ยนวิดีโอและเสียงให้เป็นข้อความที่แม่นยำพร้อมไทม์สแตมป์ ฟรี ไม่ต้องสมัครสมาชิก ไม่ต้องเข้าสู่ระบบ และไม่มีลายน้ำ: เปิดหน้านี้ เลือกไฟล์ แล้วอ่านข้อความถอดเสียงได้เลย',
   '{brand} turns video and audio into text, right in your browser. This page explains what that involves for your data, in plain words. In short: Your file never leaves your device. Your transcripts are kept in this browser only, there is no account, and the site sets no cookies of its own. Ads appear only on information pages, and are served by Google, which uses cookies.':
     '{brand} เปลี่ยนวิดีโอและเสียงให้เป็นข้อความได้ในเบราว์เซอร์ของคุณเลย หน้านี้อธิบายด้วยภาษาง่าย ๆ ว่าสิ่งนี้เกี่ยวข้องกับข้อมูลของคุณอย่างไร สรุปสั้น ๆ: ไฟล์ของคุณไม่เคยออกจากอุปกรณ์ ข้อความถอดเสียงของคุณเก็บไว้ในเบราว์เซอร์นี้เท่านั้น ไม่มีบัญชี และเว็บไซต์ไม่ตั้งค่าคุกกี้ของตัวเอง โฆษณาจะปรากฏเฉพาะในหน้าข้อมูล และแสดงโดย Google ซึ่งใช้คุกกี้',
   '{done} of {total}': '{done} จาก {total}',
@@ -382,8 +376,6 @@ const dict: Record<string, string> = {
   'Enter saves · Esc cancels': 'Enter เพื่อบันทึก · Esc เพื่อยกเลิก',
   'Every line has a time. Play the media from any line to hear what was said.':
     'ทุกบรรทัดมีเวลา เล่นสื่อจากบรรทัดใดก็ได้เพื่อฟังว่าพูดอะไร',
-  'Every page does the same job: it turns the speech in a video or audio file into text with a timestamp on each line, in more than 50 languages, with no sign-up. Pick the one that matches the file you have or what you want to make.':
-    'ทุกหน้าทำหน้าที่เดียวกัน: เปลี่ยนเสียงพูดในไฟล์วิดีโอหรือไฟล์เสียงให้เป็นข้อความพร้อมไทม์สแตมป์ทุกบรรทัด ในมากกว่า 50 ภาษา โดยไม่ต้องสมัครสมาชิก เลือกหน้าที่ตรงกับไฟล์ที่คุณมีหรือสิ่งที่คุณต้องการสร้าง',
   'Experimental: compare on your audio; chunk timestamps':
     'ทดลอง: เปรียบเทียบกับเสียงของคุณ ไทม์สแตมป์ระดับช่วง',
   'Experimental: larger model; chunk timestamps': 'ทดลอง: โมเดลที่ใหญ่กว่า ไทม์สแตมป์ระดับช่วง',
@@ -955,8 +947,6 @@ const dict: Record<string, string> = {
     'เราอาจปิดกั้นการเข้าถึงหากมีการฝ่าฝืนกฎเหล่านี้',
   'We may update these terms. The new version appears on this page with a new "Last updated" date, and applies from then on.':
     'เราอาจปรับปรุงข้อกำหนดเหล่านี้ เวอร์ชันใหม่จะปรากฏในหน้านี้พร้อมวันที่ “อัปเดตล่าสุด” ใหม่ และมีผลตั้งแต่นั้นเป็นต้นไป',
-  'We never send your file, your transcript or any personal information to Google.':
-    'เราไม่เคยส่งไฟล์ ข้อความถอดเสียง หรือข้อมูลส่วนบุคคลใด ๆ ของคุณไปให้ Google',
   'Web subtitles (.vtt)': 'ซับไตเติ้ลเว็บ (.vtt)',
   'What people use it for': 'คนใช้เครื่องมือนี้ทำอะไร',
   'What you can do with it': 'สิ่งที่คุณทำได้',

@@ -4,7 +4,7 @@
     <h1>{{ 'About {brand}' | t: { brand: site.brand().name } }}</h1>
   </header>
 
-  <p class="lede">{{ '{brand} turns video and audio into accurate, timestamped text for free. There is no sign-up, no sign-in and no watermark: open the page, choose a file and read your transcript.' | t: { brand: site.brand().name } }}</p>
+  <p class="lede">{{ '{brand} turns video and audio into timestamped text for free. Transcription accuracy varies by language and recording quality. Choose a file to start, with no account or watermark.' | t: { brand: site.brand().name } }}</p>
 
   <h2>{{ 'Who builds it' | t }}</h2>
   <p><app-rich [text]="'{brand} is built and run by **{name}**, {role} based in {city}. I built it to give people the best possible transcription experience: seamless from the first click, with no account to create, and a clean interface that stays out of the way.' | t: { brand: site.brand().name, name: op.name, role: tr(op.role), city: tr(op.city) }" /></p>

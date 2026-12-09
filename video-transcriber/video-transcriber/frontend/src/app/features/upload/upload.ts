@@ -158,7 +158,7 @@ export class UploadPage {
     title: _t('Free video and audio to text'),
     titleBrowser: _t('Free video and audio to text, right in your browser'),
     intro: _t(
-      '{brand} turns the speech in videos, audio files and voice recordings into accurate, timestamped text. It is free, there is no limit on how many files you transcribe, and you do not need an account: choose a file above, press Transcribe and read the result.',
+      '{brand} turns speech in videos, audio files and voice recordings into timestamped text. Accuracy varies by language, audio quality and the model you select. Choose a file above and press Transcribe to get a draft you can review and edit.',
     ),
     browser: _t(
       'The transcription runs on your own device with open speech recognition models such as OpenAI Whisper. Your browser downloads a model once and keeps it, so the next file starts faster, and your video or audio is never uploaded anywhere.',

@@ -67,20 +67,14 @@ const dict: Record<string, string> = {
     '{brand} wird von **{name}** entwickelt und betrieben (Rolle: {role}; Sitz: {city}). Ich habe es gebaut, um Menschen das bestmögliche Transkriptionserlebnis zu bieten: nahtlos vom ersten Klick an, ohne Konto und mit einer übersichtlichen Oberfläche, die nicht im Weg steht.',
   '{brand} is for a general audience and is not directed to children under 13.':
     '{brand} richtet sich an ein allgemeines Publikum und nicht an Kinder unter 13 Jahren.',
-  '{brand} is free because it shows ads, served by Google AdSense. Ads appear only on information pages (home, How it works, FAQ and the tool pages). No ad is shown while a file is being transcribed or beside your transcript, and never on the privacy, terms or logs pages.':
-    '{brand} ist kostenlos, weil es Werbung zeigt, die über Google AdSense ausgeliefert wird. Werbung erscheint nur auf Informationsseiten (Startseite, So funktioniert es, FAQ und die Tool-Seiten). Es wird keine Werbung angezeigt, während eine Datei transkribiert wird, und auch nicht neben Ihrem Transkript, und auf den Seiten zu Datenschutz, Nutzungsbedingungen und Protokollen nie.',
   '{brand} is free to use. The [Privacy policy](/privacy) explains what happens to your files.':
     '{brand} ist kostenlos nutzbar. Die [Datenschutzerklärung](/privacy) erklärt, was mit Ihren Dateien geschieht.',
   '{brand} is funded by ads shown on its information pages (Google AdSense). Because your own device does the transcription, there is no server cost for each file, and that is what keeps the service free and unlimited. The [Privacy policy](/privacy) explains what the ads use and how to choose your settings.':
     '{brand} wird durch Werbung finanziert, die auf den Informationsseiten angezeigt wird (Google AdSense). Weil Ihr eigenes Gerät die Transkription übernimmt, entstehen pro Datei keine Serverkosten, und genau das hält den Dienst kostenlos und unbegrenzt. Die [Datenschutzerklärung](/privacy) erklärt, was die Werbung nutzt und wie Sie Ihre Einstellungen wählen.',
   '{brand} turns the speech in a video or audio file into text with timestamps, in three simple steps.':
     '{brand} wandelt die Sprache in einer Video- oder Audiodatei in drei einfachen Schritten in Text mit Zeitstempeln um.',
-  '{brand} turns the speech in videos, audio files and voice recordings into accurate, timestamped text. It is free, there is no limit on how many files you transcribe, and you do not need an account: choose a file above, press Transcribe and read the result.':
-    '{brand} wandelt die Sprache in Videos, Audiodateien und Sprachaufnahmen in genauen Text mit Zeitstempeln um. Es ist kostenlos, die Zahl der transkribierten Dateien ist unbegrenzt, und Sie brauchen kein Konto: Wählen Sie oben eine Datei aus, drücken Sie auf Transkribieren und lesen Sie das Ergebnis.',
   '{brand} turns video and audio files into text, right in your browser: the recognition runs on your device, and your files are not uploaded to us. It is free to use and needs no account. It is funded by ads on information pages (Google AdSense; see the [Privacy policy](/privacy)). We may change, limit or stop features at any time.':
     '{brand} wandelt Video- und Audiodateien direkt in Ihrem Browser in Text um: Die Erkennung läuft auf Ihrem Gerät, und Ihre Dateien werden nicht zu uns hochgeladen. Die Nutzung ist kostenlos und braucht kein Konto. Finanziert wird der Dienst durch Werbung auf Informationsseiten (Google AdSense; siehe [Datenschutzerklärung](/privacy)). Wir können Funktionen jederzeit ändern, einschränken oder einstellen.',
-  '{brand} turns video and audio into accurate, timestamped text for free. There is no sign-up, no sign-in and no watermark: open the page, choose a file and read your transcript.':
-    '{brand} wandelt Video und Audio kostenlos in genauen Text mit Zeitstempeln um. Keine Registrierung, keine Anmeldung, kein Wasserzeichen: Seite öffnen, Datei auswählen und das Transkript lesen.',
   '{brand} turns video and audio into text, right in your browser. This page explains what that involves for your data, in plain words. In short: Your file never leaves your device. Your transcripts are kept in this browser only, there is no account, and the site sets no cookies of its own. Ads appear only on information pages, and are served by Google, which uses cookies.':
     '{brand} wandelt Video und Audio direkt in Ihrem Browser in Text um. Diese Seite erklärt in einfachen Worten, was das für Ihre Daten bedeutet. Kurz gesagt: Ihre Datei verlässt Ihr Gerät nie. Ihre Transkripte werden nur in diesem Browser gespeichert, es gibt kein Konto, und die Website setzt keine eigenen Cookies. Werbung erscheint nur auf Informationsseiten und wird von Google ausgeliefert, das Cookies verwendet.',
   '{done} of {total}': '{done} von {total}',
@@ -387,8 +381,6 @@ const dict: Record<string, string> = {
   'Enter saves · Esc cancels': 'Eingabe speichert · Esc bricht ab',
   'Every line has a time. Play the media from any line to hear what was said.':
     'Jede Zeile hat eine Zeit. Spielen Sie die Medien ab einer beliebigen Zeile ab, um zu hören, was gesagt wurde.',
-  'Every page does the same job: it turns the speech in a video or audio file into text with a timestamp on each line, in more than 50 languages, with no sign-up. Pick the one that matches the file you have or what you want to make.':
-    'Jede Seite erfüllt dieselbe Aufgabe: Sie wandelt die Sprache in einer Video- oder Audiodatei in Text mit einem Zeitstempel pro Zeile um, in mehr als 50 Sprachen und ohne Registrierung. Wählen Sie die Seite, die zu Ihrer Datei oder zu Ihrem Vorhaben passt.',
   'Experimental: compare on your audio; chunk timestamps':
     'Experimentell: Vergleichen Sie es mit Ihrem Audio; Zeitstempel pro Abschnitt',
   'Experimental: larger model; chunk timestamps':
@@ -977,8 +969,6 @@ const dict: Record<string, string> = {
     'Wir können den Zugang sperren, wenn diese Regeln verletzt werden.',
   'We may update these terms. The new version appears on this page with a new "Last updated" date, and applies from then on.':
     'Wir können diese Bedingungen aktualisieren. Die neue Fassung erscheint auf dieser Seite mit einem neuen Datum bei „Zuletzt aktualisiert“ und gilt ab dann.',
-  'We never send your file, your transcript or any personal information to Google.':
-    'Wir senden Ihre Datei, Ihr Transkript oder andere personenbezogene Informationen nie an Google.',
   'Web subtitles (.vtt)': 'Web-Untertitel (.vtt)',
   'What people use it for': 'Wofür Menschen es nutzen',
   'What you can do with it': 'Was Sie damit tun können',

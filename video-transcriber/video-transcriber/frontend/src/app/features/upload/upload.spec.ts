@@ -235,6 +235,19 @@ describe('UploadPage', () => {
       expect(page.uploading()).toBe(false);
     });
 
+    it.each(['srt', 'vtt'] as const)('carries the selected %s download to the transcript', (subtitleFormat) => {
+      setup(media('a.mp4'), { subtitleFormat });
+      page.start();
+      uploadReq().flush(makeSummary({ id: 'j1', status: 'queued' }));
+      listReq().flush([makeSummary({ id: 'j1' })]);
+      vi.advanceTimersByTime(1400);
+
+      expect(navigate).toHaveBeenCalledWith(['/jobs', 'j1'], {
+        state: { justUploaded: 1 },
+        queryParams: { subtitle: subtitleFormat },
+      });
+    });
+
     it('leaving mid-upload: the upload keeps going, the history still refreshes, nothing navigates', () => {
       setup();
       page.addFiles([media('a.mp4')]);

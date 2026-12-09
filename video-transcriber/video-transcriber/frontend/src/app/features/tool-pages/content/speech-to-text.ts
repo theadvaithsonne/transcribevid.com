@@ -131,7 +131,7 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
-  related: ['/audio-to-text', '/voice-recording-to-text', '/video-to-text', '/mp3-to-text', '/whisper-online'],
+  related: ['/audio-to-text', '/voice-recording-to-text', '/video-to-text', '/mp3-to-text', '/wav-to-text'],
   links: [
     {
       label: 'Audio to text',

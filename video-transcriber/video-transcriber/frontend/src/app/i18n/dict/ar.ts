@@ -65,20 +65,14 @@ const dict: Record<string, string> = {
     'أنشأ {brand} ويديره **{name}**، {role} مقيم في {city}. بنيته ليمنح الناس أفضل تجربة تفريغ ممكنة: سلسة منذ النقرة الأولى، دون حساب يجب إنشاؤه، وبواجهة نظيفة لا تعترض طريقك.',
   '{brand} is for a general audience and is not directed to children under 13.':
     '{brand} موجّه إلى الجمهور العام، وليس موجّهًا إلى الأطفال دون سن 13 عامًا.',
-  '{brand} is free because it shows ads, served by Google AdSense. Ads appear only on information pages (home, How it works, FAQ and the tool pages). No ad is shown while a file is being transcribed or beside your transcript, and never on the privacy, terms or logs pages.':
-    '{brand} مجاني لأنه يعرض إعلانات تقدّمها Google AdSense. تظهر الإعلانات في صفحات المعلومات فقط (الرئيسية، وكيف يعمل، والأسئلة الشائعة، وصفحات الأدوات). لا يُعرض أي إعلان أثناء تفريغ ملف ولا بجوار تفريغك، ولا يظهر أبدًا في صفحات الخصوصية أو الشروط أو السجلات.',
   '{brand} is free to use. The [Privacy policy](/privacy) explains what happens to your files.':
     'استخدام {brand} مجاني. توضّح [سياسة الخصوصية](/privacy) ما يحدث لملفاتك.',
   '{brand} is funded by ads shown on its information pages (Google AdSense). Because your own device does the transcription, there is no server cost for each file, and that is what keeps the service free and unlimited. The [Privacy policy](/privacy) explains what the ads use and how to choose your settings.':
     'يُموَّل {brand} بإعلانات تظهر في صفحات المعلومات (Google AdSense). ولأن جهازك هو الذي يتولى التفريغ، لا تترتب أي تكلفة خادم على كل ملف، وهذا ما يُبقي الخدمة مجانية وبلا حدود. توضّح [سياسة الخصوصية](/privacy) ما تستخدمه الإعلانات وكيف تختار إعداداتك.',
   '{brand} turns the speech in a video or audio file into text with timestamps, in three simple steps.':
     'يحوّل {brand} الكلام في ملف فيديو أو صوت إلى نص بطوابع زمنية، في ثلاث خطوات بسيطة.',
-  '{brand} turns the speech in videos, audio files and voice recordings into accurate, timestamped text. It is free, there is no limit on how many files you transcribe, and you do not need an account: choose a file above, press Transcribe and read the result.':
-    'يحوّل {brand} الكلام في مقاطع الفيديو والملفات الصوتية والتسجيلات الصوتية إلى نص دقيق مزوّد بطوابع زمنية. وهو مجاني، ولا حدّ لعدد الملفات التي تفرّغها، ولا تحتاج إلى حساب: اختر ملفًا بالأعلى، واضغط «ابدأ التفريغ»، ثم اقرأ النتيجة.',
   '{brand} turns video and audio files into text, right in your browser: the recognition runs on your device, and your files are not uploaded to us. It is free to use and needs no account. It is funded by ads on information pages (Google AdSense; see the [Privacy policy](/privacy)). We may change, limit or stop features at any time.':
     'يحوّل {brand} ملفات الفيديو والصوت إلى نص داخل متصفحك مباشرة: يجري التعرّف على الكلام على جهازك، ولا تُرفع ملفاتك إلينا. الاستخدام مجاني ولا يتطلب حسابًا. ويُموَّل بإعلانات في صفحات المعلومات (Google AdSense؛ راجع [سياسة الخصوصية](/privacy)). وقد نغيّر الميزات أو نقيّدها أو نوقفها في أي وقت.',
-  '{brand} turns video and audio into accurate, timestamped text for free. There is no sign-up, no sign-in and no watermark: open the page, choose a file and read your transcript.':
-    'يحوّل {brand} الفيديو والصوت إلى نص دقيق بطوابع زمنية مجانًا. لا تسجيل ولا تسجيل دخول ولا علامة مائية: افتح الصفحة، واختر ملفًا، واقرأ التفريغ.',
   '{brand} turns video and audio into text, right in your browser. This page explains what that involves for your data, in plain words. In short: Your file never leaves your device. Your transcripts are kept in this browser only, there is no account, and the site sets no cookies of its own. Ads appear only on information pages, and are served by Google, which uses cookies.':
     'يحوّل {brand} الفيديو والصوت إلى نص داخل متصفحك مباشرة. تشرح هذه الصفحة بكلمات بسيطة ما يعنيه ذلك لبياناتك. باختصار: ملفك لا يغادر جهازك أبدًا. وتُحفظ تفريغاتك في هذا المتصفح فقط، ولا يوجد حساب، ولا يضع الموقع أي ملفات تعريف ارتباط خاصة به. وتظهر الإعلانات في صفحات المعلومات فقط، وتقدّمها Google التي تستخدم ملفات تعريف الارتباط.',
   '{done} of {total}': '{done} من {total}',
@@ -383,8 +377,6 @@ const dict: Record<string, string> = {
   'Enter saves · Esc cancels': 'Enter للحفظ · Esc للإلغاء',
   'Every line has a time. Play the media from any line to hear what was said.':
     'لكل سطر وقته. شغّل الملف من أي سطر لتسمع ما قيل.',
-  'Every page does the same job: it turns the speech in a video or audio file into text with a timestamp on each line, in more than 50 languages, with no sign-up. Pick the one that matches the file you have or what you want to make.':
-    'تؤدي كل صفحة المهمة نفسها: تحوّل الكلام في ملف فيديو أو صوت إلى نص بطابع زمني على كل سطر، بأكثر من 50 لغة ودون تسجيل. اختر الصفحة التي تناسب الملف الذي لديك أو ما تريد إنشاءه.',
   'Experimental: compare on your audio; chunk timestamps':
     'تجريبي: قارن على صوتك؛ طوابع زمنية للمقاطع',
   'Experimental: larger model; chunk timestamps': 'تجريبي: نموذج أكبر؛ طوابع زمنية للمقاطع',
@@ -955,8 +947,6 @@ const dict: Record<string, string> = {
   'We may block access if these rules are broken.': 'قد نحجب الوصول إذا خُولفت هذه القواعد.',
   'We may update these terms. The new version appears on this page with a new "Last updated" date, and applies from then on.':
     'قد نحدّث هذه الشروط. تظهر النسخة الجديدة في هذه الصفحة مع تاريخ «آخر تحديث» جديد، وتسري من ذلك الحين.',
-  'We never send your file, your transcript or any personal information to Google.':
-    'لا نرسل ملفك أو تفريغك أو أي معلومات شخصية إلى Google أبدًا.',
   'Web subtitles (.vtt)': 'ترجمات الويب (.vtt)',
   'What people use it for': 'فيمَ يستخدمه الناس',
   'What you can do with it': 'ما الذي يمكنك فعله به',

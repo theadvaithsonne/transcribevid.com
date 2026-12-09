@@ -201,10 +201,5 @@ export const CONTENT: GuideContent = {
       path: '/guides/what-is-whisper',
       note: 'What the model is, what it was trained on and why some languages lag behind.',
     },
-    {
-      label: 'Whisper online',
-      path: '/whisper-online',
-      note: 'Use the measured models from a web page, with nothing to install.',
-    },
   ],
 };

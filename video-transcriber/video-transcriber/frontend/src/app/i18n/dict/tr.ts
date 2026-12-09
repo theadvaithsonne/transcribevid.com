@@ -66,20 +66,14 @@ const dict: Record<string, string> = {
     '{brand}, **{name}** ({role}, {city}) tarafından geliştirilmiş ve işletilmektedir. Bunu insanlara olabilecek en iyi yazıya dökme deneyimini sunmak için geliştirdim: ilk tıklamadan itibaren sorunsuz, oluşturulacak bir hesap olmadan ve yolunuza çıkmayan temiz bir arayüzle.',
   '{brand} is for a general audience and is not directed to children under 13.':
     '{brand} genel kitleye yöneliktir ve 13 yaşın altındaki çocuklara yönelik değildir.',
-  '{brand} is free because it shows ads, served by Google AdSense. Ads appear only on information pages (home, How it works, FAQ and the tool pages). No ad is shown while a file is being transcribed or beside your transcript, and never on the privacy, terms or logs pages.':
-    '{brand} reklam gösterdiği için ücretsizdir; reklamları Google AdSense sunar. Reklamlar yalnızca bilgi sayfalarında (ana sayfa, Nasıl çalışır, SSS ve araç sayfaları) görünür. Bir dosya yazıya dökülürken ve transkriptinizin yanında hiçbir reklam gösterilmez; gizlilik, şartlar veya günlük sayfalarında da asla gösterilmez.',
   '{brand} is free to use. The [Privacy policy](/privacy) explains what happens to your files.':
     '{brand} kullanım için ücretsizdir. [Gizlilik politikası](/privacy) dosyalarınıza ne olduğunu açıklar.',
   '{brand} is funded by ads shown on its information pages (Google AdSense). Because your own device does the transcription, there is no server cost for each file, and that is what keeps the service free and unlimited. The [Privacy policy](/privacy) explains what the ads use and how to choose your settings.':
     '{brand}, bilgi sayfalarında gösterilen reklamlarla (Google AdSense) finanse edilir. Yazıya dökme işlemini kendi cihazınız yaptığı için her dosya için sunucu maliyeti yoktur; hizmeti ücretsiz ve sınırsız tutan da budur. [Gizlilik politikası](/privacy) reklamların neyi kullandığını ve ayarlarınızı nasıl seçeceğinizi açıklar.',
   '{brand} turns the speech in a video or audio file into text with timestamps, in three simple steps.':
     '{brand}, bir video veya ses dosyasındaki konuşmayı üç basit adımda zaman damgalı metne dönüştürür.',
-  '{brand} turns the speech in videos, audio files and voice recordings into accurate, timestamped text. It is free, there is no limit on how many files you transcribe, and you do not need an account: choose a file above, press Transcribe and read the result.':
-    '{brand}, videolardaki, ses dosyalarındaki ve ses kayıtlarındaki konuşmayı doğru, zaman damgalı metne dönüştürür. Ücretsizdir, yazıya dökeceğiniz dosya sayısında sınır yoktur ve hesap gerekmez: yukarıdan bir dosya seçin, Yazıya dök düğmesine basın ve sonucu okuyun.',
   '{brand} turns video and audio files into text, right in your browser: the recognition runs on your device, and your files are not uploaded to us. It is free to use and needs no account. It is funded by ads on information pages (Google AdSense; see the [Privacy policy](/privacy)). We may change, limit or stop features at any time.':
     '{brand}, video ve ses dosyalarını doğrudan tarayıcınızda metne dönüştürür: tanıma cihazınızda çalışır ve dosyalarınız bize yüklenmez. Kullanımı ücretsizdir ve hesap gerektirmez. Bilgi sayfalarındaki reklamlarla (Google AdSense; bkz. [Gizlilik politikası](/privacy)) finanse edilir. Özellikleri istediğimiz zaman değiştirebilir, sınırlayabilir veya durdurabiliriz.',
-  '{brand} turns video and audio into accurate, timestamped text for free. There is no sign-up, no sign-in and no watermark: open the page, choose a file and read your transcript.':
-    '{brand}, videoyu ve sesi ücretsiz olarak doğru, zaman damgalı metne dönüştürür. Kayıt yok, giriş yok, filigran yok: sayfayı açın, bir dosya seçin ve transkriptinizi okuyun.',
   '{brand} turns video and audio into text, right in your browser. This page explains what that involves for your data, in plain words. In short: Your file never leaves your device. Your transcripts are kept in this browser only, there is no account, and the site sets no cookies of its own. Ads appear only on information pages, and are served by Google, which uses cookies.':
     '{brand}, video ve sesi doğrudan tarayıcınızda metne dönüştürür. Bu sayfa, bunun verileriniz açısından ne anlama geldiğini sade bir dille açıklar. Kısaca: Dosyanız cihazınızdan hiç ayrılmaz. Transkriptleriniz yalnızca bu tarayıcıda saklanır, hesap yoktur ve site kendi çerezlerini ayarlamaz. Reklamlar yalnızca bilgi sayfalarında görünür ve çerez kullanan Google tarafından sunulur.',
   '{done} of {total}': '{done} / {total}',
@@ -383,8 +377,6 @@ const dict: Record<string, string> = {
   'Enter saves · Esc cancels': 'Enter kaydeder · Esc iptal eder',
   'Every line has a time. Play the media from any line to hear what was said.':
     'Her satırın bir zamanı vardır. Ne söylendiğini duymak için medyayı herhangi bir satırdan oynatın.',
-  'Every page does the same job: it turns the speech in a video or audio file into text with a timestamp on each line, in more than 50 languages, with no sign-up. Pick the one that matches the file you have or what you want to make.':
-    'Her sayfa aynı işi yapar: bir video veya ses dosyasındaki konuşmayı, kayıt gerektirmeden, 50’den fazla dilde, her satırda zaman damgası olan metne dönüştürür. Elinizdeki dosyaya ya da yapmak istediğiniz şeye uyan sayfayı seçin.',
   'Experimental: compare on your audio; chunk timestamps':
     'Deneysel: kendi sesinizde karşılaştırın; parça zaman damgaları',
   'Experimental: larger model; chunk timestamps':
@@ -970,8 +962,6 @@ const dict: Record<string, string> = {
     'Bu kurallar çiğnenirse erişimi engelleyebiliriz.',
   'We may update these terms. The new version appears on this page with a new "Last updated" date, and applies from then on.':
     'Bu şartları güncelleyebiliriz. Yeni sürüm, yeni bir “Son güncelleme” tarihiyle bu sayfada yer alır ve o andan itibaren geçerli olur.',
-  'We never send your file, your transcript or any personal information to Google.':
-    'Dosyanızı, transkriptinizi veya herhangi bir kişisel bilgiyi Google’a asla göndermeyiz.',
   'Web subtitles (.vtt)': 'Web altyazısı (.vtt)',
   'What people use it for': 'İnsanlar bunu ne için kullanıyor',
   'What you can do with it': 'Bununla neler yapabilirsiniz',
