@@ -115,7 +115,6 @@ export const CONTENT: ToolPageContent = {
     '/video-to-text',
     '/srt-subtitle-generator',
     '/meeting-recording-to-text',
-    '/video-to-text',
     '/mp3-to-text',
     '/mkv-to-text',
   ],
