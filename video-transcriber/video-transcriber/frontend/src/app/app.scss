@@ -24,7 +24,7 @@
 }
 
 /* ---------------------------------------------------------------------------------------- ad rail
-   On ad pages (core/ads.service.ts) from 1100 px wide the right 20% of the window is the ad column: header across the top,
+   On desktop ad pages, reserve a right column with enough width for the unit and its scrollbar clearance. The header spans both columns,
    then the page (which keeps scrolling inside `main`) and the footer on the left, the rail on the right from below the
    header to the bottom. The column is reserved by the grid whether an ad loads or not (no layout shift); `minmax(0, 1fr)`
    lets the page column shrink, so nothing scrolls sideways. Below 1100 px there is no rail: pages carry one in-flow unit. */
@@ -33,7 +33,7 @@
 }
 @media (min-width: 1100px) {
   .shell.has-rail {
-    grid-template-columns: minmax(0, 1fr) 20vw;
+    grid-template-columns: minmax(0, 1fr) max(20vw, 240px);
     .topbar {
       grid-column: 1 / -1;
     }
@@ -47,15 +47,24 @@
       grid-row: 2 / 4;
       min-width: 0;
       min-height: 0;
-      /* a window too short for the 600 px unit: the column scrolls on its own instead of cutting the ad off */
-      overflow-x: hidden;
-      overflow-y: auto;
-      overscroll-behavior: contain;
-      scrollbar-width: thin;
+      overflow: hidden;
       contain: layout paint;
       background: var(--surface);
       border-inline-start: 1px solid var(--line);
     }
+  }
+}
+@media (min-width: 1680px), (min-width: 1100px) and (max-height: 739.98px) {
+  .shell.has-rail {
+    grid-template-columns: minmax(0, 1fr) max(20vw, 380px);
+  }
+}
+@media (max-height: 379.98px) {
+  .shell.has-rail {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .shell.has-rail .ad-rail {
+    display: none;
   }
 }
 @media print {

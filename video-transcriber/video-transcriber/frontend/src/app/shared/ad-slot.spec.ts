@@ -65,6 +65,19 @@ describe('adSizeFor (one size per placement and viewport, section 7 of adsense.m
     expect(adSizeFor('inline', 1000, 1000)).toBeNull();
   });
 
+  it.each([
+    [1366, 379, null],
+    [1366, 380, 'inline300'],
+    [1366, 739, 'inline300'],
+    [1366, 740, 'rail160'],
+    [1920, 739, 'inline300'],
+    [1920, 740, 'rail300'],
+  ])('rail at %i by %i selects %s', (width, height, expected) => {
+    const size = adSizeFor('rail', width, undefined, height);
+    expect(size?.slot ?? null).toBe(expected);
+    if (expected === 'inline300') expect(size).toEqual({ width: 300, height: 250, slot: 'inline300' });
+  });
+
   it('each size is served by its own ad unit', () => {
     expect(adSizeFor('rail', 1200)!.slot).toBe('rail160');
     expect(adSizeFor('rail', 1800)!.slot).toBe('rail300');

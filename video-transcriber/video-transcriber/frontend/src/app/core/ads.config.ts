@@ -15,7 +15,7 @@ export interface AdSenseConfig {
     rail160: string;
     /** desktop rail, 300x600 (viewports 1680 px and wider) */
     rail300: string;
-    /** the in-flow unit on tablet and phone, 300x250 */
+    /** 300x250 for inline placements and short desktop rails */
     inline300: string;
   };
 }
