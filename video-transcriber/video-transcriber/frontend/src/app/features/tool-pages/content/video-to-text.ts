@@ -114,10 +114,17 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  links: [
+    {
+      path: '/guides/free-video-to-text-tools-compared',
+      label: 'Compare free video transcription tools',
+      note: 'See which tools require an account and how their free plans handle exports.',
+    },
+  ],
+
   related: [
     '/mp4-to-text',
     '/meeting-recording-to-text',
-    '/guides/free-video-to-text-tools-compared',
     '/srt-subtitle-generator',
     '/hindi-audio-to-text',
     '/private-transcription',

@@ -105,6 +105,9 @@ describe('routes', () => {
 
     it('has the pages of the app and the catch-all last', () => {
       expect(paths()).toEqual([
+        'podcast-to-text',
+        'whatsapp-voice-note-to-text',
+        'transcribe-video-to-text',
         '',
         'jobs/:id',
         'how-it-works',

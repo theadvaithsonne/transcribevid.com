@@ -123,7 +123,7 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
-  related: ['/audio-to-text', '/whatsapp-voice-message-to-text', '/whatsapp-voice-message-to-text', '/flac-to-text', '/m4a-to-text', '/voice-recording-to-text'],
+  related: ['/audio-to-text', '/whatsapp-voice-message-to-text', '/flac-to-text', '/m4a-to-text', '/voice-recording-to-text'],
   links: [
     {
       label: 'WhatsApp voice note to text',
