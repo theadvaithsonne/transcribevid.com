@@ -208,6 +208,7 @@ for (const [u, html] of pages) {
     const target = href.replace(/\/+$/, '') || '/';
     if (/^\/(logs|api|jobs|cdn-cgi)(\/|$)/.test(target) || /^\/[a-z]{2}\/jobs\//.test(target)) continue; // client-only / Cloudflare paths
     if (/\.(png|ico|svg|jpe?g|webp|txt|xml|webmanifest)$/.test(target)) continue;
+    if (/^\/examples\/[a-z0-9-]+\.(srt|vtt)$/.test(target) && fs.existsSync(path.join(root, target.slice(1)))) continue;
     if (!pages.has(target)) fail(u, `links to ${href}, which is not a page of the site`);
     hrefs.push(target);
   }
