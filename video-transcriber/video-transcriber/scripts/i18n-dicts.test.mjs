@@ -83,7 +83,12 @@ function checkContent(kind, code, dir) {
         kind === 'tool'
           ? { steps: c.steps.length, tips: c.tips.length >= 3, faqs: c.faqs.length, sections: (c.sections ?? []).length, links: (c.links ?? []).map((l) => l.path), accepts: c.accepts.length, downloads: c.downloads.map((d) => d.name), dropKind: c.dropKind, record: !!c.record }
           : { blocks: c.blocks.length, faqs: c.faqs.length, links: c.links.map((l) => l.path), toolPath: c.toolPath };
-      assert.deepEqual(shape(tr), shape(en), `${code}/${slug}: the structure differs from English`);
+      const expected = shape(en);
+      // The comparison is an English-only guide. Translations keep their localized reading links.
+      if (kind === 'tool' && slug === 'video-to-text') {
+        expected.links = expected.links.filter((link) => link !== '/guides/free-video-to-text-tools-compared');
+      }
+      assert.deepEqual(shape(tr), expected, `${code}/${slug}: the structure differs from English`);
       for (const [name, value] of Object.entries(tr)) assert.ok(value !== '' && value !== undefined, `${code}/${slug}: ${name} is empty`);
       assert.notEqual(tr.h1, en.h1, `${code}/${slug}: the h1 is still English`);
       assert.notEqual(tr.lead, en.lead, `${code}/${slug}: the lead is still English`);
