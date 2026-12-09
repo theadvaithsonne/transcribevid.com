@@ -127,8 +127,7 @@ const dict: Record<string, string> = {
     '**어휘 힌트를 추가하세요**: 오디오에 나오는 이름, 브랜드, 전문 용어를 원하는 표기대로 적어 주세요.',
   '**Add a vocabulary hint**: names, brands and jargon, spelled the way you want them.':
     '**어휘 힌트를 추가하세요**: 이름, 브랜드, 전문 용어를 원하는 표기대로 적어 주세요.',
-  '**Ads.** Ads appear only on information pages, and are served by Google, which uses cookies. No ad is shown while a file is being transcribed or beside your transcript.':
-    '**광고.** 광고는 안내 페이지에만 표시되며, 쿠키를 사용하는 Google이 제공합니다. 파일을 변환하는 동안이나 변환 텍스트 옆에는 광고가 표시되지 않습니다.',
+  "**Ads.** Google serves ads on information pages and uses cookies. We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads.": "**광고.** 광고는 안내 페이지에만 표시되며, 쿠키를 사용하는 Google이 제공합니다. 이 탭에서 전사가 대기 중이거나 진행 중이면 새 광고 요청을 일시 중지합니다. 정보 페이지에는 이미 로드된 광고가 계속 표시될 수 있습니다. 전사 결과 페이지에는 광고가 없습니다.",
   '**Check the marked lines** and fix them in the transcript editor.':
     '**표시된 줄을 확인**하고 변환 텍스트 편집기에서 수정하세요.',
   '**Choose the spoken language** instead of auto-detect.':
@@ -249,8 +248,7 @@ const dict: Record<string, string> = {
   'Accurate text': '정확한 텍스트',
   'Add another file': '파일 추가',
   'Add your file': '파일 추가하기',
-  'Ads appear only on information pages, and are served by Google, which uses cookies. No ad is shown while a file is being transcribed or beside your transcript, and this website sets no cookies of its own. Details are in the [Privacy policy](/privacy).':
-    '광고는 안내 페이지에만 표시되며, 쿠키를 사용하는 Google이 제공합니다. 파일을 변환하는 동안이나 변환 텍스트 옆에는 광고가 표시되지 않으며, 이 웹사이트는 자체 쿠키를 설정하지 않습니다. 자세한 내용은 [개인정보 처리방침](/privacy)에 있습니다.',
+  "Google serves ads on information pages and uses cookies. We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads. [Privacy policy](/privacy)": "광고는 안내 페이지에만 표시되며, 쿠키를 사용하는 Google이 제공합니다. 이 탭에서 전사가 대기 중이거나 진행 중이면 새 광고 요청을 일시 중지합니다. 정보 페이지에는 이미 로드된 광고가 계속 표시될 수 있습니다. 전사 결과 페이지에는 광고가 없습니다. [개인정보 처리방침](/privacy)",
   'Ads are not needed for any feature: with ads blocked or declined, everything works the same.':
     '어떤 기능도 광고가 있어야만 작동하지는 않습니다. 광고를 차단하거나 거부해도 모든 것이 똑같이 작동합니다.',
   Advertisement: '광고',
@@ -1187,6 +1185,7 @@ const dict: Record<string, string> = {
   'Google explains how it uses data from sites and apps that use its services in [How Google uses data when you use our partners\' sites or apps](https://policies.google.com/technologies/partner-sites).':
     'Google 서비스를 사용하는 사이트와 앱의 데이터를 Google이 어떻게 사용하는지는 [파트너의 사이트 또는 앱을 사용할 때 Google이 데이터를 사용하는 방식](https://policies.google.com/technologies/partner-sites)에서 설명합니다.',
   "Your media files and transcripts stay in your browser. When ads load, Google and other advertising partners may place or read cookies, use web beacons and collect IP addresses, device or browser identifiers, and interactions with ads. They use this data to deliver and measure ads, prevent fraud, and personalise ads where permitted.": "파일과 전사본은 브라우저에 남습니다. 광고가 로드되면 Google과 다른 광고 파트너가 쿠키를 설정하거나 읽고, 웹 비콘을 사용하며, IP 주소, 기기 또는 브라우저 식별자, 광고와의 상호작용을 수집할 수 있습니다. 이 데이터는 광고 게재와 측정, 사기 방지 및 허용되는 경우 광고 개인 최적화에 사용됩니다.",
+  "We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads.": "이 탭에서 전사가 대기 중이거나 진행 중이면 새 광고 요청을 일시 중지합니다. 정보 페이지에는 이미 로드된 광고가 계속 표시될 수 있습니다. 전사 결과 페이지에는 광고가 없습니다.",
 };
 
 export default dict;

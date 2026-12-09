@@ -3,8 +3,8 @@ import { ToolPageContent } from '../tool-page.model';
 export const CONTENT: ToolPageContent = {
   eyebrow: 'Voice recording to text',
   h1: 'Voice recording to text, right from your browser',
-  lead: 'Record with your microphone on the page, or upload a voice memo from your phone, and read your words as text afterwards. Free, no login, in more than 50 languages.',
-  dropKind: 'audio',
+  lead: 'Record with your microphone on the page, or add an audio or video recording, and read your words as text afterwards. Free, no login, in more than 50 languages.',
+  dropKind: 'video',
   dropNoun: 'voice recording',
   record: true,
 
@@ -19,7 +19,7 @@ export const CONTENT: ToolPageContent = {
   steps: [
     {
       title: 'Record or choose a file',
-      text: 'Drop a voice memo in the box at the top of this page (iPhone Voice Memos are M4A files), or press Choose a file. To record instead, press Record with your microphone under the box, then Record from microphone, and allow access when your browser asks.',
+      text: 'Drop a voice memo in the box at the top of this page (iPhone Voice Memos are M4A files), or press Choose a file. You can also use a video recording directly. The tool extracts its audio for you. To record instead, press Record with your microphone under the box, then Record from microphone, and allow access when your browser asks.',
     },
     {
       title: 'Stop and choose the language',
@@ -36,9 +36,9 @@ export const CONTENT: ToolPageContent = {
   ],
 
   formatsTitle: 'Voice memo formats and downloads',
-  formatsIntro: 'Phone and desktop voice recorders save in different formats. These all work.',
+  formatsIntro: 'You can use a voice memo from a phone or computer, or add a video file to transcribe its sound.',
   uploadTitle: 'Recording files you can upload',
-  accepts: ['M4A', 'MP3', 'WAV', 'AAC', 'OGG', 'OPUS', 'FLAC', '3GP'],
+  accepts: ['M4A', 'MP3', 'WAV', 'AAC', 'OGG', 'OPUS', 'FLAC', '3GP', 'MP4', 'MOV', 'WEBM'],
   downloads: [
     { name: 'TXT', use: 'your words as plain text' },
     { name: 'Markdown', use: 'notes with times' },

@@ -310,9 +310,9 @@ describe('TOOL_PAGES (the keyword landing pages)', () => {
 
     it('the pages that take audio only are the audio ones; the video pages also accept audio', () => {
       const kind = (slug: string) => all[slug].dropKind;
-      const audio = ['mp3-to-text', 'audio-to-text', 'voice-recording-to-text', 'wav-to-text', 'm4a-to-text', 'whatsapp-voice-message-to-text'];
+      const audio = ['mp3-to-text', 'audio-to-text', 'wav-to-text', 'm4a-to-text', 'whatsapp-voice-message-to-text'];
       expect(audio.map(kind)).toEqual(audio.map(() => 'audio'));
-      expect(['video-to-text', 'mp4-to-text', 'srt-subtitle-generator'].map(kind)).toEqual(['video', 'video', 'video']);
+      expect(['video-to-text', 'mp4-to-text', 'srt-subtitle-generator', 'voice-recording-to-text'].map(kind)).toEqual(['video', 'video', 'video', 'video']);
     });
 
     it('the in-browser variants are complete sentences, and the browser questions are unique too', () => {

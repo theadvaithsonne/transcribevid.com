@@ -4,7 +4,7 @@ export const CONTENT: ToolPageContent = {
   eyebrow: 'Sprachaufnahme zu Text',
   h1: 'Sprachaufnahme zu Text, direkt in Ihrem Browser',
   lead: 'Nehmen Sie mit Ihrem Mikrofon direkt auf der Seite auf oder laden Sie ein Sprachmemo von Ihrem Handy hoch und lesen Sie Ihre Worte anschließend als Text. Kostenlos, ohne Anmeldung, in mehr als 50 Sprachen.',
-  dropKind: 'audio',
+  dropKind: 'video',
   dropNoun: 'Sprachaufnahme',
   record: true,
 
@@ -40,7 +40,7 @@ export const CONTENT: ToolPageContent = {
   formatsIntro:
     'Diktiergeräte auf Handy und Desktop speichern in unterschiedlichen Formaten. Diese funktionieren alle.',
   uploadTitle: 'Aufnahmedateien, die Sie hochladen können',
-  accepts: ['M4A', 'MP3', 'WAV', 'AAC', 'OGG', 'OPUS', 'FLAC', '3GP'],
+  accepts: ['M4A', 'MP3', 'WAV', 'AAC', 'OGG', 'OPUS', 'FLAC', '3GP', 'MP4', 'MOV', 'WEBM'],
   downloads: [
     { name: 'TXT', use: 'Ihre Worte als reiner Text' },
     { name: 'Markdown', use: 'Notizen mit Zeiten' },

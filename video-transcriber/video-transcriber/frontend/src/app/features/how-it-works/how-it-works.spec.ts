@@ -199,7 +199,7 @@ describe('HowItWorksPage', () => {
     /** true only for the server editions: an upload, a shared queue, server limits, the session cookie, "no ads" */
     const SERVER_ONLY = [
       'uploaded to our server',
-      'queue',
+      'shared queue',
       '500 MB',
       'refused',
       'no advertising',
@@ -243,8 +243,8 @@ describe('HowItWorksPage', () => {
       expect(k).toContain("your browser fetches the model files from Hugging Face and the engine's program files from jsDelivr");
       expect(k).toContain('Keep the tab open while it works.');
       expect(k).toContain('Transcripts and the file stay in this browser only and are deleted automatically after 30 minutes of inactivity');
-      expect(k).toContain('Ads appear only on information pages, and are served by Google, which uses cookies.');
-      expect(k).toContain('No ad is shown while a file is being transcribed or beside your transcript.');
+      expect(k).toContain('Google serves ads on information pages and uses cookies.');
+      expect(k).toContain('We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads.');
       expect(q('section.know a[href="/privacy"]')).not.toBeNull();
       expect(k).toContain('Mistakes happen.');
     });

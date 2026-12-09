@@ -4,7 +4,7 @@ export const CONTENT: ToolPageContent = {
   eyebrow: 'ভয়েস রেকর্ডিং থেকে টেক্সট',
   h1: 'আপনার ব্রাউজার থেকেই ভয়েস রেকর্ডিং থেকে টেক্সট',
   lead: 'পৃষ্ঠাতেই আপনার মাইক্রোফোনে রেকর্ড করুন, অথবা ফোন থেকে একটি ভয়েস মেমো আপলোড করুন, এবং পরে আপনার কথাগুলো টেক্সট হিসেবে পড়ুন। বিনামূল্যে, লগইন ছাড়াই, 50টির বেশি ভাষায়।',
-  dropKind: 'audio',
+  dropKind: 'video',
   dropNoun: 'ভয়েস রেকর্ডিং',
   record: true,
 
@@ -39,7 +39,7 @@ export const CONTENT: ToolPageContent = {
   formatsTitle: 'ভয়েস মেমোর ফরম্যাট ও ডাউনলোড',
   formatsIntro: 'ফোন ও ডেস্কটপের ভয়েস রেকর্ডার ভিন্ন ভিন্ন ফরম্যাটে সেভ করে। এগুলো সবই কাজ করে।',
   uploadTitle: 'যেসব রেকর্ডিং ফাইল আপলোড করতে পারবেন',
-  accepts: ['M4A', 'MP3', 'WAV', 'AAC', 'OGG', 'OPUS', 'FLAC', '3GP'],
+  accepts: ['M4A', 'MP3', 'WAV', 'AAC', 'OGG', 'OPUS', 'FLAC', '3GP', 'MP4', 'MOV', 'WEBM'],
   downloads: [
     { name: 'TXT', use: 'আপনার কথাগুলো সাধারণ টেক্সট হিসেবে' },
     { name: 'Markdown', use: 'সময় সহ নোট' },

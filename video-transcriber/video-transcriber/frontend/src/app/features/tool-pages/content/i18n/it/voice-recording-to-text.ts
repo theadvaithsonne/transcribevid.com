@@ -4,7 +4,7 @@ export const CONTENT: ToolPageContent = {
   eyebrow: 'Registrazione vocale in testo',
   h1: 'Registrazione vocale in testo, direttamente dal browser',
   lead: 'Registra con il microfono nella pagina, oppure carica una nota vocale dal telefono, e leggi poi le tue parole come testo. Gratis, senza registrazione, in più di 50 lingue.',
-  dropKind: 'audio',
+  dropKind: 'video',
   dropNoun: 'la tua registrazione vocale',
   record: true,
 
@@ -40,7 +40,7 @@ export const CONTENT: ToolPageContent = {
   formatsIntro:
     'I registratori vocali di telefoni e computer salvano in formati diversi. Funzionano tutti questi.',
   uploadTitle: 'File di registrazione che puoi caricare',
-  accepts: ['M4A', 'MP3', 'WAV', 'AAC', 'OGG', 'OPUS', 'FLAC', '3GP'],
+  accepts: ['M4A', 'MP3', 'WAV', 'AAC', 'OGG', 'OPUS', 'FLAC', '3GP', 'MP4', 'MOV', 'WEBM'],
   downloads: [
     { name: 'TXT', use: 'le tue parole come testo semplice' },
     { name: 'Markdown', use: 'appunti con i tempi' },

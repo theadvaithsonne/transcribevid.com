@@ -124,8 +124,7 @@ const dict: Record<string, string> = {
     '**เพิ่มคำใบ้คำศัพท์**: ชื่อ แบรนด์ และศัพท์เฉพาะที่ปรากฏในเสียง เขียนตามที่ต้องการให้สะกด',
   '**Add a vocabulary hint**: names, brands and jargon, spelled the way you want them.':
     '**เพิ่มคำใบ้คำศัพท์**: ชื่อ แบรนด์ และศัพท์เฉพาะ เขียนตามที่ต้องการให้สะกด',
-  '**Ads.** Ads appear only on information pages, and are served by Google, which uses cookies. No ad is shown while a file is being transcribed or beside your transcript.':
-    '**โฆษณา** โฆษณาจะปรากฏเฉพาะในหน้าข้อมูล และแสดงโดย Google ซึ่งใช้คุกกี้ จะไม่แสดงโฆษณาขณะกำลังถอดเสียงไฟล์หรือข้างข้อความถอดเสียงของคุณ',
+  "**Ads.** Google serves ads on information pages and uses cookies. We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads.": "**โฆษณา** Google ให้บริการโฆษณาบนหน้าข้อมูลและใช้คุกกี้ เราหยุดส่งคำขอโฆษณาใหม่ในแท็บนี้ขณะที่การถอดเสียงอยู่ในคิวหรือกำลังทำงาน โฆษณาที่โหลดแล้วอาจยังแสดงอยู่ในหน้าข้อมูล หน้าผลการถอดเสียงไม่มีโฆษณา",
   '**Check the marked lines** and fix them in the transcript editor.':
     '**ตรวจสอบบรรทัดที่มีเครื่องหมาย** แล้วแก้ในตัวแก้ไขข้อความถอดเสียง',
   '**Choose the spoken language** instead of auto-detect.':
@@ -245,8 +244,7 @@ const dict: Record<string, string> = {
   'Accurate text': 'ข้อความที่แม่นยำ',
   'Add another file': 'เพิ่มไฟล์อีกไฟล์',
   'Add your file': 'เพิ่มไฟล์ของคุณ',
-  'Ads appear only on information pages, and are served by Google, which uses cookies. No ad is shown while a file is being transcribed or beside your transcript, and this website sets no cookies of its own. Details are in the [Privacy policy](/privacy).':
-    'โฆษณาจะปรากฏเฉพาะในหน้าข้อมูล และแสดงโดย Google ซึ่งใช้คุกกี้ จะไม่แสดงโฆษณาขณะกำลังถอดเสียงไฟล์หรือข้างข้อความถอดเสียงของคุณ และเว็บไซต์นี้ไม่ตั้งคุกกี้ของตัวเอง รายละเอียดอยู่ใน[นโยบายความเป็นส่วนตัว](/privacy)',
+  "Google serves ads on information pages and uses cookies. We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads. [Privacy policy](/privacy)": "Google ให้บริการโฆษณาบนหน้าข้อมูลและใช้คุกกี้ เราหยุดส่งคำขอโฆษณาใหม่ในแท็บนี้ขณะที่การถอดเสียงอยู่ในคิวหรือกำลังทำงาน โฆษณาที่โหลดแล้วอาจยังแสดงอยู่ในหน้าข้อมูล หน้าผลการถอดเสียงไม่มีโฆษณา [นโยบายความเป็นส่วนตัว](/privacy)",
   'Ads are not needed for any feature: with ads blocked or declined, everything works the same.':
     'ไม่มีฟีเจอร์ใดที่ต้องพึ่งโฆษณา: หากบล็อกหรือปฏิเสธโฆษณา ทุกอย่างก็ใช้งานได้เหมือนเดิม',
   Advertisement: 'โฆษณา',
@@ -1182,5 +1180,6 @@ const dict: Record<string, string> = {
   'Google explains how it uses data from sites and apps that use its services in [How Google uses data when you use our partners\' sites or apps](https://policies.google.com/technologies/partner-sites).':
     'Google อธิบายวิธีใช้ข้อมูลจากเว็บไซต์และแอปที่ใช้บริการของ Google ไว้ใน [วิธีที่ Google ใช้ข้อมูลเมื่อคุณใช้เว็บไซต์หรือแอปของพาร์ทเนอร์ของเรา](https://policies.google.com/technologies/partner-sites)',
   "Your media files and transcripts stay in your browser. When ads load, Google and other advertising partners may place or read cookies, use web beacons and collect IP addresses, device or browser identifiers, and interactions with ads. They use this data to deliver and measure ads, prevent fraud, and personalise ads where permitted.": "ไฟล์และข้อความถอดเสียงจะอยู่ในเบราว์เซอร์ของคุณ เมื่อโหลดโฆษณา Google และพาร์ทเนอร์โฆษณารายอื่นอาจวางหรืออ่านคุกกี้ ใช้เว็บบีคอน และเก็บที่อยู่ IP ตัวระบุอุปกรณ์หรือเบราว์เซอร์ รวมถึงการโต้ตอบกับโฆษณา ข้อมูลนี้ใช้เพื่อแสดงและวัดผลโฆษณา ป้องกันการฉ้อโกง และปรับโฆษณาให้เหมาะกับบุคคลเมื่อได้รับอนุญาต",
+  "We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads.": "เราหยุดส่งคำขอโฆษณาใหม่ในแท็บนี้ขณะที่การถอดเสียงอยู่ในคิวหรือกำลังทำงาน โฆษณาที่โหลดแล้วอาจยังแสดงอยู่ในหน้าข้อมูล หน้าผลการถอดเสียงไม่มีโฆษณา",
 };
 export default dict;

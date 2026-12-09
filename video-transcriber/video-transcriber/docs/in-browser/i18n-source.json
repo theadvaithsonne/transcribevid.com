@@ -14,7 +14,7 @@
     "{brand} is a general-audience service and is not directed to children under 13 (or under 16 in the EU where applicable).",
     "{brand} is built and run by **{name}**, {role} based in {city}. I built it to give people the best possible transcription experience: seamless from the first click, with no account to create, and a clean interface that stays out of the way.",
     "{brand} is for a general audience and is not directed to children under 13.",
-    "{brand} is free because it shows ads, served by Google AdSense. Ads can appear on the home page, How it works, the FAQ, tool pages and guides. No ad is shown while a file is being transcribed or beside your transcript, and never on the privacy, terms or logs pages.",
+    "{brand} is free because it shows ads, served by Google AdSense. Ads can appear on the home page, How it works, the FAQ, tool pages and guides. The privacy, terms and logs pages have no ads.",
     "{brand} is free to use. The [Privacy policy](/privacy) explains what happens to your files.",
     "{brand} is funded by ads shown on its information pages (Google AdSense). Because your own device does the transcription, there is no server cost for each file, and that is what keeps the service free and unlimited. The [Privacy policy](/privacy) explains what the ads use and how to choose your settings.",
     "{brand} turns speech in videos, audio files and voice recordings into timestamped text. Accuracy varies by language, audio quality and the model you select. Choose a file above and press Transcribe to get a draft you can review and edit.",
@@ -67,7 +67,7 @@
     "**A technical log in this tab.** The Logs page shows this tab's own technical log. It stays in your browser and is never sent anywhere.",
     "**Add a vocabulary hint**: names, brands and jargon that appear in the audio, spelled the way you want them.",
     "**Add a vocabulary hint**: names, brands and jargon, spelled the way you want them.",
-    "**Ads.** Ads appear only on information pages, and are served by Google, which uses cookies. No ad is shown while a file is being transcribed or beside your transcript.",
+    "**Ads.** Google serves ads on information pages and uses cookies. We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads.",
     "**Check the marked lines** and fix them in the transcript editor.",
     "**Choose the spoken language** instead of auto-detect.",
     "**Choose your file.** Drop a video or audio file above, pick one from your device, or record your voice with the microphone. MP4, MOV, MKV, WebM, AVI, MP3, WAV, M4A, FLAC, OGG and most other common formats work.",
@@ -152,7 +152,6 @@
     "Accurate text",
     "Add another file",
     "Add your file",
-    "Ads appear only on information pages, and are served by Google, which uses cookies. No ad is shown while a file is being transcribed or beside your transcript, and this website sets no cookies of its own. Details are in the [Privacy policy](/privacy).",
     "Ads are not needed for any feature: with ads blocked or declined, everything works the same.",
     "Advertisement",
     "All free tools",
@@ -327,6 +326,7 @@
     "Good for most videos.",
     "Good to know",
     "Google explains how it uses data from sites and apps that use its services in [How Google uses data when you use our partners' sites or apps](https://policies.google.com/technologies/partner-sites).",
+    "Google serves ads on information pages and uses cookies. We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads. [Privacy policy](/privacy)",
     "Google's consent tool could not be loaded, probably because an ad blocker or the network stopped it. Without it no ads and no ad cookies are loaded.",
     "Guides",
     "Guides: transcripts and subtitles",
@@ -733,6 +733,7 @@
     "We keep nothing of yours on our side: apart from the single running total, nothing about your use is stored by us.",
     "We may block access if these rules are broken.",
     "We may update these terms. The new version appears on this page with a new \"Last updated\" date, and applies from then on.",
+    "We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads.",
     "Web subtitles (.vtt)",
     "What people use it for",
     "What you can do with it",
@@ -1116,11 +1117,6 @@
       "title": "Spanish Audio to Text: Free Transcriber",
       "description": "Transcribe Spanish audio and video to text for free: Spain, Mexico and Latin America. Timestamps, no login. Download TXT, SRT, VTT or PDF.",
       "label": "Spanish audio to text"
-    },
-    "/speech-to-text": {
-      "title": "Speech to Text Converter: Free, No Login",
-      "description": "Convert speech to text from any recording or video. Free, no login, no daily limit, 50+ languages. Timestamps, editing, and TXT, SRT, VTT or PDF downloads.",
-      "label": "Speech to text"
     },
     "/srt-subtitle-generator": {
       "title": "Free SRT Subtitle Generator from Video",

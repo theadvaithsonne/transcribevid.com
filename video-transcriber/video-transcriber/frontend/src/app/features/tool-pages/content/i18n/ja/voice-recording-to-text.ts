@@ -4,7 +4,7 @@ export const CONTENT: ToolPageContent = {
   eyebrow: '録音の文字起こし',
   h1: '録音した音声をブラウザーで文字起こし',
   lead: 'ページ上でマイクを使って録音するか、スマートフォンのボイスメモを追加すれば、あとから話した言葉をテキストで読めます。無料でログイン不要、50以上の言語に対応しています。',
-  dropKind: 'audio',
+  dropKind: 'video',
   dropNoun: 'ボイスメモ',
   record: true,
 
@@ -40,7 +40,7 @@ export const CONTENT: ToolPageContent = {
   formatsIntro:
     'スマートフォンとパソコンのボイスレコーダーは、それぞれ異なる形式で保存します。次の形式はすべて使えます。',
   uploadTitle: '追加できる録音ファイル',
-  accepts: ['M4A', 'MP3', 'WAV', 'AAC', 'OGG', 'OPUS', 'FLAC', '3GP'],
+  accepts: ['M4A', 'MP3', 'WAV', 'AAC', 'OGG', 'OPUS', 'FLAC', '3GP', 'MP4', 'MOV', 'WEBM'],
   downloads: [
     { name: 'TXT', use: '話した言葉をプレーンテキストで' },
     { name: 'Markdown', use: '時刻付きのメモ' },

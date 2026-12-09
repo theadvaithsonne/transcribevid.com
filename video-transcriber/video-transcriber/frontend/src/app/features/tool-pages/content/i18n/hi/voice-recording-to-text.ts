@@ -4,7 +4,7 @@ export const CONTENT: ToolPageContent = {
   eyebrow: 'वॉइस रिकॉर्डिंग से टेक्स्ट',
   h1: 'वॉइस रिकॉर्डिंग से टेक्स्ट, सीधे आपके ब्राउज़र से',
   lead: 'पेज पर ही अपने माइक्रोफ़ोन से रिकॉर्ड करें, या फ़ोन से वॉइस मेमो अपलोड करें, और बाद में अपने शब्द टेक्स्ट के रूप में पढ़ें। मुफ़्त, बिना लॉगिन, 50 से ज़्यादा भाषाओं में।',
-  dropKind: 'audio',
+  dropKind: 'video',
   dropNoun: 'वॉइस रिकॉर्डिंग',
   record: true,
 
@@ -40,7 +40,7 @@ export const CONTENT: ToolPageContent = {
   formatsIntro:
     'फ़ोन और डेस्कटॉप के वॉइस रिकॉर्डर अलग-अलग फ़ॉर्मैट में सेव करते हैं। ये सब चलते हैं।',
   uploadTitle: 'रिकॉर्डिंग फ़ाइलें जो आप अपलोड कर सकते हैं',
-  accepts: ['M4A', 'MP3', 'WAV', 'AAC', 'OGG', 'OPUS', 'FLAC', '3GP'],
+  accepts: ['M4A', 'MP3', 'WAV', 'AAC', 'OGG', 'OPUS', 'FLAC', '3GP', 'MP4', 'MOV', 'WEBM'],
   downloads: [
     { name: 'TXT', use: 'आपके शब्द सादे टेक्स्ट में' },
     { name: 'Markdown', use: 'समय के साथ नोट्स' },

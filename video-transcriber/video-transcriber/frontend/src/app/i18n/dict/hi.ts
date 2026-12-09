@@ -128,8 +128,7 @@ const dict: Record<string, string> = {
     '**शब्दावली संकेत जोड़ें**: ऑडियो में आने वाले नाम, ब्रांड और खास शब्द, उसी वर्तनी में जैसी आप चाहते हैं।',
   '**Add a vocabulary hint**: names, brands and jargon, spelled the way you want them.':
     '**शब्दावली संकेत जोड़ें**: नाम, ब्रांड और खास शब्द, उसी वर्तनी में जैसी आप चाहते हैं।',
-  '**Ads.** Ads appear only on information pages, and are served by Google, which uses cookies. No ad is shown while a file is being transcribed or beside your transcript.':
-    '**विज्ञापन।** विज्ञापन सिर्फ़ जानकारी वाले पेजों पर दिखते हैं, और Google उन्हें दिखाता है, जो कुकी का इस्तेमाल करता है। फ़ाइल ट्रांसक्राइब होते समय या आपकी ट्रांसक्रिप्ट के बगल में कोई विज्ञापन नहीं दिखता।',
+  "**Ads.** Google serves ads on information pages and uses cookies. We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads.": "**विज्ञापन।** विज्ञापन सिर्फ़ जानकारी वाले पेजों पर दिखते हैं, और Google उन्हें दिखाता है, जो कुकी का इस्तेमाल करता है। इस टैब में ट्रांसक्रिप्शन कतार में हो या चल रहा हो, तो हम नए विज्ञापन अनुरोध रोक देते हैं। पहले से लोड हुआ विज्ञापन जानकारी वाले पेज पर दिख सकता है। ट्रांसक्रिप्ट के पेजों पर विज्ञापन नहीं होते।",
   '**Check the marked lines** and fix them in the transcript editor.':
     '**निशान लगी लाइनें जाँचें** और उन्हें ट्रांसक्रिप्ट एडिटर में ठीक करें।',
   '**Choose the spoken language** instead of auto-detect.':
@@ -250,8 +249,7 @@ const dict: Record<string, string> = {
   'Accurate text': 'सटीक टेक्स्ट',
   'Add another file': 'एक और फ़ाइल जोड़ें',
   'Add your file': 'अपनी फ़ाइल जोड़ें',
-  'Ads appear only on information pages, and are served by Google, which uses cookies. No ad is shown while a file is being transcribed or beside your transcript, and this website sets no cookies of its own. Details are in the [Privacy policy](/privacy).':
-    'विज्ञापन सिर्फ़ जानकारी वाले पेजों पर दिखते हैं, और Google उन्हें दिखाता है, जो कुकी का इस्तेमाल करता है। फ़ाइल ट्रांसक्राइब होते समय या आपकी ट्रांसक्रिप्ट के बगल में कोई विज्ञापन नहीं दिखता, और यह वेबसाइट अपनी कोई कुकी नहीं लगाती। ब्योरा [प्राइवेसी पॉलिसी](/privacy) में है।',
+  "Google serves ads on information pages and uses cookies. We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads. [Privacy policy](/privacy)": "विज्ञापन सिर्फ़ जानकारी वाले पेजों पर दिखते हैं, और Google उन्हें दिखाता है, जो कुकी का इस्तेमाल करता है। इस टैब में ट्रांसक्रिप्शन कतार में हो या चल रहा हो, तो हम नए विज्ञापन अनुरोध रोक देते हैं। पहले से लोड हुआ विज्ञापन जानकारी वाले पेज पर दिख सकता है। ट्रांसक्रिप्ट के पेजों पर विज्ञापन नहीं होते। [प्राइवेसी पॉलिसी](/privacy)",
   'Ads are not needed for any feature: with ads blocked or declined, everything works the same.':
     'किसी भी सुविधा के लिए विज्ञापनों की ज़रूरत नहीं है: विज्ञापन ब्लॉक या अस्वीकार करने पर भी सब कुछ पहले जैसा ही चलता है।',
   Advertisement: 'विज्ञापन',
@@ -1192,5 +1190,6 @@ const dict: Record<string, string> = {
   'Google explains how it uses data from sites and apps that use its services in [How Google uses data when you use our partners\' sites or apps](https://policies.google.com/technologies/partner-sites).':
     'जो साइट और ऐप Google की सेवाओं का इस्तेमाल करते हैं, उनसे मिले डेटा का Google कैसे उपयोग करता है, यह [हमारे पार्टनर की साइटों या ऐप्लिकेशन का इस्तेमाल करने पर Google डेटा का उपयोग कैसे करता है](https://policies.google.com/technologies/partner-sites) पेज पर समझाया गया है।',
   "Your media files and transcripts stay in your browser. When ads load, Google and other advertising partners may place or read cookies, use web beacons and collect IP addresses, device or browser identifiers, and interactions with ads. They use this data to deliver and measure ads, prevent fraud, and personalise ads where permitted.": "आपकी मीडिया फ़ाइलें और ट्रांसक्रिप्ट आपके ब्राउज़र में रहती हैं। विज्ञापन लोड होने पर Google और दूसरे विज्ञापन भागीदार कुकी रख या पढ़ सकते हैं, वेब बीकन इस्तेमाल कर सकते हैं और आईपी पते, डिवाइस या ब्राउज़र पहचानकर्ता और विज्ञापनों के साथ हुई गतिविधि एकत्र कर सकते हैं। वे इनका उपयोग विज्ञापन दिखाने और मापने, धोखाधड़ी रोकने और अनुमति होने पर विज्ञापन वैयक्तिकृत करने के लिए करते हैं।",
+  "We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads.": "इस टैब में ट्रांसक्रिप्शन कतार में हो या चल रहा हो, तो हम नए विज्ञापन अनुरोध रोक देते हैं। पहले से लोड हुआ विज्ञापन जानकारी वाले पेज पर दिख सकता है। ट्रांसक्रिप्ट के पेजों पर विज्ञापन नहीं होते।",
 };
 export default dict;

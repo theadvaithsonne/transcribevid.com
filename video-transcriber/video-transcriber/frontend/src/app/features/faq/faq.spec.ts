@@ -285,7 +285,7 @@ describe('FaqPage', () => {
   describe('the in-browser edition (the file never leaves the device)', () => {
     const answer = (i: number) => answerOf(QUESTIONS[i]);
     /** true only for the server editions: an upload, a shared queue, server limits, the session cookie, "no ads" */
-    const SERVER_ONLY = ['uploaded to our server', 'queue', '500 MB', 'refused', 'no advertising', 'session cookie', 'runs on your own computer', 'how busy the service is'];
+    const SERVER_ONLY = ['uploaded to our server', 'shared queue', '500 MB', 'refused', 'no advertising', 'session cookie', 'runs on your own computer', 'how busy the service is'];
 
     it('asks the same questions, in the same order', () => {
       setup(makeBrowserHealth());
@@ -333,8 +333,8 @@ describe('FaqPage', () => {
       expect(p).toContain('Delete my data now');
       expect(p).toContain("the speech model from Hugging Face and the engine's program files from jsDelivr");
       expect(p).toContain('adds one to the anonymous counter in the page header');
-      expect(p).toContain('Ads appear only on information pages, and are served by Google, which uses cookies.');
-      expect(p).toContain('No ad is shown while a file is being transcribed or beside your transcript');
+      expect(p).toContain('Google serves ads on information pages and uses cookies.');
+      expect(p).toContain('We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads.');
       expect(p).not.toContain('This copy of TranscribeVid runs on your own computer.');
       expect(p).not.toContain('depends on how TranscribeVid is run');
       expect(q('a[href="/privacy"]')).not.toBeNull();

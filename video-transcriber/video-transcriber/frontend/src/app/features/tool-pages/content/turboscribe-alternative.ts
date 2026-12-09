@@ -144,7 +144,7 @@ export const CONTENT: ToolPageContent = {
       question: 'Is TranscribeVid really free with no daily limit?',
       answer: 'Yes. There is no account, no plan and no daily or monthly cap.',
       browser: {
-        answer: 'Yes. There is no account, no plan and no daily or monthly cap. The site is paid for by ads, and no ad is shown while a file is being transcribed.',
+        answer: 'Yes. There is no account, no plan and no daily or monthly cap. Ads fund the site. New ad requests pause during transcription, and transcript pages have no ads.',
       },
     },
     {

@@ -4,7 +4,7 @@ export const CONTENT: ToolPageContent = {
   eyebrow: '녹음 텍스트 변환',
   h1: '브라우저에서 바로 하는 녹음 텍스트 변환',
   lead: '페이지에서 마이크로 녹음하거나 휴대폰의 음성 메모를 업로드하면 내가 한 말을 나중에 텍스트로 읽을 수 있습니다. 무료, 로그인 불필요, 50개 이상의 언어를 지원합니다.',
-  dropKind: 'audio',
+  dropKind: 'video',
   dropNoun: '음성 녹음 파일',
   record: true,
 
@@ -40,7 +40,7 @@ export const CONTENT: ToolPageContent = {
   formatsIntro:
     '휴대폰과 컴퓨터의 녹음기는 저마다 다른 형식으로 저장합니다. 아래 형식은 모두 사용할 수 있습니다.',
   uploadTitle: '추가할 수 있는 녹음 파일',
-  accepts: ['M4A', 'MP3', 'WAV', 'AAC', 'OGG', 'OPUS', 'FLAC', '3GP'],
+  accepts: ['M4A', 'MP3', 'WAV', 'AAC', 'OGG', 'OPUS', 'FLAC', '3GP', 'MP4', 'MOV', 'WEBM'],
   downloads: [
     { name: 'TXT', use: '내가 한 말을 일반 텍스트로' },
     { name: 'Markdown', use: '시간이 들어간 노트' },

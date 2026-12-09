@@ -112,7 +112,7 @@ export const CONTENT: ToolPageContent = {
     '/mp3-to-text',
     '/wav-to-text',
     '/m4a-to-text',
-    '/speech-to-text',
+    '/voice-recording-to-text',
     '/interview-transcription',
     '/whatsapp-voice-message-to-text',
   ],

@@ -71,7 +71,6 @@ export const TOOL_CONTENT_LOADERS: Readonly<Record<string, Loader>> = {
   'catalan-audio-to-text': () => import('./catalan-audio-to-text'),
   'translate-hindi-audio-to-english': () => import('./translate-hindi-audio-to-english'),
   'subtitle-generator-for-reels': () => import('./subtitle-generator-for-reels'),
-  'speech-to-text': () => import('./speech-to-text'),
   'avi-to-text': () => import('./avi-to-text'),
   'mkv-to-text': () => import('./mkv-to-text'),
   'flac-to-text': () => import('./flac-to-text'),

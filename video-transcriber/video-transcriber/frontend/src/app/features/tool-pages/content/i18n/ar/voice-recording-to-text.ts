@@ -4,7 +4,7 @@ export const CONTENT: ToolPageContent = {
   eyebrow: 'تحويل التسجيل الصوتي إلى نص',
   h1: 'تحويل التسجيل الصوتي إلى نص مباشرة من متصفحك',
   lead: 'سجّل بالميكروفون على الصفحة أو ارفع مذكرة صوتية من هاتفك واقرأ كلامك نصًّا بعد ذلك. مجاني وبلا تسجيل دخول وبأكثر من 50 لغة.',
-  dropKind: 'audio',
+  dropKind: 'video',
   dropNoun: 'التسجيل الصوتي',
   record: true,
 
@@ -38,7 +38,7 @@ export const CONTENT: ToolPageContent = {
   formatsTitle: 'صيغ المذكرات الصوتية والتنزيل',
   formatsIntro: 'تحفظ مسجّلات الصوت في الهواتف وأجهزة الحاسوب بصيغ مختلفة. وكلها تعمل هنا.',
   uploadTitle: 'ملفات التسجيل التي يمكنك رفعها',
-  accepts: ['M4A', 'MP3', 'WAV', 'AAC', 'OGG', 'OPUS', 'FLAC', '3GP'],
+  accepts: ['M4A', 'MP3', 'WAV', 'AAC', 'OGG', 'OPUS', 'FLAC', '3GP', 'MP4', 'MOV', 'WEBM'],
   downloads: [
     { name: 'TXT', use: 'كلامك كنص عادي' },
     { name: 'Markdown', use: 'ملاحظات مع الأوقات' },

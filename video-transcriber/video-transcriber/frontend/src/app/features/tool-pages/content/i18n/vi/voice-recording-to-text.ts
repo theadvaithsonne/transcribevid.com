@@ -4,7 +4,7 @@ export const CONTENT: ToolPageContent = {
   eyebrow: 'Ghi âm thành văn bản',
   h1: 'Chuyển bản ghi âm giọng nói thành văn bản ngay trên trình duyệt',
   lead: 'Ghi âm bằng micro ngay trên trang, hoặc tải lên một ghi chú giọng nói từ điện thoại, rồi đọc lời của bạn dưới dạng văn bản. Miễn phí, không cần đăng nhập, hỗ trợ hơn 50 ngôn ngữ.',
-  dropKind: 'audio',
+  dropKind: 'video',
   dropNoun: 'bản ghi âm',
   record: true,
 
@@ -40,7 +40,7 @@ export const CONTENT: ToolPageContent = {
   formatsIntro:
     'Máy ghi âm trên điện thoại và máy tính lưu theo những định dạng khác nhau. Tất cả những định dạng này đều dùng được.',
   uploadTitle: 'Các tệp ghi âm bạn có thể tải lên',
-  accepts: ['M4A', 'MP3', 'WAV', 'AAC', 'OGG', 'OPUS', 'FLAC', '3GP'],
+  accepts: ['M4A', 'MP3', 'WAV', 'AAC', 'OGG', 'OPUS', 'FLAC', '3GP', 'MP4', 'MOV', 'WEBM'],
   downloads: [
     { name: 'TXT', use: 'lời của bạn dưới dạng văn bản thuần' },
     { name: 'Markdown', use: 'ghi chú có mốc thời gian' },

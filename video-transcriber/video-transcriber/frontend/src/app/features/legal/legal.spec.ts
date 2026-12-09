@@ -306,8 +306,8 @@ describe('PrivacyPage in the browser edition', () => {
     expect(t).toContain('served by Google AdSense');
     expect(t).toContain('Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites.');
     expect(t).toContain("Google's use of advertising cookies enables it and its partners to serve ads to you");
-    expect(t).toContain('No ad is shown while a file is being transcribed or beside your transcript, and never on the privacy, terms or logs pages.');
-    expect(t).toContain('We never send your file, your transcript or any personal information to Google.');
+    expect(t).toContain('We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads.');
+    expect(t).toContain('Your media files and transcripts stay in your browser. When ads load, Google and other advertising partners may place or read cookies, use web beacons and collect IP addresses');
     expect(t).toContain("Google's certified consent message asks for your choice when ads load.");
     expect(t).toContain('with ads blocked or declined, everything works the same');
     const el = f.nativeElement as HTMLElement;

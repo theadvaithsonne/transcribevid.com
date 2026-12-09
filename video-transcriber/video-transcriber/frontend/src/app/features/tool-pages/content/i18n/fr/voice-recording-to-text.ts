@@ -4,7 +4,7 @@ export const CONTENT: ToolPageContent = {
   eyebrow: 'Enregistrement vocal en texte',
   h1: 'Transformer un enregistrement vocal en texte, directement depuis votre navigateur',
   lead: 'Enregistrez avec votre microphone sur la page, ou envoyez un mémo vocal de votre téléphone, et lisez ensuite vos paroles sous forme de texte. Gratuit, sans connexion, dans plus de 50 langues.',
-  dropKind: 'audio',
+  dropKind: 'video',
   dropNoun: 'enregistrement vocal',
   record: true,
 
@@ -40,7 +40,7 @@ export const CONTENT: ToolPageContent = {
   formatsIntro:
     'Les enregistreurs vocaux des téléphones et des ordinateurs sauvegardent dans des formats différents. Tous ceux-ci fonctionnent.',
   uploadTitle: 'Fichiers d’enregistrement que vous pouvez envoyer',
-  accepts: ['M4A', 'MP3', 'WAV', 'AAC', 'OGG', 'OPUS', 'FLAC', '3GP'],
+  accepts: ['M4A', 'MP3', 'WAV', 'AAC', 'OGG', 'OPUS', 'FLAC', '3GP', 'MP4', 'MOV', 'WEBM'],
   downloads: [
     { name: 'TXT', use: 'vos paroles en texte brut' },
     { name: 'Markdown', use: 'des notes avec horaires' },

@@ -4,7 +4,7 @@ export const CONTENT: ToolPageContent = {
   eyebrow: 'Ses kaydını yazıya dökme',
   h1: 'Ses kaydını doğrudan tarayıcınızdan yazıya dökün',
   lead: 'Sayfada mikrofonunuzla kayıt yapın ya da telefonunuzdan bir sesli not ekleyin; sözlerinizi sonradan metin olarak okuyun. Ücretsiz, girişsiz, 50’den fazla dilde.',
-  dropKind: 'audio',
+  dropKind: 'video',
   dropNoun: 'Ses kaydınızı',
   record: true,
 
@@ -40,7 +40,7 @@ export const CONTENT: ToolPageContent = {
   formatsIntro:
     'Telefon ve masaüstü ses kaydediciler farklı biçimlerde kaydeder. Bunların hepsi çalışır.',
   uploadTitle: 'Ekleyebileceğiniz kayıt dosyaları',
-  accepts: ['M4A', 'MP3', 'WAV', 'AAC', 'OGG', 'OPUS', 'FLAC', '3GP'],
+  accepts: ['M4A', 'MP3', 'WAV', 'AAC', 'OGG', 'OPUS', 'FLAC', '3GP', 'MP4', 'MOV', 'WEBM'],
   downloads: [
     { name: 'TXT', use: 'sözleriniz düz metin olarak' },
     { name: 'Markdown', use: 'zamanlı notlar' },

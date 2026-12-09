@@ -4,7 +4,7 @@ export const CONTENT: ToolPageContent = {
   eyebrow: 'Rekaman suara ke teks',
   h1: 'Ubah rekaman suara ke teks, langsung dari browser Anda',
   lead: 'Rekam dengan mikrofon Anda di halaman ini, atau unggah memo suara dari ponsel, lalu baca ucapan Anda sebagai teks sesudahnya. Gratis, tanpa login, dalam lebih dari 50 bahasa.',
-  dropKind: 'audio',
+  dropKind: 'video',
   dropNoun: 'rekaman suara',
   record: true,
 
@@ -40,7 +40,7 @@ export const CONTENT: ToolPageContent = {
   formatsIntro:
     'Perekam suara di ponsel dan komputer menyimpan dalam format yang berbeda-beda. Semua format berikut bisa dipakai.',
   uploadTitle: 'File rekaman yang bisa Anda unggah',
-  accepts: ['M4A', 'MP3', 'WAV', 'AAC', 'OGG', 'OPUS', 'FLAC', '3GP'],
+  accepts: ['M4A', 'MP3', 'WAV', 'AAC', 'OGG', 'OPUS', 'FLAC', '3GP', 'MP4', 'MOV', 'WEBM'],
   downloads: [
     { name: 'TXT', use: 'ucapan Anda sebagai teks biasa' },
     { name: 'Markdown', use: 'catatan dengan waktu' },

@@ -127,8 +127,7 @@ const dict: Record<string, string> = {
     '**الفاظ کا اشارہ شامل کریں**: آڈیو میں آنے والے نام، برانڈز اور مخصوص اصطلاحات، اسی طرح لکھی ہوئی جیسے آپ چاہتے ہیں۔',
   '**Add a vocabulary hint**: names, brands and jargon, spelled the way you want them.':
     '**الفاظ کا اشارہ شامل کریں**: نام، برانڈز اور مخصوص اصطلاحات، اسی طرح لکھی ہوئی جیسے آپ چاہتے ہیں۔',
-  '**Ads.** Ads appear only on information pages, and are served by Google, which uses cookies. No ad is shown while a file is being transcribed or beside your transcript.':
-    '**اشتہارات۔** اشتہارات صرف معلوماتی صفحات پر نظر آتے ہیں، اور انہیں Google پیش کرتا ہے جو کوکیز استعمال کرتا ہے۔ فائل کی ٹرانسکرپشن کے دوران یا آپ کی ٹرانسکرپٹ کے ساتھ کوئی اشتہار نہیں دکھایا جاتا۔',
+  "**Ads.** Google serves ads on information pages and uses cookies. We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads.": "**اشتہارات۔** اشتہارات صرف معلوماتی صفحات پر نظر آتے ہیں، اور انہیں Google پیش کرتا ہے جو کوکیز استعمال کرتا ہے۔ اس ٹیب میں نقل تیار کرنے کا کام قطار میں ہو یا چل رہا ہو تو ہم اشتہار کی نئی درخواستیں روک دیتے ہیں۔ پہلے لوڈ ہوا اشتہار معلوماتی صفحے پر نظر آ سکتا ہے۔ نقل کے صفحات پر اشتہارات نہیں ہوتے۔",
   '**Check the marked lines** and fix them in the transcript editor.':
     '**نشان زد لائنوں کو چیک کریں** اور انہیں ٹرانسکرپٹ ایڈیٹر میں درست کریں۔',
   '**Choose the spoken language** instead of auto-detect.':
@@ -249,8 +248,7 @@ const dict: Record<string, string> = {
   'Accurate text': 'درست متن',
   'Add another file': 'ایک اور فائل شامل کریں',
   'Add your file': 'اپنی فائل شامل کریں',
-  'Ads appear only on information pages, and are served by Google, which uses cookies. No ad is shown while a file is being transcribed or beside your transcript, and this website sets no cookies of its own. Details are in the [Privacy policy](/privacy).':
-    'اشتہارات صرف معلوماتی صفحات پر نظر آتے ہیں، اور انہیں Google پیش کرتا ہے جو کوکیز استعمال کرتا ہے۔ فائل کی ٹرانسکرپشن کے دوران یا آپ کی ٹرانسکرپٹ کے ساتھ کوئی اشتہار نہیں دکھایا جاتا، اور یہ ویب سائٹ اپنی کوئی کوکیز سیٹ نہیں کرتی۔ تفصیل [رازداری کی پالیسی](/privacy) میں ہے۔',
+  "Google serves ads on information pages and uses cookies. We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads. [Privacy policy](/privacy)": "اشتہارات صرف معلوماتی صفحات پر نظر آتے ہیں، اور انہیں Google پیش کرتا ہے جو کوکیز استعمال کرتا ہے۔ اس ٹیب میں نقل تیار کرنے کا کام قطار میں ہو یا چل رہا ہو تو ہم اشتہار کی نئی درخواستیں روک دیتے ہیں۔ پہلے لوڈ ہوا اشتہار معلوماتی صفحے پر نظر آ سکتا ہے۔ نقل کے صفحات پر اشتہارات نہیں ہوتے۔ [رازداری کی پالیسی](/privacy)",
   'Ads are not needed for any feature: with ads blocked or declined, everything works the same.':
     'کسی بھی فیچر کے لیے اشتہارات ضروری نہیں: اشتہارات بلاک یا مسترد کرنے پر بھی سب کچھ ویسے ہی کام کرتا ہے۔',
   Advertisement: 'اشتہار',
@@ -1191,6 +1189,7 @@ const dict: Record<string, string> = {
   'Google explains how it uses data from sites and apps that use its services in [How Google uses data when you use our partners\' sites or apps](https://policies.google.com/technologies/partner-sites).':
     'جو سائٹس اور ایپس Google کی خدمات استعمال کرتی ہیں ان سے حاصل ہونے والے ڈیٹا کو Google کیسے استعمال کرتا ہے، یہ [ہمارے شراکت داروں کی سائٹس یا ایپس استعمال کرنے پر Google ڈیٹا کیسے استعمال کرتا ہے](https://policies.google.com/technologies/partner-sites) میں بیان کیا گیا ہے۔',
   "Your media files and transcripts stay in your browser. When ads load, Google and other advertising partners may place or read cookies, use web beacons and collect IP addresses, device or browser identifiers, and interactions with ads. They use this data to deliver and measure ads, prevent fraud, and personalise ads where permitted.": "آپ کی میڈیا فائلیں اور نقلیں آپ کے براؤزر میں رہتی ہیں۔ اشتہارات لوڈ ہونے پر Google اور دیگر اشتہاری شراکت دار کوکیز رکھ یا پڑھ سکتے ہیں، ویب بیکنز استعمال کر سکتے ہیں اور آئی پی پتے، آلے یا براؤزر کے شناخت کار اور اشتہارات کے ساتھ تعامل جمع کر سکتے ہیں۔ وہ یہ ڈیٹا اشتہارات دکھانے اور ان کی پیمائش، دھوکا دہی کی روک تھام اور اجازت ہونے پر اشتہارات کی تخصیص کے لیے استعمال کرتے ہیں۔",
+  "We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads.": "اس ٹیب میں نقل تیار کرنے کا کام قطار میں ہو یا چل رہا ہو تو ہم اشتہار کی نئی درخواستیں روک دیتے ہیں۔ پہلے لوڈ ہوا اشتہار معلوماتی صفحے پر نظر آ سکتا ہے۔ نقل کے صفحات پر اشتہارات نہیں ہوتے۔",
 };
 
 export default dict;

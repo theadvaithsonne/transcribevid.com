@@ -92,7 +92,7 @@ export const CONTENT: ToolPageContent = {
       title: 'Cookies and storage.',
       text: 'The Privacy policy lists the cookies and what is stored, and for how long.',
       browser: {
-        text: 'This website is paid for by ads from Google, which uses cookies; it sets no cookies of its own. No ad is shown while a file is being transcribed. Details are in the Privacy policy.',
+        text: 'This website is paid for by ads from Google, which uses cookies; it sets no cookies of its own. We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads. Details are in the Privacy policy.',
       },
     },
   ],

@@ -124,8 +124,7 @@ const dict: Record<string, string> = {
     '**أضف تلميح مفردات**: الأسماء والعلامات التجارية والمصطلحات المتخصصة التي ترد في الصوت، مكتوبة بالطريقة التي تريدها.',
   '**Add a vocabulary hint**: names, brands and jargon, spelled the way you want them.':
     '**أضف تلميح مفردات**: الأسماء والعلامات التجارية والمصطلحات المتخصصة، مكتوبة بالطريقة التي تريدها.',
-  '**Ads.** Ads appear only on information pages, and are served by Google, which uses cookies. No ad is shown while a file is being transcribed or beside your transcript.':
-    '**الإعلانات.** تظهر الإعلانات في صفحات المعلومات فقط، وتقدّمها Google التي تستخدم ملفات تعريف الارتباط. ولا يُعرض أي إعلان أثناء تفريغ ملف ولا بجوار تفريغك.',
+  "**Ads.** Google serves ads on information pages and uses cookies. We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads.": "**الإعلانات.** تظهر الإعلانات في صفحات المعلومات فقط، وتقدّمها Google التي تستخدم ملفات تعريف الارتباط. نوقف طلبات الإعلانات الجديدة في علامة التبويب هذه أثناء انتظار مهمة التفريغ أو تنفيذها. وقد يظل الإعلان الذي سبق تحميله ظاهرًا على صفحة معلومات. لا تظهر إعلانات على صفحات النصوص المفرغة.",
   '**Check the marked lines** and fix them in the transcript editor.':
     '**راجع الأسطر المعلَّمة** وصحّحها في محرّر التفريغ.',
   '**Choose the spoken language** instead of auto-detect.':
@@ -246,8 +245,7 @@ const dict: Record<string, string> = {
   'Accurate text': 'نص دقيق',
   'Add another file': 'إضافة ملف آخر',
   'Add your file': 'أضف ملفك',
-  'Ads appear only on information pages, and are served by Google, which uses cookies. No ad is shown while a file is being transcribed or beside your transcript, and this website sets no cookies of its own. Details are in the [Privacy policy](/privacy).':
-    'تظهر الإعلانات في صفحات المعلومات فقط، وتقدّمها Google التي تستخدم ملفات تعريف الارتباط. لا يُعرض أي إعلان أثناء تفريغ ملف ولا بجوار تفريغك، ولا يضع هذا الموقع أي ملفات تعريف ارتباط خاصة به. التفاصيل في [سياسة الخصوصية](/privacy).',
+  "Google serves ads on information pages and uses cookies. We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads. [Privacy policy](/privacy)": "تظهر الإعلانات في صفحات المعلومات فقط، وتقدّمها Google التي تستخدم ملفات تعريف الارتباط. نوقف طلبات الإعلانات الجديدة في علامة التبويب هذه أثناء انتظار مهمة التفريغ أو تنفيذها. وقد يظل الإعلان الذي سبق تحميله ظاهرًا على صفحة معلومات. لا تظهر إعلانات على صفحات النصوص المفرغة. [سياسة الخصوصية](/privacy)",
   'Ads are not needed for any feature: with ads blocked or declined, everything works the same.':
     'الإعلانات ليست مطلوبة لأي ميزة: حتى مع حجب الإعلانات أو رفضها، يعمل كل شيء بالطريقة نفسها.',
   Advertisement: 'إعلان',
@@ -1178,6 +1176,7 @@ const dict: Record<string, string> = {
   'Google explains how it uses data from sites and apps that use its services in [How Google uses data when you use our partners\' sites or apps](https://policies.google.com/technologies/partner-sites).':
     'توضح Google كيفية استخدامها للبيانات من المواقع والتطبيقات التي تستخدم خدماتها في [كيف تستخدم Google البيانات عند استخدامك مواقع شركائنا أو تطبيقاتهم](https://policies.google.com/technologies/partner-sites).',
   "Your media files and transcripts stay in your browser. When ads load, Google and other advertising partners may place or read cookies, use web beacons and collect IP addresses, device or browser identifiers, and interactions with ads. They use this data to deliver and measure ads, prevent fraud, and personalise ads where permitted.": "تبقى ملفات الوسائط والنصوص المفرغة في متصفحك. عند تحميل الإعلانات، قد تضع Google وشركاء الإعلان الآخرون ملفات تعريف الارتباط أو يقرؤونها، ويستخدمون إشارات الويب، ويجمعون عناوين IP ومعرّفات الجهاز أو المتصفح والتفاعلات مع الإعلانات. تُستخدم هذه البيانات لعرض الإعلانات وقياسها ومنع الاحتيال وتخصيص الإعلانات حيث يُسمح بذلك.",
+  "We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads.": "نوقف طلبات الإعلانات الجديدة في علامة التبويب هذه أثناء انتظار مهمة التفريغ أو تنفيذها. وقد يظل الإعلان الذي سبق تحميله ظاهرًا على صفحة معلومات. لا تظهر إعلانات على صفحات النصوص المفرغة.",
 };
 
 export default dict;

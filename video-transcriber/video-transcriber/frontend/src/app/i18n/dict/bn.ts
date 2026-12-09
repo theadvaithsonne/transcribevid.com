@@ -125,8 +125,7 @@ const dict: Record<string, string> = {
     '**শব্দভান্ডারের ইঙ্গিত যোগ করুন**: অডিওতে থাকা নাম, ব্র্যান্ড ও পেশাগত শব্দ, আপনি যেভাবে বানান চান সেভাবে লিখে।',
   '**Add a vocabulary hint**: names, brands and jargon, spelled the way you want them.':
     '**শব্দভান্ডারের ইঙ্গিত যোগ করুন**: নাম, ব্র্যান্ড ও পেশাগত শব্দ, আপনি যেভাবে বানান চান সেভাবে লিখে।',
-  '**Ads.** Ads appear only on information pages, and are served by Google, which uses cookies. No ad is shown while a file is being transcribed or beside your transcript.':
-    '**বিজ্ঞাপন।** বিজ্ঞাপন দেখা যায় কেবল তথ্যের পৃষ্ঠায়, আর সেগুলো পরিবেশন করে Google, যা কুকি ব্যবহার করে। ফাইল ট্রান্সক্রাইব হওয়ার সময় বা আপনার ট্রান্সক্রিপ্টের পাশে কোনো বিজ্ঞাপন দেখানো হয় না।',
+  "**Ads.** Google serves ads on information pages and uses cookies. We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads.": "**বিজ্ঞাপন।** বিজ্ঞাপন দেখা যায় কেবল তথ্যের পৃষ্ঠায়, আর সেগুলো পরিবেশন করে Google, যা কুকি ব্যবহার করে। এই ট্যাবে প্রতিলিপি তৈরির কাজ অপেক্ষায় থাকলে বা চলতে থাকলে আমরা নতুন বিজ্ঞাপনের অনুরোধ বিরত রাখি। আগে লোড হওয়া বিজ্ঞাপন তথ্যের পৃষ্ঠায় দেখা যেতে পারে। প্রতিলিপির পৃষ্ঠায় বিজ্ঞাপন নেই।",
   '**Check the marked lines** and fix them in the transcript editor.':
     '**চিহ্নিত লাইনগুলো দেখুন** এবং ট্রান্সক্রিপ্ট এডিটরে ঠিক করুন।',
   '**Choose the spoken language** instead of auto-detect.':
@@ -247,8 +246,7 @@ const dict: Record<string, string> = {
   'Accurate text': 'নির্ভুল টেক্সট',
   'Add another file': 'আরেকটি ফাইল যোগ করুন',
   'Add your file': 'আপনার ফাইল যোগ করুন',
-  'Ads appear only on information pages, and are served by Google, which uses cookies. No ad is shown while a file is being transcribed or beside your transcript, and this website sets no cookies of its own. Details are in the [Privacy policy](/privacy).':
-    'বিজ্ঞাপন দেখা যায় কেবল তথ্যের পৃষ্ঠায়, আর সেগুলো পরিবেশন করে Google, যা কুকি ব্যবহার করে। ফাইল ট্রান্সক্রাইব হওয়ার সময় বা আপনার ট্রান্সক্রিপ্টের পাশে কোনো বিজ্ঞাপন দেখানো হয় না, এবং এই ওয়েবসাইট নিজে কোনো কুকি সেট করে না। বিস্তারিত আছে [গোপনীয়তা নীতি](/privacy) পৃষ্ঠায়।',
+  "Google serves ads on information pages and uses cookies. We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads. [Privacy policy](/privacy)": "বিজ্ঞাপন দেখা যায় কেবল তথ্যের পৃষ্ঠায়, আর সেগুলো পরিবেশন করে Google, যা কুকি ব্যবহার করে। এই ট্যাবে প্রতিলিপি তৈরির কাজ অপেক্ষায় থাকলে বা চলতে থাকলে আমরা নতুন বিজ্ঞাপনের অনুরোধ বিরত রাখি। আগে লোড হওয়া বিজ্ঞাপন তথ্যের পৃষ্ঠায় দেখা যেতে পারে। প্রতিলিপির পৃষ্ঠায় বিজ্ঞাপন নেই। [গোপনীয়তা নীতি](/privacy)",
   'Ads are not needed for any feature: with ads blocked or declined, everything works the same.':
     'কোনো বৈশিষ্ট্যের জন্যই বিজ্ঞাপন দরকার নেই: বিজ্ঞাপন ব্লক করা বা প্রত্যাখ্যান করা থাকলেও সবকিছু একইভাবে কাজ করে।',
   Advertisement: 'বিজ্ঞাপন',
@@ -1190,5 +1188,6 @@ const dict: Record<string, string> = {
   'Google explains how it uses data from sites and apps that use its services in [How Google uses data when you use our partners\' sites or apps](https://policies.google.com/technologies/partner-sites).':
     'যেসব সাইট ও অ্যাপ Google-এর পরিষেবা ব্যবহার করে, সেখান থেকে পাওয়া ডেটা Google কীভাবে ব্যবহার করে তা ব্যাখ্যা করা আছে [আমাদের অংশীদারদের সাইট বা অ্যাপ ব্যবহার করলে Google কীভাবে ডেটা ব্যবহার করে](https://policies.google.com/technologies/partner-sites) পাতায়।',
   "Your media files and transcripts stay in your browser. When ads load, Google and other advertising partners may place or read cookies, use web beacons and collect IP addresses, device or browser identifiers, and interactions with ads. They use this data to deliver and measure ads, prevent fraud, and personalise ads where permitted.": "আপনার মিডিয়া ফাইল ও প্রতিলিপি আপনার ব্রাউজারেই থাকে। বিজ্ঞাপন লোড হলে Google ও অন্যান্য বিজ্ঞাপন অংশীদার কুকি রাখতে বা পড়তে, ওয়েব বীকন ব্যবহার করতে এবং আইপি ঠিকানা, ডিভাইস বা ব্রাউজার শনাক্তকারী ও বিজ্ঞাপনের সঙ্গে মিথস্ক্রিয়ার তথ্য সংগ্রহ করতে পারে। বিজ্ঞাপন দেখানো ও পরিমাপ করা, জালিয়াতি রোধ করা এবং অনুমতি থাকলে বিজ্ঞাপন ব্যক্তিগতকরণের জন্য তারা এই তথ্য ব্যবহার করে।",
+  "We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads.": "এই ট্যাবে প্রতিলিপি তৈরির কাজ অপেক্ষায় থাকলে বা চলতে থাকলে আমরা নতুন বিজ্ঞাপনের অনুরোধ বিরত রাখি। আগে লোড হওয়া বিজ্ঞাপন তথ্যের পৃষ্ঠায় দেখা যেতে পারে। প্রতিলিপির পৃষ্ঠায় বিজ্ঞাপন নেই।",
 };
 export default dict;

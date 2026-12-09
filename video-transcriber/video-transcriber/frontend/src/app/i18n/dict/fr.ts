@@ -127,8 +127,7 @@ const dict: Record<string, string> = {
     '**Ajoutez un indice de vocabulaire** : les noms, marques et termes techniques présents dans l’audio, orthographiés comme vous le souhaitez.',
   '**Add a vocabulary hint**: names, brands and jargon, spelled the way you want them.':
     '**Ajoutez un indice de vocabulaire** : noms, marques et termes techniques, orthographiés comme vous le souhaitez.',
-  '**Ads.** Ads appear only on information pages, and are served by Google, which uses cookies. No ad is shown while a file is being transcribed or beside your transcript.':
-    '**Publicités.** Les publicités n’apparaissent que sur les pages d’information, et sont diffusées par Google, qui utilise des cookies. Aucune publicité n’est affichée pendant la transcription d’un fichier ni à côté de votre transcription.',
+  "**Ads.** Google serves ads on information pages and uses cookies. We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads.": "**Publicités.** Les publicités n’apparaissent que sur les pages d’information, et sont diffusées par Google, qui utilise des cookies. Nous suspendons les nouvelles demandes publicitaires dans cet onglet pendant qu’une transcription est en attente ou en cours. Une annonce déjà chargée peut rester visible sur une page d’information. Les pages de transcription ne contiennent aucune annonce.",
   '**Check the marked lines** and fix them in the transcript editor.':
     '**Vérifiez les lignes signalées** et corrigez-les dans l’éditeur de transcription.',
   '**Choose the spoken language** instead of auto-detect.':
@@ -250,8 +249,7 @@ const dict: Record<string, string> = {
   'Accurate text': 'Un texte précis',
   'Add another file': 'Ajouter un autre fichier',
   'Add your file': 'Ajoutez votre fichier',
-  'Ads appear only on information pages, and are served by Google, which uses cookies. No ad is shown while a file is being transcribed or beside your transcript, and this website sets no cookies of its own. Details are in the [Privacy policy](/privacy).':
-    'Les publicités n’apparaissent que sur les pages d’information, et sont diffusées par Google, qui utilise des cookies. Aucune publicité n’est affichée pendant la transcription d’un fichier ni à côté de votre transcription, et ce site web ne dépose aucun cookie de sa part. Les détails figurent dans la [Politique de confidentialité](/privacy).',
+  "Google serves ads on information pages and uses cookies. We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads. [Privacy policy](/privacy)": "Les publicités n’apparaissent que sur les pages d’information, et sont diffusées par Google, qui utilise des cookies. Nous suspendons les nouvelles demandes publicitaires dans cet onglet pendant qu’une transcription est en attente ou en cours. Une annonce déjà chargée peut rester visible sur une page d’information. Les pages de transcription ne contiennent aucune annonce. [Politique de confidentialité](/privacy)",
   'Ads are not needed for any feature: with ads blocked or declined, everything works the same.':
     'Aucune fonctionnalité n’a besoin des publicités : que vous les bloquiez ou les refusiez, tout fonctionne de la même façon.',
   Advertisement: 'Publicité',
@@ -1212,5 +1210,6 @@ const dict: Record<string, string> = {
   'Google explains how it uses data from sites and apps that use its services in [How Google uses data when you use our partners\' sites or apps](https://policies.google.com/technologies/partner-sites).':
     'Google explique comment il utilise les données des sites et des applications qui utilisent ses services sur la page [Comment Google utilise les données lorsque vous utilisez les sites ou applications de nos partenaires](https://policies.google.com/technologies/partner-sites).',
   "Your media files and transcripts stay in your browser. When ads load, Google and other advertising partners may place or read cookies, use web beacons and collect IP addresses, device or browser identifiers, and interactions with ads. They use this data to deliver and measure ads, prevent fraud, and personalise ads where permitted.": "Vos fichiers et transcriptions restent dans votre navigateur. Lorsque les annonces se chargent, Google et ses partenaires publicitaires peuvent déposer ou lire des cookies, utiliser des balises web et recueillir des adresses IP, des identifiants de l’appareil ou du navigateur et des interactions avec les annonces. Ces données servent à diffuser et mesurer les annonces, à prévenir la fraude et à personnaliser les annonces lorsque cela est autorisé.",
+  "We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads.": "Nous suspendons les nouvelles demandes publicitaires dans cet onglet pendant qu’une transcription est en attente ou en cours. Une annonce déjà chargée peut rester visible sur une page d’information. Les pages de transcription ne contiennent aucune annonce.",
 };
 export default dict;

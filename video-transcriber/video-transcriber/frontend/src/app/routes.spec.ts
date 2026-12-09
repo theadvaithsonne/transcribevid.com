@@ -109,6 +109,7 @@ describe('routes', () => {
         'whatsapp-voice-note-to-text',
         'podcast-to-text',
         'whisper-online',
+        'speech-to-text',
         '',
         'jobs/:id',
         'how-it-works',

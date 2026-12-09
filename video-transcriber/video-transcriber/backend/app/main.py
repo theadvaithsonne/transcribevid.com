@@ -69,7 +69,7 @@ APP_PAGES = (
     "catalan-audio-to-text", "chinese-audio-to-text", "czech-audio-to-text", "danish-audio-to-text", "dutch-audio-to-text", "finnish-audio-to-text", "greek-audio-to-text", "gujarati-audio-to-text", "hebrew-audio-to-text", "hungarian-audio-to-text", "kannada-audio-to-text", "malay-audio-to-text", "malayalam-audio-to-text", "marathi-audio-to-text", "norwegian-audio-to-text", "persian-audio-to-text", "polish-audio-to-text", "punjabi-audio-to-text", "romanian-audio-to-text", "russian-audio-to-text", "swedish-audio-to-text", "tagalog-audio-to-text", "tamil-audio-to-text", "telugu-audio-to-text", "ukrainian-audio-to-text",
     "translate-hindi-audio-to-english", "subtitle-generator-for-reels",
     "private-transcription", "turboscribe-alternative", "otter-ai-alternative",
-    "speech-to-text", "avi-to-text", "mkv-to-text", "flac-to-text", "ogg-to-text", "call-recording-to-text", "research-interview-transcription", "notta-alternative",
+    "avi-to-text", "mkv-to-text", "flac-to-text", "ogg-to-text", "call-recording-to-text", "research-interview-transcription", "notta-alternative",
     "tools", "guides",
     "guides/srt-vs-vtt", "guides/how-to-add-subtitles-to-a-video",
     "guides/transcribe-video-without-uploading", "guides/accurate-transcripts", "guides/what-is-whisper",
@@ -78,6 +78,7 @@ APP_PAGES = (
 # Old addresses of pages that moved: one permanent redirect (301) to the new address, so links and search engines move
 # along at once. Empty since /about became a page of its own again (it used to point at /how-it-works).
 MOVED: dict[str, str] = {
+    "speech-to-text": "voice-recording-to-text",
     "whisper-online": "guides/what-is-whisper",
     "podcast-to-text": "podcast-transcript-generator",
     "whatsapp-voice-note-to-text": "whatsapp-voice-message-to-text",

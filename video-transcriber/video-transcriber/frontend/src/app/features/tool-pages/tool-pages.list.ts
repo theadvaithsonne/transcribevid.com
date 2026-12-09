@@ -113,19 +113,6 @@ export const TOOL_PAGE_ENTRIES: readonly ToolPageLink[] = [
       'Record your voice in the browser or upload a voice memo and get it as text. Free, no login, 50+ languages. Download TXT, PDF, SRT or Markdown.',
     footer: true,
   },
-  {
-    path: '/speech-to-text',
-    group: 'core',
-    label: 'Speech to text',
-    title: 'Speech to Text Converter: Free, No Login',
-    description:
-      'Convert speech to text from any recording or video. Free, no login, no daily limit, 50+ languages. Timestamps, editing, and TXT, SRT, VTT or PDF downloads.',
-    browser: {
-      title: 'Speech to Text Converter: Free, No Limit',
-      description:
-        'Convert speech to text from any recording or video. Free, no login, no upload, 50+ languages. Timestamps, editing, and TXT, SRT, VTT or PDF downloads.',
-    },
-  },
   // ---------------------------------------------------------------- by file type
   {
     path: '/wav-to-text',

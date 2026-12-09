@@ -128,8 +128,7 @@ const dict: Record<string, string> = {
     '**Thêm gợi ý từ vựng**: tên riêng, thương hiệu và thuật ngữ xuất hiện trong âm thanh, viết đúng theo cách bạn muốn.',
   '**Add a vocabulary hint**: names, brands and jargon, spelled the way you want them.':
     '**Thêm gợi ý từ vựng**: tên riêng, thương hiệu và thuật ngữ, viết đúng theo cách bạn muốn.',
-  '**Ads.** Ads appear only on information pages, and are served by Google, which uses cookies. No ad is shown while a file is being transcribed or beside your transcript.':
-    '**Quảng cáo.** Quảng cáo chỉ xuất hiện ở các trang thông tin, do Google cung cấp và Google sử dụng cookie. Không có quảng cáo nào hiển thị khi tệp đang được chuyển thành văn bản, cũng như bên cạnh bản gỡ băng của bạn.',
+  "**Ads.** Google serves ads on information pages and uses cookies. We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads.": "**Quảng cáo.** Quảng cáo chỉ xuất hiện ở các trang thông tin, do Google cung cấp và Google sử dụng cookie. Chúng tôi tạm dừng yêu cầu quảng cáo mới trong thẻ này khi bản chép lời đang chờ hoặc đang được xử lý. Quảng cáo đã tải có thể vẫn hiển thị trên trang thông tin. Trang bản chép lời không có quảng cáo.",
   '**Check the marked lines** and fix them in the transcript editor.':
     '**Kiểm tra các dòng được đánh dấu** và sửa chúng trong trình chỉnh sửa bản gỡ băng.',
   '**Choose the spoken language** instead of auto-detect.':
@@ -249,8 +248,7 @@ const dict: Record<string, string> = {
   'Accurate text': 'Văn bản chính xác',
   'Add another file': 'Thêm tệp khác',
   'Add your file': 'Thêm tệp của bạn',
-  'Ads appear only on information pages, and are served by Google, which uses cookies. No ad is shown while a file is being transcribed or beside your transcript, and this website sets no cookies of its own. Details are in the [Privacy policy](/privacy).':
-    'Quảng cáo chỉ xuất hiện ở các trang thông tin, do Google cung cấp và Google sử dụng cookie. Không có quảng cáo nào hiển thị khi tệp đang được chuyển thành văn bản, cũng như bên cạnh bản gỡ băng của bạn, và trang web này không tự đặt cookie. Chi tiết có trong [Chính sách quyền riêng tư](/privacy).',
+  "Google serves ads on information pages and uses cookies. We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads. [Privacy policy](/privacy)": "Quảng cáo chỉ xuất hiện ở các trang thông tin, do Google cung cấp và Google sử dụng cookie. Chúng tôi tạm dừng yêu cầu quảng cáo mới trong thẻ này khi bản chép lời đang chờ hoặc đang được xử lý. Quảng cáo đã tải có thể vẫn hiển thị trên trang thông tin. Trang bản chép lời không có quảng cáo. [Chính sách quyền riêng tư](/privacy)",
   'Ads are not needed for any feature: with ads blocked or declined, everything works the same.':
     'Không tính năng nào cần đến quảng cáo: khi quảng cáo bị chặn hoặc bị từ chối, mọi thứ vẫn hoạt động như cũ.',
   Advertisement: 'Quảng cáo',
@@ -1201,6 +1199,7 @@ const dict: Record<string, string> = {
   'Google explains how it uses data from sites and apps that use its services in [How Google uses data when you use our partners\' sites or apps](https://policies.google.com/technologies/partner-sites).':
     'Google giải thích cách Google sử dụng dữ liệu từ các trang web và ứng dụng dùng dịch vụ của Google tại [Cách Google sử dụng dữ liệu khi bạn sử dụng trang web hoặc ứng dụng của đối tác của chúng tôi](https://policies.google.com/technologies/partner-sites).',
   "Your media files and transcripts stay in your browser. When ads load, Google and other advertising partners may place or read cookies, use web beacons and collect IP addresses, device or browser identifiers, and interactions with ads. They use this data to deliver and measure ads, prevent fraud, and personalise ads where permitted.": "Tệp và bản chép lời của bạn vẫn nằm trong trình duyệt. Khi quảng cáo tải, Google và các đối tác quảng cáo khác có thể đặt hoặc đọc cookie, dùng đèn hiệu web và thu thập địa chỉ IP, mã nhận dạng thiết bị hoặc trình duyệt và tương tác với quảng cáo. Họ dùng dữ liệu này để phân phối và đo lường quảng cáo, ngăn gian lận và cá nhân hóa quảng cáo khi được phép.",
+  "We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads.": "Chúng tôi tạm dừng yêu cầu quảng cáo mới trong thẻ này khi bản chép lời đang chờ hoặc đang được xử lý. Quảng cáo đã tải có thể vẫn hiển thị trên trang thông tin. Trang bản chép lời không có quảng cáo.",
 };
 
 export default dict;

@@ -126,8 +126,7 @@ const dict: Record<string, string> = {
     '**Kelime ipucu ekleyin**: seste geçen isimleri, markaları ve terimleri istediğiniz yazımla yazın.',
   '**Add a vocabulary hint**: names, brands and jargon, spelled the way you want them.':
     '**Kelime ipucu ekleyin**: isimleri, markaları ve terimleri istediğiniz yazımla yazın.',
-  '**Ads.** Ads appear only on information pages, and are served by Google, which uses cookies. No ad is shown while a file is being transcribed or beside your transcript.':
-    '**Reklamlar.** Reklamlar yalnızca bilgi sayfalarında görünür ve çerez kullanan Google tarafından sunulur. Bir dosya yazıya dökülürken ve transkriptinizin yanında hiçbir reklam gösterilmez.',
+  "**Ads.** Google serves ads on information pages and uses cookies. We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads.": "**Reklamlar.** Reklamlar yalnızca bilgi sayfalarında görünür ve çerez kullanan Google tarafından sunulur. Bu sekmede bir döküm sırada beklerken veya işlenirken yeni reklam isteklerini duraklatırız. Önceden yüklenen bir reklam bilgi sayfasında görünmeye devam edebilir. Döküm sayfalarında reklam yoktur.",
   '**Check the marked lines** and fix them in the transcript editor.':
     '**İşaretli satırları kontrol edin** ve transkript düzenleyicisinde düzeltin.',
   '**Choose the spoken language** instead of auto-detect.':
@@ -247,8 +246,7 @@ const dict: Record<string, string> = {
   'Accurate text': 'Doğru metin',
   'Add another file': 'Başka bir dosya ekle',
   'Add your file': 'Dosyanızı ekleyin',
-  'Ads appear only on information pages, and are served by Google, which uses cookies. No ad is shown while a file is being transcribed or beside your transcript, and this website sets no cookies of its own. Details are in the [Privacy policy](/privacy).':
-    'Reklamlar yalnızca bilgi sayfalarında görünür ve çerez kullanan Google tarafından sunulur. Bir dosya yazıya dökülürken ve transkriptinizin yanında hiçbir reklam gösterilmez ve bu web sitesi kendi çerezlerini ayarlamaz. Ayrıntılar [Gizlilik politikası](/privacy) sayfasındadır.',
+  "Google serves ads on information pages and uses cookies. We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads. [Privacy policy](/privacy)": "Reklamlar yalnızca bilgi sayfalarında görünür ve çerez kullanan Google tarafından sunulur. Bu sekmede bir döküm sırada beklerken veya işlenirken yeni reklam isteklerini duraklatırız. Önceden yüklenen bir reklam bilgi sayfasında görünmeye devam edebilir. Döküm sayfalarında reklam yoktur. [Gizlilik politikası](/privacy)",
   'Ads are not needed for any feature: with ads blocked or declined, everything works the same.':
     'Hiçbir özellik için reklamlara gerek yoktur: reklamlar engellendiğinde veya reddedildiğinde her şey aynı şekilde çalışır.',
   Advertisement: 'Reklam',
@@ -1197,6 +1195,7 @@ const dict: Record<string, string> = {
   'Google explains how it uses data from sites and apps that use its services in [How Google uses data when you use our partners\' sites or apps](https://policies.google.com/technologies/partner-sites).':
     'Google, hizmetlerini kullanan sitelerden ve uygulamalardan gelen verileri nasıl kullandığını [Ortaklarımızın sitelerini veya uygulamalarını kullandığınızda Google verileri nasıl kullanır](https://policies.google.com/technologies/partner-sites) sayfasında açıklar.',
   "Your media files and transcripts stay in your browser. When ads load, Google and other advertising partners may place or read cookies, use web beacons and collect IP addresses, device or browser identifiers, and interactions with ads. They use this data to deliver and measure ads, prevent fraud, and personalise ads where permitted.": "Medya dosyalarınız ve dökümleriniz tarayıcınızda kalır. Reklamlar yüklendiğinde Google ve diğer reklam ortakları çerez yerleştirebilir veya okuyabilir, web işaretçileri kullanabilir ve IP adreslerini, cihaz veya tarayıcı tanımlayıcılarını ve reklamlarla etkileşimleri toplayabilir. Bu veriler reklam sunmak, reklam performansını ölçmek, sahteciliği önlemek ve izin verildiğinde reklamları kişiselleştirmek için kullanılır.",
+  "We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads.": "Bu sekmede bir döküm sırada beklerken veya işlenirken yeni reklam isteklerini duraklatırız. Önceden yüklenen bir reklam bilgi sayfasında görünmeye devam edebilir. Döküm sayfalarında reklam yoktur.",
 };
 
 export default dict;

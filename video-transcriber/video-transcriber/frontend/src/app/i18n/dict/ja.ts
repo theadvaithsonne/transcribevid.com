@@ -127,8 +127,7 @@ const dict: Record<string, string> = {
     '**語彙のヒントを追加する**：音声に出てくる名前、ブランド名、専門用語を、書きたい表記で入れます。',
   '**Add a vocabulary hint**: names, brands and jargon, spelled the way you want them.':
     '**語彙のヒントを追加する**：名前、ブランド名、専門用語を、書きたい表記で入れます。',
-  '**Ads.** Ads appear only on information pages, and are served by Google, which uses cookies. No ad is shown while a file is being transcribed or beside your transcript.':
-    '**広告。** 広告は情報ページにのみ表示され、Cookieを使用するGoogleによって配信されます。ファイルの文字起こし中や、文字起こし結果のそばには広告を表示しません。',
+  "**Ads.** Google serves ads on information pages and uses cookies. We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads.": "**広告。** 広告は情報ページにのみ表示され、Cookieを使用するGoogleによって配信されます。 このタブで文字起こしが待機中または実行中は、新しい広告のリクエストを停止します。すでに読み込まれた広告は情報ページに表示されたままになることがあります。文字起こし結果のページには広告がありません。",
   '**Check the marked lines** and fix them in the transcript editor.':
     '**マークの付いた行を確認し**、文字起こしエディターで直します。',
   '**Choose the spoken language** instead of auto-detect.':
@@ -250,8 +249,7 @@ const dict: Record<string, string> = {
   'Accurate text': '正確なテキスト',
   'Add another file': 'ファイルを追加',
   'Add your file': 'ファイルを追加する',
-  'Ads appear only on information pages, and are served by Google, which uses cookies. No ad is shown while a file is being transcribed or beside your transcript, and this website sets no cookies of its own. Details are in the [Privacy policy](/privacy).':
-    '広告は、情報ページにのみ表示され、Cookieを使用するGoogleによって配信されます。ファイルの文字起こし中や、文字起こし結果のそばには広告を表示せず、このウェブサイト自身はCookieを設定しません。詳しくは[プライバシーポリシー](/privacy)をご覧ください。',
+  "Google serves ads on information pages and uses cookies. We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads. [Privacy policy](/privacy)": "広告は、情報ページにのみ表示され、Cookieを使用するGoogleによって配信されます。 このタブで文字起こしが待機中または実行中は、新しい広告のリクエストを停止します。すでに読み込まれた広告は情報ページに表示されたままになることがあります。文字起こし結果のページには広告がありません。 [プライバシーポリシー](/privacy)",
   'Ads are not needed for any feature: with ads blocked or declined, everything works the same.':
     'どの機能にも広告は必要ありません。広告をブロックまたは拒否しても、すべて同じように動作します。',
   Advertisement: '広告',
@@ -1201,5 +1199,6 @@ const dict: Record<string, string> = {
   'Google explains how it uses data from sites and apps that use its services in [How Google uses data when you use our partners\' sites or apps](https://policies.google.com/technologies/partner-sites).':
     'Google のサービスを利用しているサイトやアプリのデータを Google がどのように使用するかは、[パートナーのサイトやアプリを使用する際の Google によるデータの使用方法](https://policies.google.com/technologies/partner-sites)で説明されています。',
   "Your media files and transcripts stay in your browser. When ads load, Google and other advertising partners may place or read cookies, use web beacons and collect IP addresses, device or browser identifiers, and interactions with ads. They use this data to deliver and measure ads, prevent fraud, and personalise ads where permitted.": "ファイルと文字起こしはブラウザ内に残ります。広告が読み込まれる際、Google やその他の広告パートナーは、Cookie の設定や読み取り、ウェブビーコンの使用、IP アドレス、端末やブラウザの識別子、広告との操作履歴の収集を行う場合があります。これらのデータは広告の配信と効果測定、不正の防止、および許可される場合の広告のパーソナライズに使われます。",
+  "We pause new ad requests in this tab while a transcription is queued or running. An ad already loaded can remain visible on an information page. Transcript pages have no ads.": "このタブで文字起こしが待機中または実行中は、新しい広告のリクエストを停止します。すでに読み込まれた広告は情報ページに表示されたままになることがあります。文字起こし結果のページには広告がありません。",
 };
 export default dict;

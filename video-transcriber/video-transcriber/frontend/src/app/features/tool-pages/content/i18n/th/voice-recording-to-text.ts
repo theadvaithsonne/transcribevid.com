@@ -4,7 +4,7 @@ export const CONTENT: ToolPageContent = {
   eyebrow: 'แปลงเสียงบันทึกเป็นข้อความ',
   h1: 'แปลงเสียงบันทึกเป็นข้อความ ได้จากเบราว์เซอร์ของคุณ',
   lead: 'อัดเสียงด้วยไมโครโฟนบนหน้านี้ หรือเพิ่มบันทึกเสียงจากโทรศัพท์ แล้วอ่านสิ่งที่คุณพูดเป็นข้อความในภายหลัง ฟรี ไม่ต้องเข้าสู่ระบบ รองรับมากกว่า 50 ภาษา',
-  dropKind: 'audio',
+  dropKind: 'video',
   dropNoun: 'การบันทึกเสียง',
   record: true,
 
@@ -40,7 +40,7 @@ export const CONTENT: ToolPageContent = {
   formatsIntro:
     'เครื่องอัดเสียงบนโทรศัพท์และคอมพิวเตอร์บันทึกเป็นรูปแบบต่างกัน รูปแบบเหล่านี้ใช้ได้ทั้งหมด',
   uploadTitle: 'ไฟล์บันทึกเสียงที่เพิ่มได้',
-  accepts: ['M4A', 'MP3', 'WAV', 'AAC', 'OGG', 'OPUS', 'FLAC', '3GP'],
+  accepts: ['M4A', 'MP3', 'WAV', 'AAC', 'OGG', 'OPUS', 'FLAC', '3GP', 'MP4', 'MOV', 'WEBM'],
   downloads: [
     { name: 'TXT', use: 'คำพูดของคุณเป็นข้อความธรรมดา' },
     { name: 'Markdown', use: 'โน้ตพร้อมเวลา' },

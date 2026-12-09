@@ -4,7 +4,7 @@ export const CONTENT: ToolPageContent = {
   eyebrow: 'وائس ریکارڈنگ سے ٹیکسٹ',
   h1: 'وائس ریکارڈنگ کو ٹیکسٹ میں تبدیل کریں، براہِ راست اپنے براؤزر سے',
   lead: 'صفحے پر ہی اپنے مائیکروفون سے ریکارڈ کریں، یا اپنے فون سے وائس میمو اپ لوڈ کریں، اور بعد میں اپنے الفاظ ٹیکسٹ کی شکل میں پڑھیں (voice to text)۔ مفت، لاگ اِن کے بغیر، 50 سے زیادہ زبانوں میں۔',
-  dropKind: 'audio',
+  dropKind: 'video',
   dropNoun: 'وائس ریکارڈنگ',
   record: true,
 
@@ -40,7 +40,7 @@ export const CONTENT: ToolPageContent = {
   formatsIntro:
     'فون اور ڈیسک ٹاپ کے وائس ریکارڈر مختلف فارمیٹس میں محفوظ کرتے ہیں۔ یہ سب کام کرتے ہیں۔',
   uploadTitle: 'ریکارڈنگ فائلیں جو آپ اپ لوڈ کر سکتے ہیں',
-  accepts: ['M4A', 'MP3', 'WAV', 'AAC', 'OGG', 'OPUS', 'FLAC', '3GP'],
+  accepts: ['M4A', 'MP3', 'WAV', 'AAC', 'OGG', 'OPUS', 'FLAC', '3GP', 'MP4', 'MOV', 'WEBM'],
   downloads: [
     { name: 'TXT', use: 'آپ کے الفاظ سادہ ٹیکسٹ کی شکل میں' },
     { name: 'Markdown', use: 'اوقات کے ساتھ نوٹس' },

@@ -4,7 +4,7 @@ export const CONTENT: ToolPageContent = {
   eyebrow: 'Gravação de voz em texto',
   h1: 'Gravação de voz em texto, direto do seu navegador',
   lead: 'Grave com o microfone na página ou envie uma nota de voz do celular e leia suas palavras em texto depois. Grátis, sem login, em mais de 50 idiomas.',
-  dropKind: 'audio',
+  dropKind: 'video',
   dropNoun: 'a gravação de voz',
   record: true,
 
@@ -40,7 +40,7 @@ export const CONTENT: ToolPageContent = {
   formatsIntro:
     'Gravadores de voz de celular e de computador salvam em formatos diferentes. Todos estes funcionam.',
   uploadTitle: 'Arquivos de gravação que você pode enviar',
-  accepts: ['M4A', 'MP3', 'WAV', 'AAC', 'OGG', 'OPUS', 'FLAC', '3GP'],
+  accepts: ['M4A', 'MP3', 'WAV', 'AAC', 'OGG', 'OPUS', 'FLAC', '3GP', 'MP4', 'MOV', 'WEBM'],
   downloads: [
     { name: 'TXT', use: 'suas palavras em texto simples' },
     { name: 'Markdown', use: 'notas com horários' },

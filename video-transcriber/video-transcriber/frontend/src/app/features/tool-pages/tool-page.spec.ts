@@ -259,7 +259,7 @@ describe('ToolPage (a keyword landing page)', () => {
 
   describe('the in-browser edition (the file never leaves the device)', () => {
     /** sentences that are true only when files are uploaded to a server with limits and a shared queue */
-    const SERVER_ONLY = ['uploaded to our server', 'queue', 'refused', 'Up to ', '500 MB', 'over the limit', 'no advertising', 'session cookie'];
+    const SERVER_ONLY = ['uploaded to our server', 'shared queue', 'refused', 'Up to ', '500 MB', 'over the limit', 'no advertising', 'session cookie'];
 
     it.each(TOOL_PAGES.map((t) => [t.path] as const))('%s: says nothing that is only true for the server', async (path) => {
       await open(path, makeBrowserHealth());
