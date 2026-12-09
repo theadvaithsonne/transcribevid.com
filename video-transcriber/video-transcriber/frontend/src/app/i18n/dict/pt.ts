@@ -1197,6 +1197,7 @@ const dict: Record<string, string> = {
     'As outras empresas e produtos citados nesta página pertencem aos seus proprietários. O TranscribeVid não é afiliado a eles nem é endossado por eles; o que dizemos sobre eles vem das suas páginas públicas.',
   'Google explains how it uses data from sites and apps that use its services in [How Google uses data when you use our partners\' sites or apps](https://policies.google.com/technologies/partner-sites).':
     'O Google explica como usa os dados de sites e apps que utilizam os seus serviços em [Como o Google usa dados quando você usa sites ou apps de nossos parceiros](https://policies.google.com/technologies/partner-sites).',
+  "Your media files and transcripts stay in your browser. When ads load, Google and other advertising partners may place or read cookies, use web beacons and collect IP addresses, device or browser identifiers, and interactions with ads. They use this data to deliver and measure ads, prevent fraud, and personalise ads where permitted.": "Os teus ficheiros e transcrições ficam no teu navegador. Quando os anúncios carregam, a Google e outros parceiros publicitários podem colocar ou ler cookies, usar beacons da Web e recolher endereços IP, identificadores do dispositivo ou navegador e interações com anúncios. Usam estes dados para apresentar e medir anúncios, prevenir fraude e personalizar anúncios onde permitido.",
 };
 
 export default dict;

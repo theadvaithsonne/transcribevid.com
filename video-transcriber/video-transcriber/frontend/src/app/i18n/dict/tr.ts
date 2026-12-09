@@ -1196,6 +1196,7 @@ const dict: Record<string, string> = {
     'Bu sayfada adı geçen diğer şirketler ve ürünler sahiplerine aittir. TranscribeVid onlarla bağlantılı değildir ve onlar tarafından onaylanmamıştır; onlar hakkında yazdıklarımız herkese açık sayfalarından alınmıştır.',
   'Google explains how it uses data from sites and apps that use its services in [How Google uses data when you use our partners\' sites or apps](https://policies.google.com/technologies/partner-sites).':
     'Google, hizmetlerini kullanan sitelerden ve uygulamalardan gelen verileri nasıl kullandığını [Ortaklarımızın sitelerini veya uygulamalarını kullandığınızda Google verileri nasıl kullanır](https://policies.google.com/technologies/partner-sites) sayfasında açıklar.',
+  "Your media files and transcripts stay in your browser. When ads load, Google and other advertising partners may place or read cookies, use web beacons and collect IP addresses, device or browser identifiers, and interactions with ads. They use this data to deliver and measure ads, prevent fraud, and personalise ads where permitted.": "Medya dosyalarınız ve dökümleriniz tarayıcınızda kalır. Reklamlar yüklendiğinde Google ve diğer reklam ortakları çerez yerleştirebilir veya okuyabilir, web işaretçileri kullanabilir ve IP adreslerini, cihaz veya tarayıcı tanımlayıcılarını ve reklamlarla etkileşimleri toplayabilir. Bu veriler reklam sunmak, reklam performansını ölçmek, sahteciliği önlemek ve izin verildiğinde reklamları kişiselleştirmek için kullanılır.",
 };
 
 export default dict;

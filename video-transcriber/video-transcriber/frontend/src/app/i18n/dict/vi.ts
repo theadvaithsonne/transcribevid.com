@@ -1200,6 +1200,7 @@ const dict: Record<string, string> = {
     'Các công ty và sản phẩm khác được nêu trên trang này thuộc về chủ sở hữu của họ. TranscribeVid không liên kết với họ và không được họ chứng thực; những gì chúng tôi viết về họ lấy từ các trang công khai của họ.',
   'Google explains how it uses data from sites and apps that use its services in [How Google uses data when you use our partners\' sites or apps](https://policies.google.com/technologies/partner-sites).':
     'Google giải thích cách Google sử dụng dữ liệu từ các trang web và ứng dụng dùng dịch vụ của Google tại [Cách Google sử dụng dữ liệu khi bạn sử dụng trang web hoặc ứng dụng của đối tác của chúng tôi](https://policies.google.com/technologies/partner-sites).',
+  "Your media files and transcripts stay in your browser. When ads load, Google and other advertising partners may place or read cookies, use web beacons and collect IP addresses, device or browser identifiers, and interactions with ads. They use this data to deliver and measure ads, prevent fraud, and personalise ads where permitted.": "Tệp và bản chép lời của bạn vẫn nằm trong trình duyệt. Khi quảng cáo tải, Google và các đối tác quảng cáo khác có thể đặt hoặc đọc cookie, dùng đèn hiệu web và thu thập địa chỉ IP, mã nhận dạng thiết bị hoặc trình duyệt và tương tác với quảng cáo. Họ dùng dữ liệu này để phân phối và đo lường quảng cáo, ngăn gian lận và cá nhân hóa quảng cáo khi được phép.",
 };
 
 export default dict;

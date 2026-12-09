@@ -1190,6 +1190,7 @@ const dict: Record<string, string> = {
     'اس صفحے پر ذکر کی گئی دوسری کمپنیاں اور مصنوعات اپنے اپنے مالکان کی ہیں۔ TranscribeVid کا ان سے کوئی تعلق نہیں اور انہوں نے اسے منظور نہیں کیا؛ ان کے بارے میں ہم جو لکھتے ہیں وہ ان کے عوامی صفحات سے لیا گیا ہے۔',
   'Google explains how it uses data from sites and apps that use its services in [How Google uses data when you use our partners\' sites or apps](https://policies.google.com/technologies/partner-sites).':
     'جو سائٹس اور ایپس Google کی خدمات استعمال کرتی ہیں ان سے حاصل ہونے والے ڈیٹا کو Google کیسے استعمال کرتا ہے، یہ [ہمارے شراکت داروں کی سائٹس یا ایپس استعمال کرنے پر Google ڈیٹا کیسے استعمال کرتا ہے](https://policies.google.com/technologies/partner-sites) میں بیان کیا گیا ہے۔',
+  "Your media files and transcripts stay in your browser. When ads load, Google and other advertising partners may place or read cookies, use web beacons and collect IP addresses, device or browser identifiers, and interactions with ads. They use this data to deliver and measure ads, prevent fraud, and personalise ads where permitted.": "آپ کی میڈیا فائلیں اور نقلیں آپ کے براؤزر میں رہتی ہیں۔ اشتہارات لوڈ ہونے پر Google اور دیگر اشتہاری شراکت دار کوکیز رکھ یا پڑھ سکتے ہیں، ویب بیکنز استعمال کر سکتے ہیں اور آئی پی پتے، آلے یا براؤزر کے شناخت کار اور اشتہارات کے ساتھ تعامل جمع کر سکتے ہیں۔ وہ یہ ڈیٹا اشتہارات دکھانے اور ان کی پیمائش، دھوکا دہی کی روک تھام اور اجازت ہونے پر اشتہارات کی تخصیص کے لیے استعمال کرتے ہیں۔",
 };
 
 export default dict;
