@@ -1,7 +1,7 @@
 import { HttpErrorResponse } from '@angular/common/http';
 import { Component, DestroyRef, ElementRef, Injector, computed, effect, inject, input, signal, untracked, viewChild } from '@angular/core';
 import { FormsModule } from '@angular/forms';
-import { Router, RouterLink } from '@angular/router';
+import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { Subscription, firstValueFrom } from 'rxjs';
 import { ApiService } from '../../core/api.service';
 import { translateDownloadNote } from '../../core/download-note';
@@ -114,6 +114,12 @@ export class JobPage {
   private api = inject(ApiService);
   private injector = inject(Injector);
   private router = inject(Router);
+  private route = inject(ActivatedRoute, { optional: true });
+
+  subtitleFormat(): 'srt' | 'vtt' | null {
+    const format = this.route?.snapshot?.queryParamMap?.get('subtitle');
+    return format === 'srt' || format === 'vtt' ? format : null;
+  }
   private destroyRef = inject(DestroyRef);
   private log = inject(LogService);
   private titles = inject(TitleService);

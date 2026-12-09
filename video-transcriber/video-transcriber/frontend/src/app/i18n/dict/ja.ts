@@ -1093,10 +1093,6 @@ const dict: Record<string, string> = {
   'description:/video-to-text':
     '動画の文字起こしを無料で。50以上の言語で、タイムスタンプ付きの正確なテキストに変換します。ログイン不要、回数制限なし。SRT、VTT、TXT、PDFで書き出し。',
   'label:/video-to-text': '動画の文字起こし',
-  'title:/transcribe-video-to-text': '動画を文字起こし：無料・登録不要・回数制限なし',
-  'description:/transcribe-video-to-text':
-    '動画をテキストに変換します。無料でアカウント登録も回数制限もなく、話した内容が1行ごとにタイムスタンプ付きで手に入ります。TXT、SRT、VTT、PDFなどで書き出せます。',
-  'label:/transcribe-video-to-text': '動画をテキストに変換',
   'title:/audio-to-text': '音声を文字起こし：無料・無制限・登録不要',
   'description:/audio-to-text':
     'ポッドキャスト、インタビュー、講義の音声を文字起こしします。タイムスタンプ付き、50以上の言語、ログイン不要。TXT、SRT、VTT、PDFで書き出せます。',

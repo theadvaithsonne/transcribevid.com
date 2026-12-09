@@ -4,7 +4,7 @@ export const CONTENT: GuideContent = {
   h1: '動画をテキストにする方法：5つのやり方と、あなたの動画に合うもの',
   lead: '動画の内容をテキストにするには、5つの方法があります。YouTubeがすでに持っている文字起こし、音声入力、動画編集ソフトの字幕、オンラインサービス、そしてお使いの端末の中で動くツールです。費用、各行に時刻が付くかどうか、最初に何を求められるかが、それぞれ違います。このガイドでは、それぞれが何をするか、どんなときに選ぶとよいかを説明します。',
   readingMinutes: 7,
-  toolPath: '/transcribe-video-to-text',
+  toolPath: '/video-to-text',
   toolCta: '動画を無料・登録不要で文字起こしする',
   blocks: [
     {

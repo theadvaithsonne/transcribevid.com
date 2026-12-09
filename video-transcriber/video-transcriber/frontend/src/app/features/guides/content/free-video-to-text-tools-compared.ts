@@ -5,7 +5,7 @@ export const CONTENT: GuideContent = {
   h1: 'Free video to text tools compared: each limit quoted from its own page',
   lead: 'Most "free" video transcription sites give you a minute, a few files or a watermark before they ask for an account or a card. We read the free-plan pages of thirteen tools on 28 October 2026 and put every limit in one table, each as the tool itself words it.',
   readingMinutes: 8,
-  toolPath: '/transcribe-video-to-text',
+  toolPath: '/video-to-text',
   toolCta: 'Transcribe a video to text, free and without an account',
   checked: '28 October 2026',
   blocks: [
@@ -184,7 +184,7 @@ export const CONTENT: GuideContent = {
   links: [
     {
       label: 'Transcribe video to text, free and without sign-up',
-      path: '/transcribe-video-to-text',
+      path: '/video-to-text',
       note: 'The tool this guide compares, with its own limits stated up front.',
     },
     {

@@ -114,6 +114,6 @@ export const CONTENT: ToolPageContent = {
     '/m4a-to-text',
     '/speech-to-text',
     '/interview-transcription',
-    '/whatsapp-voice-note-to-text',
+    '/whatsapp-voice-message-to-text',
   ],
 };

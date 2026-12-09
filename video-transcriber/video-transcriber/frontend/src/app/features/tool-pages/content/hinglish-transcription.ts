@@ -153,7 +153,7 @@ yeh video Hindi mein hai, but some English words bhi hain.`,
     '/hindi-audio-to-text',
     '/translate-hindi-audio-to-english',
     '/subtitle-generator-for-reels',
-    '/whatsapp-voice-note-to-text',
+    '/whatsapp-voice-message-to-text',
     '/srt-subtitle-generator',
   ],
   links: [

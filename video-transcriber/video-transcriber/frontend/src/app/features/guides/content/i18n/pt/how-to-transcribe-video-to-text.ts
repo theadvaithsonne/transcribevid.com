@@ -4,7 +4,7 @@ export const CONTENT: GuideContent = {
   h1: 'Como transcrever um vídeo em texto: cinco formas e qual combina com o seu vídeo',
   lead: 'Dá para obter as palavras de um vídeo em texto de cinco formas: a transcrição que o YouTube já tem, a digitação por voz, as legendas de um editor de vídeo, um serviço online ou uma ferramenta que roda no seu próprio dispositivo. Elas diferem no custo, em oferecer ou não o horário em cada linha e no que pedem de você antes. Este guia explica o que cada uma faz e quando escolher cada uma.',
   readingMinutes: 7,
-  toolPath: '/transcribe-video-to-text',
+  toolPath: '/video-to-text',
   toolCta: 'Transcrever um vídeo em texto, grátis e sem conta',
   blocks: [
     {

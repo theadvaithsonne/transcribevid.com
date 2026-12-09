@@ -148,7 +148,7 @@ export const CONTENT: ToolPageContent = {
     '/voice-recording-to-text',
     '/mp3-to-text',
     '/wav-to-text',
-    '/whatsapp-voice-note-to-text',
+    '/whatsapp-voice-message-to-text',
     '/meeting-recording-to-text',
   ],
   links: [

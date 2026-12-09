@@ -1089,10 +1089,6 @@ const dict: Record<string, string> = {
   'description:/video-to-text':
     'Videoyu ücretsiz yazıya çevirin. 50’den fazla dilde doğru, zaman damgalı transkript alın. Giriş yok, günlük sınır yok. SRT, VTT, TXT veya PDF indirin.',
   'label:/video-to-text': 'Video yazıya çevirme',
-  'title:/transcribe-video-to-text': 'Videoyu Yazıya Dökme: Ücretsiz, Sınırsız',
-  'description:/transcribe-video-to-text':
-    'Videoyu ücretsiz yazıya dökün: hesap açmadan, günlük sınır olmadan. Her satırda zamanı olan metni TXT, SRT, VTT veya PDF olarak indirin.',
-  'label:/transcribe-video-to-text': 'Videoyu yazıya dökme',
   'title:/audio-to-text': 'Ses Yazıya Çevirme: Ücretsiz, Sınırsız',
   'description:/audio-to-text':
     'Podcast’leri, röportajları ve dersleri metne dönüştürün. Zaman damgalı, 50’den fazla dilde, girişsiz ücretsiz ses yazıya çevirme. TXT, SRT, VTT veya PDF.',

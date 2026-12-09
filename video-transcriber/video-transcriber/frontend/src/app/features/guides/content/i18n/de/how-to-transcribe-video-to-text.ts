@@ -5,7 +5,7 @@ export const CONTENT: GuideContent = {
   h1: 'Video in Text umwandeln: fünf Wege, und welcher zu Ihrem Video passt',
   lead: 'Den Wortlaut eines Videos als Text bekommen Sie auf fünf Wegen: mit dem Transkript, das YouTube bereits hat, per Diktierfunktion, mit den Untertiteln eines Videoschnittprogramms, mit einem Online-Dienst oder mit einem Tool, das auf Ihrem eigenen Gerät läuft. Sie unterscheiden sich in den Kosten, darin, ob Sie in jeder Zeile eine Zeitangabe bekommen, und darin, was sie zuerst von Ihnen verlangen. Dieser Ratgeber sagt, was jeder Weg leistet und wann Sie ihn wählen sollten.',
   readingMinutes: 7,
-  toolPath: '/transcribe-video-to-text',
+  toolPath: '/video-to-text',
   toolCta: 'Video in Text umwandeln, kostenlos und ohne Konto',
   blocks: [
     {

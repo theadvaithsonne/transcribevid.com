@@ -248,6 +248,18 @@ def test_about_and_contact_are_pages_of_their_own(dist, client):
     assert client.get("/About").status_code == 404 and client.get("/about/x").status_code == 404
 
 
+@pytest.mark.parametrize(("old", "new"), [
+    ("podcast-to-text", "podcast-transcript-generator"),
+    ("whatsapp-voice-note-to-text", "whatsapp-voice-message-to-text"),
+    ("transcribe-video-to-text", "video-to-text"),
+])
+def test_merged_tools_redirect_permanently(dist, client, old, new):
+    for suffix in ("", "/"):
+        reply = client.get(f"/{old}{suffix}?source=bookmark")
+        assert reply.status_code == 301
+        assert reply.headers["location"] == f"/{new}?source=bookmark"
+
+
 def test_the_redirect_keeps_the_query_string(dist, client):
     r = client.get("/faq/?utm_source=x&a=b%20c")
     assert r.status_code == 301 and r.headers["location"] == "/faq?utm_source=x&a=b%20c"

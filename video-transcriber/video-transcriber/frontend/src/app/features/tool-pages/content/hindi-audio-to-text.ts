@@ -158,7 +158,7 @@ Hinglish (Roman Hindi)
   related: [
     '/hinglish-transcription',
     '/translate-hindi-audio-to-english',
-    '/whatsapp-voice-note-to-text',
+    '/whatsapp-voice-message-to-text',
     '/subtitle-generator-for-reels',
     '/lecture-to-text',
     '/video-to-text',

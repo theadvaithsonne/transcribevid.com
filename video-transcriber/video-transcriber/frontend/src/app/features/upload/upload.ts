@@ -402,7 +402,10 @@ export class UploadPage {
   }
 
   /** a language page ("Hindi audio to text") starts the uploader with its language / option; the visitor can still change them */
+  private subtitleFormat?: ToolPreset['subtitleFormat'];
+
   private applyPreset(preset: ToolPreset | null) {
+    this.subtitleFormat = preset?.subtitleFormat;
     if (!preset) return;
     if (preset.language) this.opts.language = preset.language;
     if (preset.output_script) this.opts.output_script = preset.output_script;
@@ -769,7 +772,12 @@ export class UploadPage {
             this.uploading.set(false);
             this.uploadDone.set(false);
             this.files.set([]);
-            this.router.navigate(this.jobCommands(created[0]), { state: { justUploaded: created.length } });
+            const subtitleFormat = this.subtitleFormat;
+            this.subtitleFormat = undefined;
+            this.router.navigate(this.jobCommands(created[0]), {
+              state: { justUploaded: created.length },
+              ...(subtitleFormat ? { queryParams: { subtitle: subtitleFormat } } : {}),
+            });
           }, 1400);
         },
         error: (e) => {

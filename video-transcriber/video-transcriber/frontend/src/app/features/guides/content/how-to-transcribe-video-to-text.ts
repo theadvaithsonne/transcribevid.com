@@ -5,7 +5,7 @@ export const CONTENT: GuideContent = {
   h1: 'How to transcribe a video to text: five ways, and which one fits your video',
   lead: 'You can get the words of a video as text in five ways: the transcript YouTube already holds, voice typing, the captions of a video editor, an online service, or a tool that runs on your own device. They differ in cost, in whether you get times on every line, and in what they ask of you first. This guide says what each one does and when to pick it.',
   readingMinutes: 7,
-  toolPath: '/transcribe-video-to-text',
+  toolPath: '/video-to-text',
   toolCta: 'Transcribe a video to text, free and without an account',
   blocks: [
     {

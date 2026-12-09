@@ -4,7 +4,7 @@ export const CONTENT: GuideContent = {
   h1: 'Comment transcrire une vidéo en texte : cinq façons, et celle qui convient à votre vidéo',
   lead: 'Vous pouvez obtenir les paroles d’une vidéo sous forme de texte de cinq façons : la transcription que YouTube détient déjà, la dictée vocale, les sous-titres d’un logiciel de montage vidéo, un service en ligne, ou un outil qui fonctionne sur votre propre appareil. Elles diffèrent par leur coût, par le fait d’obtenir ou non une heure sur chaque ligne, et par ce qu’elles exigent de vous au départ. Ce guide explique ce que fait chacune et quand la choisir.',
   readingMinutes: 7,
-  toolPath: '/transcribe-video-to-text',
+  toolPath: '/video-to-text',
   toolCta: 'Transcrire une vidéo en texte, gratuitement et sans compte',
   blocks: [
     {

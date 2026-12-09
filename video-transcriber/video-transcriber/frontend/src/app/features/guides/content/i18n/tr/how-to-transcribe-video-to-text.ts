@@ -4,7 +4,7 @@ export const CONTENT: GuideContent = {
   h1: 'Video yazıya nasıl çevrilir: beş yöntem ve videonuza hangisinin uyduğu',
   lead: 'Bir videonun sözlerini beş yolla metin olarak alabilirsiniz: YouTube’un zaten elinde olan transkript, sesli yazma, bir video düzenleyicinin altyazıları, çevrimiçi bir hizmet ya da kendi cihazınızda çalışan bir araç. Maliyet, her satırda zaman alıp almadığınız ve sizden önce neler istedikleri bakımından birbirlerinden ayrılırlar. Bu rehber her birinin ne yaptığını ve ne zaman seçileceğini anlatır.',
   readingMinutes: 7,
-  toolPath: '/transcribe-video-to-text',
+  toolPath: '/video-to-text',
   toolCta: 'Videoyu yazıya çevirin, ücretsiz ve hesapsız',
   blocks: [
     {

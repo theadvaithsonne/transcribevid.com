@@ -188,7 +188,7 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
-  related: ['/otter-ai-alternative', '/turboscribe-alternative', '/meeting-recording-to-text', '/transcribe-video-to-text', '/private-transcription'],
+  related: ['/otter-ai-alternative', '/turboscribe-alternative', '/meeting-recording-to-text', '/video-to-text', '/private-transcription'],
 
   links: [
     {

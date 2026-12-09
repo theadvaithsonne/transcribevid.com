@@ -1099,10 +1099,6 @@ const dict: Record<string, string> = {
   'description:/video-to-text':
     'Video kostenlos in Text umwandeln. Genaues Transkript mit Zeitstempeln in über 50 Sprachen. Ohne Anmeldung, ohne Tageslimit. Export als SRT, VTT, TXT, PDF.',
   'label:/video-to-text': 'Video zu Text',
-  'title:/transcribe-video-to-text': 'Video transkribieren: kostenlos, ohne Konto',
-  'description:/transcribe-video-to-text':
-    'Video kostenlos in Text umwandeln: ohne Konto, ohne Tageslimit, mit Zeit in jeder Zeile. Genaues Transkript, Download als TXT, SRT, VTT, PDF.',
-  'label:/transcribe-video-to-text': 'Video transkribieren',
   'title:/audio-to-text': 'Audio zu Text: kostenlos und unbegrenzt',
   'description:/audio-to-text':
     'Podcasts, Interviews und Vorlesungen in Text umwandeln. Kostenloser Audio-zu-Text-Konverter mit Zeitstempeln, über 50 Sprachen, ohne Anmeldung. TXT, SRT, PDF.',

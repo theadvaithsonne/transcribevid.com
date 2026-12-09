@@ -5,7 +5,7 @@ export const CONTENT: GuideContent = {
   h1: 'Cara transkrip video ke teks: lima cara, dan mana yang cocok untuk video Anda',
   lead: 'Anda bisa mendapatkan kata-kata dalam video sebagai teks dengan lima cara: transkrip yang sudah dimiliki YouTube, ketik suara, subtitle otomatis di aplikasi penyunting video, layanan online, atau alat yang berjalan di perangkat Anda sendiri. Kelimanya berbeda dalam biaya, dalam apakah Anda mendapat penanda waktu di setiap baris, dan dalam apa yang diminta lebih dulu dari Anda. Panduan ini menjelaskan apa yang dilakukan masing-masing dan kapan memilihnya.',
   readingMinutes: 7,
-  toolPath: '/transcribe-video-to-text',
+  toolPath: '/video-to-text',
   toolCta: 'Ubah video ke teks, gratis dan tanpa akun',
   blocks: [
     {

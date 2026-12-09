@@ -123,11 +123,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
-  related: ['/audio-to-text', '/whatsapp-voice-note-to-text', '/whatsapp-voice-message-to-text', '/flac-to-text', '/m4a-to-text', '/voice-recording-to-text'],
+  related: ['/audio-to-text', '/whatsapp-voice-message-to-text', '/whatsapp-voice-message-to-text', '/flac-to-text', '/m4a-to-text', '/voice-recording-to-text'],
   links: [
     {
       label: 'WhatsApp voice note to text',
-      path: '/whatsapp-voice-note-to-text',
+      path: '/whatsapp-voice-message-to-text',
       note: 'How to save a voice note from your phone and turn it into text.',
     },
     {

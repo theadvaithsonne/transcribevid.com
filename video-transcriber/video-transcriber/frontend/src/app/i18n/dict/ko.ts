@@ -1081,10 +1081,6 @@ const dict: Record<string, string> = {
   'description:/video-to-text':
     '동영상을 텍스트로 무료 변환하세요. 50개 이상의 언어로 정확하고 타임스탬프가 붙은 변환 텍스트를 받아 보세요. 로그인 불필요, 하루 제한 없음. SRT, VTT, TXT, PDF 다운로드.',
   'label:/video-to-text': '동영상 텍스트 변환',
-  'title:/transcribe-video-to-text': '동영상을 텍스트로 변환: 무료, 가입 불필요',
-  'description:/transcribe-video-to-text':
-    '동영상을 텍스트로 무료 변환하세요. 계정 없이, 일일 한도 없이 줄마다 시간이 붙은 변환 텍스트를 받아 TXT, SRT, VTT, PDF로 다운로드할 수 있습니다.',
-  'label:/transcribe-video-to-text': '동영상을 텍스트로 변환',
   'title:/audio-to-text': '음성 텍스트 변환: 무료, 무제한',
   'description:/audio-to-text':
     '팟캐스트, 인터뷰, 강의를 텍스트로 바꾸세요. 타임스탬프, 50개 이상의 언어, 로그인 불필요. TXT, SRT, VTT, PDF로 다운로드할 수 있는 무료 음성 텍스트 변환.',

@@ -123,8 +123,8 @@ describe('RelatedTools', () => {
   });
 
   it('with paths: only those pages, in that order, as one list without group headings (unknown and current ones left out), then "All free tools"', () => {
-    setup('/mp3-to-text', undefined, ['/wav-to-text', '/mp3-to-text', '/nope', '/podcast-to-text']);
-    expect(toolHrefs()).toEqual(['/wav-to-text', '/podcast-to-text']);
+    setup('/mp3-to-text', undefined, ['/wav-to-text', '/mp3-to-text', '/nope', '/podcast-transcript-generator']);
+    expect(toolHrefs()).toEqual(['/wav-to-text', '/podcast-transcript-generator']);
     expect(labels().slice(0, -1)).toEqual(['WAV to text', 'Podcast to text']);
     expect(hrefs().at(-1)).toBe('/tools');
     expect(fixture.nativeElement.querySelectorAll('h3').length).toBe(0);

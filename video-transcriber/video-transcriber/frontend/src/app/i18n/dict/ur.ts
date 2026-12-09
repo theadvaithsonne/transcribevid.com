@@ -1153,10 +1153,6 @@ const dict: Record<string, string> = {
   'description:/video-to-text':
     'ویڈیو کو مفت ٹیکسٹ میں بدلیں۔ 50+ زبانوں میں درست، ٹائم اسٹیمپ والا ٹرانسکرپٹ پائیں۔ بغیر لاگ اِن، بغیر روزانہ حد۔ SRT، VTT، TXT یا PDF ڈاؤن لوڈ کریں۔',
   'label:/video-to-text': 'ویڈیو سے ٹیکسٹ',
-  'title:/transcribe-video-to-text': 'ویڈیو کو ٹیکسٹ میں بدلیں: مفت، بغیر سائن اپ',
-  'description:/transcribe-video-to-text':
-    'ویڈیو کو ٹیکسٹ میں بدلیں، مفت اور بغیر اکاؤنٹ۔ روزانہ کی کوئی حد نہیں، ہر سطر پر وقت۔ TXT، SRT، VTT، PDF، Markdown یا JSON میں ڈاؤن لوڈ کریں۔',
-  'label:/transcribe-video-to-text': 'ویڈیو کو ٹیکسٹ میں بدلیں',
   'title:/voice-recording-to-text': 'وائس ریکارڈنگ سے ٹیکسٹ: مفت ٹرانسکرائبر',
   'description:/voice-recording-to-text':
     'براؤزر میں اپنی آواز ریکارڈ کریں یا وائس میمو اپ لوڈ کریں اور اسے ٹیکسٹ میں پائیں۔ مفت، بغیر لاگ اِن، 50+ زبانیں۔ TXT، PDF، SRT یا Markdown۔',

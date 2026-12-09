@@ -4,7 +4,7 @@ export const CONTENT: GuideContent = {
   h1: 'Come trascrivere un video in testo: cinque modi e quale si adatta al tuo video',
   lead: "Puoi ottenere le parole di un video sotto forma di testo in cinque modi: la trascrizione che YouTube ha già, la dettatura vocale, i sottotitoli di un editor video, un servizio online oppure uno strumento che gira sul tuo dispositivo. Differiscono per costo, per la presenza di un orario su ogni riga e per ciò che ti chiedono prima. Questa guida spiega cosa fa ciascuno e quando sceglierlo.",
   readingMinutes: 7,
-  toolPath: '/transcribe-video-to-text',
+  toolPath: '/video-to-text',
   toolCta: 'Trascrivi un video in testo, gratis e senza account',
   blocks: [
     {

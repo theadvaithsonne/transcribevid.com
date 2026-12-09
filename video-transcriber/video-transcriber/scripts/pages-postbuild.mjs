@@ -139,8 +139,19 @@ const HEADERS =
   HEADERS_BASE +
   I18N.languages.map((l) => `\n# A visitor's own transcript page in ${l}: never indexed, always revalidated.\n/${l}/jobs/*\n  X-Robots-Tag: noindex, nofollow\n  Cache-Control: no-cache\n`).join('') +
   I18N.languages.map((l) => `\n# Every ${l} page names its language (the home page is /${l}, the others are below it).\n/${l}\n  Content-Language: ${l}\n/${l}/*\n  Content-Language: ${l}\n`).join('');
+const MERGED_PAGES = [
+  ['/transcribe-video-to-text', '/video-to-text'],
+  ['/whatsapp-voice-note-to-text', '/whatsapp-voice-message-to-text'],
+  ['/podcast-to-text', '/podcast-transcript-generator'],
+];
+const mergedRedirects = MERGED_PAGES.flatMap(([from, to]) => [
+  [from, to],
+  ...I18N.languages
+    .map((lang) => [I18N.path(lang, from), I18N.available[lang].includes(to) ? I18N.path(lang, to) : to]),
+]).flatMap(([from, to]) => [from, from + '/', from + '.html'].map((source) => `${source} ${to} 301`));
+
 const REDIRECTS =
-  REDIRECTS_BASE + I18N.languages.map((l) => `\n# A visitor's own transcript page in ${l}.\n/${l}/jobs/:id /index.csr 200\n`).join('');
+  mergedRedirects.join("\n") + "\n" + REDIRECTS_BASE + I18N.languages.map((l) => `\n# A visitor's own transcript page in ${l}.\n/${l}/jobs/:id /index.csr 200\n`).join('');
 
 const root = path.resolve(process.argv[2] ?? 'frontend/dist/frontend/browser');
 const problems = [];

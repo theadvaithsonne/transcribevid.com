@@ -1163,10 +1163,6 @@ const dict: Record<string, string> = {
   'description:/video-to-text':
     'Chuyển video thành văn bản miễn phí. Bản gỡ băng chính xác, có mốc thời gian, hơn 50 ngôn ngữ. Không cần đăng nhập, không giới hạn. Tải SRT, VTT, TXT, PDF.',
   'label:/video-to-text': 'Video thành văn bản',
-  'title:/transcribe-video-to-text': 'Gỡ băng video thành văn bản, miễn phí',
-  'description:/transcribe-video-to-text':
-    'Chuyển video thành văn bản miễn phí: không cần đăng ký, không giới hạn mỗi ngày, mỗi dòng có mốc thời gian. Tải về TXT, SRT, VTT, PDF, Markdown hoặc JSON.',
-  'label:/transcribe-video-to-text': 'Gỡ băng video',
   'title:/voice-recording-to-text': 'Chuyển file ghi âm thành văn bản miễn phí',
   'description:/voice-recording-to-text':
     'Ghi âm ngay trên trình duyệt hoặc tải lên ghi chú thoại để nhận văn bản. Miễn phí, không cần đăng nhập, hơn 50 ngôn ngữ. Tải TXT, PDF, SRT hoặc Markdown.',

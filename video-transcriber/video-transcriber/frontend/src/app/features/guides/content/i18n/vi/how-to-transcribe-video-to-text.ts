@@ -4,7 +4,7 @@ export const CONTENT: GuideContent = {
   h1: 'Cách chuyển video thành văn bản: năm cách, và cách nào hợp với video của bạn',
   lead: 'Bạn có thể lấy lời thoại của một video dưới dạng văn bản bằng năm cách: bản chép lời mà YouTube đã có sẵn, nhập liệu bằng giọng nói, phụ đề của phần mềm biên tập video, một dịch vụ trực tuyến, hoặc một công cụ chạy ngay trên thiết bị của bạn. Chúng khác nhau về chi phí, về việc bạn có mốc thời gian ở từng dòng hay không, và về những gì chúng yêu cầu bạn làm trước. Bài hướng dẫn này nói mỗi cách làm được gì và khi nào nên chọn.',
   readingMinutes: 7,
-  toolPath: '/transcribe-video-to-text',
+  toolPath: '/video-to-text',
   toolCta: 'Chuyển video thành văn bản, miễn phí và không cần tài khoản',
   blocks: [
     {

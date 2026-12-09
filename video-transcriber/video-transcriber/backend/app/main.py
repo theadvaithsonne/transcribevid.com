@@ -67,9 +67,9 @@ APP_PAGES = (
     "french-audio-to-text", "german-audio-to-text", "arabic-audio-to-text", "urdu-audio-to-text",
     "bengali-audio-to-text", "indonesian-audio-to-text", "turkish-audio-to-text", "japanese-audio-to-text", "italian-audio-to-text", "korean-audio-to-text", "thai-audio-to-text", "vietnamese-audio-to-text",
     "catalan-audio-to-text", "chinese-audio-to-text", "czech-audio-to-text", "danish-audio-to-text", "dutch-audio-to-text", "finnish-audio-to-text", "greek-audio-to-text", "gujarati-audio-to-text", "hebrew-audio-to-text", "hungarian-audio-to-text", "kannada-audio-to-text", "malay-audio-to-text", "malayalam-audio-to-text", "marathi-audio-to-text", "norwegian-audio-to-text", "persian-audio-to-text", "polish-audio-to-text", "punjabi-audio-to-text", "romanian-audio-to-text", "russian-audio-to-text", "swedish-audio-to-text", "tagalog-audio-to-text", "tamil-audio-to-text", "telugu-audio-to-text", "ukrainian-audio-to-text",
-    "translate-hindi-audio-to-english", "subtitle-generator-for-reels", "whatsapp-voice-note-to-text",
-    "podcast-to-text", "private-transcription", "turboscribe-alternative", "otter-ai-alternative",
-    "speech-to-text", "whisper-online", "avi-to-text", "mkv-to-text", "flac-to-text", "ogg-to-text", "call-recording-to-text", "research-interview-transcription", "transcribe-video-to-text", "notta-alternative",
+    "translate-hindi-audio-to-english", "subtitle-generator-for-reels",
+    "private-transcription", "turboscribe-alternative", "otter-ai-alternative",
+    "speech-to-text", "whisper-online", "avi-to-text", "mkv-to-text", "flac-to-text", "ogg-to-text", "call-recording-to-text", "research-interview-transcription", "notta-alternative",
     "tools", "guides",
     "guides/srt-vs-vtt", "guides/how-to-add-subtitles-to-a-video",
     "guides/transcribe-video-without-uploading", "guides/accurate-transcripts", "guides/what-is-whisper",
@@ -77,7 +77,11 @@ APP_PAGES = (
 )
 # Old addresses of pages that moved: one permanent redirect (301) to the new address, so links and search engines move
 # along at once. Empty since /about became a page of its own again (it used to point at /how-it-works).
-MOVED: dict[str, str] = {}
+MOVED: dict[str, str] = {
+    "podcast-to-text": "podcast-transcript-generator",
+    "whatsapp-voice-note-to-text": "whatsapp-voice-message-to-text",
+    "transcribe-video-to-text": "video-to-text",
+}
 _JOB_PAGE = re.compile(r"^jobs/[0-9a-f]{32}$")
 # Never indexed: the JSON API, the operator log viewer and a visitor's private transcript pages.
 _NOINDEX = re.compile(r"^/(api(/|$)|logs(/|$)|jobs/)")

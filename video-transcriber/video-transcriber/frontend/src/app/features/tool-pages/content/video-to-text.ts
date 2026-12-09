@@ -117,7 +117,7 @@ export const CONTENT: ToolPageContent = {
   related: [
     '/mp4-to-text',
     '/meeting-recording-to-text',
-    '/transcribe-video-to-text',
+    '/guides/free-video-to-text-tools-compared',
     '/srt-subtitle-generator',
     '/hindi-audio-to-text',
     '/private-transcription',

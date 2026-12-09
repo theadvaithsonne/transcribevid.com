@@ -118,7 +118,7 @@ export const CONTENT: ToolPageContent = {
     '/audio-to-text',
     '/wav-to-text',
     '/m4a-to-text',
-    '/podcast-to-text',
+    '/podcast-transcript-generator',
     '/lecture-to-text',
   ],
 };

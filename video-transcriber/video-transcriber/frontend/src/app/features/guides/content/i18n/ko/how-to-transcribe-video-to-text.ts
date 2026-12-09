@@ -5,7 +5,7 @@ export const CONTENT: GuideContent = {
   h1: '동영상을 텍스트로 변환하는 방법: 다섯 가지 방법과 내 동영상에 맞는 선택',
   lead: '동영상의 말을 텍스트로 얻는 방법은 다섯 가지입니다. YouTube에 이미 있는 스크립트, 음성 입력, 동영상 편집기의 자막, 온라인 서비스, 그리고 내 기기에서 실행되는 도구입니다. 비용, 모든 줄에 시간이 붙는지, 먼저 무엇을 요구하는지가 서로 다릅니다. 이 가이드는 각 방법이 무엇을 하는지, 언제 고르면 좋은지 설명합니다.',
   readingMinutes: 7,
-  toolPath: '/transcribe-video-to-text',
+  toolPath: '/video-to-text',
   toolCta: '계정 없이 무료로 동영상을 텍스트로 변환하기',
   blocks: [
     {

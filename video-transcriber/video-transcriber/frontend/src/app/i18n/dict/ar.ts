@@ -1141,10 +1141,6 @@ const dict: Record<string, string> = {
   'description:/video-to-text':
     'حوّل الفيديو إلى نص مجانًا. احصل على تفريغ دقيق بطوابع زمنية بأكثر من 50 لغة. بلا تسجيل دخول ولا حد يومي. نزّل SRT أو VTT أو TXT أو PDF.',
   'label:/video-to-text': 'الفيديو إلى نص',
-  'title:/transcribe-video-to-text': 'تفريغ الفيديو إلى نص مجانًا بلا حد يومي',
-  'description:/transcribe-video-to-text':
-    'فرّغ الفيديو إلى نص مجانًا بلا حساب ولا حد يومي، مع وقت على كل سطر. قارن حدود المواقع الأخرى ونزّل TXT أو SRT أو VTT أو PDF.',
-  'label:/transcribe-video-to-text': 'تفريغ الفيديو إلى نص',
   'title:/voice-recording-to-text': 'التسجيل الصوتي إلى نص: مفرّغ مجاني',
   'description:/voice-recording-to-text':
     'سجّل صوتك في المتصفح أو ارفع مذكرة صوتية واحصل عليها نصًا. مجانًا وبلا تسجيل دخول وبأكثر من 50 لغة. نزّل TXT أو PDF أو SRT أو Markdown.',

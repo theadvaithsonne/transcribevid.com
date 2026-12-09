@@ -1162,10 +1162,6 @@ const dict: Record<string, string> = {
   'description:/video-to-text':
     'Ubah video ke teks gratis. Dapatkan transkrip akurat berpenanda waktu dalam 50+ bahasa, tanpa login dan tanpa batas harian. Unduh SRT, VTT, TXT, atau PDF.',
   'label:/video-to-text': 'Video ke teks',
-  'title:/transcribe-video-to-text': 'Transkrip Video ke Teks Gratis, Tanpa Daftar',
-  'description:/transcribe-video-to-text':
-    'Transkrip video ke teks gratis: tanpa daftar akun, tanpa batas harian. Dapatkan teks dengan penanda waktu, lalu unduh sebagai TXT, SRT, VTT, atau PDF.',
-  'label:/transcribe-video-to-text': 'Transkrip video ke teks',
   'title:/voice-recording-to-text': 'Rekaman Suara ke Teks: Gratis',
   'description:/voice-recording-to-text':
     'Rekam suara Anda di browser atau unggah memo suara dan dapatkan teksnya. Gratis, tanpa login, 50+ bahasa. Unduh TXT, PDF, SRT, atau Markdown.',

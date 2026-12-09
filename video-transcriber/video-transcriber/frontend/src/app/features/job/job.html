@@ -44,10 +44,15 @@
       @if (j.status === 'done') {
         <div class="actions">
           @if (j.segments.length) {
+            @if (subtitleFormat(); as format) {
+              <button type="button" class="btn primary" (click)="download(format)" [disabled]="!!exporting()">
+                {{ format === 'srt' ? ('Download SRT' | t) : ('Download VTT' | t) }}
+              </button>
+            }
             <div class="menu-wrap export">
-              <button type="button" class="btn primary" data-menu="export" (click)="toggleMenu('export', $event)" [disabled]="!!exporting()" [attr.aria-expanded]="menu() === 'export'" aria-haspopup="menu">
+              <button type="button" class="btn" [class.primary]="!subtitleFormat()" data-menu="export" (click)="toggleMenu('export', $event)" [disabled]="!!exporting()" [attr.aria-expanded]="menu() === 'export'" aria-haspopup="menu">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 19h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" /></svg>
-                {{ exporting() ? ('Preparing…' | t) : ('Export' | t) }}
+                {{ exporting() ? ('Preparing…' | t) : (subtitleFormat() ? ('More formats' | t) : ('Export' | t)) }}
               </button>
               @if (menu() === 'export') {
                 <div class="menu" role="menu" [attr.aria-label]="'Choose a format' | t">

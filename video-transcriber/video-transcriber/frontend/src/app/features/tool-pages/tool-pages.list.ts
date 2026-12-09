@@ -11,6 +11,7 @@ export type ToolGroup = 'core' | 'format' | 'use-case' | 'subtitles' | 'language
 
 /** What a page pre-selects in the uploader when its drop box hands a file over (the visitor can still change it). */
 export interface ToolPreset {
+  subtitleFormat?: 'srt' | 'vtt';
   /** spoken language code, e.g. "hi" (absent = auto-detect) */
   language?: string;
   /** "translate" = English text from speech in any language */
@@ -95,6 +96,7 @@ export const TOOL_PAGE_ENTRIES: readonly ToolPageLink[] = [
   },
   {
     path: '/srt-subtitle-generator',
+    preset: { subtitleFormat: 'srt' },
     group: 'core',
     label: 'SRT subtitle generator',
     title: 'Free SRT Subtitle Generator from Video',
@@ -134,19 +136,6 @@ export const TOOL_PAGE_ENTRIES: readonly ToolPageLink[] = [
     browser: {
       description:
         'Run the open Whisper speech model in your browser: add audio or video, get a timestamped transcript in 50+ languages. Free, no login, no upload. TXT, SRT, PDF.',
-    },
-  },
-  {
-    path: '/transcribe-video-to-text',
-    group: 'core',
-    label: 'Transcribe video to text',
-    title: 'Transcribe Video to Text Free, No Sign-Up',
-    description:
-      'Transcribe a video to text for free: no sign-up, no daily limit, 50+ languages. A timestamp on every line. Download TXT, SRT, VTT, PDF, Markdown or JSON.',
-    browser: {
-      title: 'Transcribe Video to Text: Free, No Upload',
-      description:
-        'Transcribe a video to text for free: no sign-up, no upload, no size limit, 50+ languages. A timestamp on every line. Download TXT, SRT, VTT, PDF or JSON.',
     },
   },
   // ---------------------------------------------------------------- by file type
@@ -253,19 +242,6 @@ export const TOOL_PAGE_ENTRIES: readonly ToolPageLink[] = [
       'Turn a WhatsApp voice message into text for free. Save the voice note, drop it in, read it in 50+ languages including Hindi. No login, no account.',
   },
   {
-    path: '/whatsapp-voice-note-to-text',
-    label: 'WhatsApp voice note to text',
-    title: 'WhatsApp Voice Note to Text: Free, No Login',
-    description:
-      'Turn a WhatsApp voice note (OPUS) or any voice message into text. Works in Hindi, Hinglish, English and 50+ languages. Free, no login, no daily limit.',
-    group: 'use-case',
-    browser: {
-      title: 'WhatsApp Voice Note to Text: Free, Private',
-      description:
-        'Turn a WhatsApp voice note (OPUS) or any voice message into text. Works in Hindi, Hinglish, English and 50+ languages. Free, no login, nothing is uploaded.',
-    },
-  },
-  {
     path: '/meeting-recording-to-text',
     label: 'Meeting recording to text',
     title: 'Meeting Recording to Text: Zoom, Meet, Teams',
@@ -307,14 +283,6 @@ export const TOOL_PAGE_ENTRIES: readonly ToolPageLink[] = [
       'Generate a podcast transcript from an MP3 or WAV for free. Timestamps, 50+ languages, no login. Edit it, then download TXT, Markdown, SRT, VTT or PDF.',
   },
   {
-    path: '/podcast-to-text',
-    label: 'Podcast to text',
-    title: 'Podcast to Text: Free Podcast Transcription',
-    description:
-      'Transcribe a podcast episode to text for show notes, blogs and captions. Free, no login, no limit on episodes. Word timing, editing, SRT, VTT and PDF.',
-    group: 'use-case',
-  },
-  {
     path: '/private-transcription',
     label: 'Private transcription',
     title: 'Private Transcription, No Account Needed',
@@ -354,6 +322,7 @@ export const TOOL_PAGE_ENTRIES: readonly ToolPageLink[] = [
   // ---------------------------------------------------------------- subtitle files
   {
     path: '/vtt-subtitle-generator',
+    preset: { subtitleFormat: 'vtt' },
     group: 'subtitles',
     label: 'VTT subtitle generator',
     title: 'Free VTT (WebVTT) Subtitle Generator',

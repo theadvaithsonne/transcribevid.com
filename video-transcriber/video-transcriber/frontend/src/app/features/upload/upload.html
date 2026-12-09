@@ -245,6 +245,15 @@
     <p>{{ info.server | t }}</p>
   }
 
+  @if (site.inBrowser() && isEnglish()) {
+    <section aria-labelledby="home-example-title">
+      <h2 class="section-title" id="home-example-title">Listen to a transcription example</h2>
+      <p>This short sample uses a synthetic voice. Play the audio and compare it with the timestamped text.</p>
+      <audio controls preload="none" src="/examples/report-reminder.wav" aria-label="Report reminder sample"></audio>
+      <p><time datetime="PT0S">0:00</time> Please remember to submit your report by Friday, April 12th, and send a copy to the finance team.</p>
+      <p><a href="/examples/report-reminder.srt" download>Download the sample SRT</a></p>
+    </section>
+  }
   <h2 class="section-title">{{ info.stepsTitle | t }}</h2>
   <ol class="home-steps">
     <li><app-rich [text]="info.step1 | t" /></li>

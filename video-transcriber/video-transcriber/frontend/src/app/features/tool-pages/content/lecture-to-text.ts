@@ -138,7 +138,7 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
-  related: ['/video-to-text', '/mp4-to-text', '/translate-hindi-audio-to-english', '/podcast-to-text', '/hindi-audio-to-text'],
+  related: ['/video-to-text', '/mp4-to-text', '/translate-hindi-audio-to-english', '/podcast-transcript-generator', '/hindi-audio-to-text'],
   links: [
     {
       label: 'Video to text',

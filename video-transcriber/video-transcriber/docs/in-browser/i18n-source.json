@@ -256,9 +256,11 @@
     "Done",
     "Download again",
     "Download failed",
+    "Download SRT",
     "Download started",
     "Download the result as plain text, SRT or VTT subtitles, Markdown or JSON.",
     "Download the transcript as",
+    "Download VTT",
     "Downloaded: ready to start",
     "Downloading the speech model (first time only): {loaded} of {total}",
     "Drop a video or audio file on the [home page](/), or record from your microphone.",
@@ -400,6 +402,7 @@
     "Model",
     "More",
     "More answers: [Frequently asked questions](/faq)",
+    "More formats",
     "More free tools",
     "More options",
     "More than 50 languages",
@@ -1065,11 +1068,6 @@
       "description": "Convert Persian audio and video to text (تبدیل صدا به متن) for free, in Persian script with timestamps and no login. Download TXT, SRT, VTT or PDF transcripts.",
       "label": "Persian audio to text"
     },
-    "/podcast-to-text": {
-      "title": "Podcast to Text: Free Podcast Transcription",
-      "description": "Transcribe a podcast episode to text for show notes, blogs and captions. Free, no login, no limit on episodes. Word timing, editing, SRT, VTT and PDF.",
-      "label": "Podcast to text"
-    },
     "/podcast-transcript-generator": {
       "title": "Free Podcast Transcript Generator",
       "description": "Generate a podcast transcript from an MP3 or WAV for free. Timestamps, 50+ languages, no login. Edit it, then download TXT, Markdown, SRT, VTT or PDF.",
@@ -1167,11 +1165,6 @@
       "title": "All free tools",
       "description": "Every free video and audio to text tool in one list: by file type, by use, subtitle files and languages. No login, no daily limit, 50+ languages."
     },
-    "/transcribe-video-to-text": {
-      "title": "Transcribe Video to Text Free, No Sign-Up",
-      "description": "Transcribe a video to text for free: no sign-up, no daily limit, 50+ languages. A timestamp on every line. Download TXT, SRT, VTT, PDF, Markdown or JSON.",
-      "label": "Transcribe video to text"
-    },
     "/translate-audio-to-english": {
       "title": "Translate Speech to English Text, Free",
       "description": "Turn speech in another language into English text for free. Upload a video or audio file, get timestamped English text or subtitles. No login. SRT, VTT, TXT.",
@@ -1236,11 +1229,6 @@
       "title": "WhatsApp Voice Message to Text, Free",
       "description": "Turn a WhatsApp voice message into text for free. Save the voice note, drop it in, read it in 50+ languages including Hindi. No login, no account.",
       "label": "WhatsApp voice message to text"
-    },
-    "/whatsapp-voice-note-to-text": {
-      "title": "WhatsApp Voice Note to Text: Free, No Login",
-      "description": "Turn a WhatsApp voice note (OPUS) or any voice message into text. Works in Hindi, Hinglish, English and 50+ languages. Free, no login, no daily limit.",
-      "label": "WhatsApp voice note to text"
     },
     "/whisper-online": {
       "title": "Whisper Online: Free Transcription, No Login",
