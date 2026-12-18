@@ -13,6 +13,11 @@ export const CONTENT: ToolPageContent = {
     'In Brazil the áudio, a voice message sent in place of typing, is part of daily life, and some of them run for minutes. Beyond chat, the recordings that come up are aulas (lectures), reuniões (meetings), entrevistas (interviews), podcasts and videos for the web. What you get back is searchable text, and legendas, meaning SRT or VTT subtitles, with a time on every line.',
   ],
 
+  workedExample: {
+    title: "Replay the amount before writing it in figures",
+    text: "Illustrative example: “O total é quinze euros e cinquenta” gives a total of 15,50 euros. Replay both parts and keep the currency the speaker used.",
+  },
+
   sections: [
     {
       title: 'What changes between Brazil and Portugal',

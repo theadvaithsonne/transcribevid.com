@@ -17,6 +17,11 @@ export const CONTENT: ToolPageContent = {
     'A transcript lets you search a long episode for one phrase, quote an interviewee exactly, write show notes without replaying the show, or keep a written record of a talk or voice message.',
   ],
 
+  workedExample: {
+    title: "Check a quantity in a voice memo",
+    text: "If a draft says “fifty copies” and the speaker might have said “fifteen,” replay that line from its timestamp. Check the quantity before copying the instruction into your notes.",
+  },
+
   howTitle: 'How to convert an MP3 to text',
   howToDescription: 'Upload the MP3, choose the spoken language, wait for the transcript and download it as text or subtitles.',
   steps: [

@@ -43,6 +43,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "마이크 소리가 녹음됐는지 확인하기",
+    text: "발표자가 말하는 대목을 재생하세요. 시스템 소리만 들리면 녹화기의 마이크 입력을 확인하세요. 소리가 없는 영상에는 먼저 내레이션을 추가하세요.",
+  },
+
   howTitle: 'WebM을 텍스트로 변환하는 방법',
   howToDescription:
     'WebM 파일을 추가하고 사용된 언어를 선택한 다음, 줄을 확인하고 변환 텍스트를 텍스트나 WebVTT 자막으로 다운로드합니다.',

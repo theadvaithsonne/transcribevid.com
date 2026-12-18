@@ -17,6 +17,11 @@ export const CONTENT: ToolPageContent = {
     'Transkript, uzun bir bölümde tek bir ifadeyi aramanızı, konuğunuzdan tam alıntı yapmanızı, programı yeniden dinlemeden yayın notları yazmanızı ya da bir konuşmanın veya sesli mesajın yazılı kaydını tutmanızı sağlar.',
   ],
 
+  workedExample: {
+    title: "Sesli nottaki sayıyı kontrol edin",
+    text: "Taslakta “elli kopya” yazıyor ama “on beş” duymuş olabilirsiniz. Talimatı not almadan önce zaman damgasından o cümleyi tekrar dinleyin.",
+  },
+
   howTitle: 'MP3 yazıya nasıl çevrilir',
   howToDescription:
     'MP3’ü ekleyin, konuşulan dili seçin, transkriptin hazırlanmasını bekleyin ve metin ya da altyazı olarak indirin.',

@@ -48,6 +48,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "스테레오 인터뷰의 마이크 분리하기",
+    text: "질문자가 왼쪽, 응답자가 오른쪽 채널에 있다면 각 채널을 모노 WAV로 내보내세요. 초안에 화자 이름을 붙여 타임스탬프 순서대로 합치세요.",
+  },
+
   howTitle: 'WAV 파일을 텍스트로 변환하는 방법',
   howToDescription:
     'WAV 파일을 추가하고 사용된 언어와 품질을 선택한 다음, 변환이 끝나기를 기다렸다가 텍스트나 자막으로 다운로드합니다.',

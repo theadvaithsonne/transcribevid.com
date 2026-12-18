@@ -69,6 +69,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "Einen englischen Untertitel am Original prüfen",
+    text: "Beispiel: „No lo envíes hasta el jueves“ heißt „Don’t send it until Thursday“. Höre den ganzen Satz erneut ab, wenn im Entwurf die Verneinung fehlt oder der Wochentag abweicht.",
+  },
+
   howTitle: 'So übersetzen Sie Sprache ins Englische',
   howToDescription:
     'Fügen Sie eine Video- oder Audiodatei in einer anderen Sprache hinzu, prüfen Sie, dass „Ins Englische übersetzen“ gewählt ist, warten Sie auf den englischen Text und laden Sie ihn herunter.',

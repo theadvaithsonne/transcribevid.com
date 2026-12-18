@@ -69,6 +69,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "İngilizce altyazıyı kaynakla karşılaştırın",
+    text: "Örnek: “No lo envíes hasta el jueves”, “Don’t send it until Thursday” anlamına gelir. Taslakta olumsuzluk düşmüşse veya gün değişmişse bütün cümleyi yeniden dinleyin.",
+  },
+
   howTitle: 'Konuşma İngilizceye nasıl çevrilir',
   howToDescription:
     'Başka bir dilde bir video veya ses dosyası ekleyin, İngilizceye çevir’in seçili olduğunu kontrol edin, İngilizce metni bekleyin ve indirin.',

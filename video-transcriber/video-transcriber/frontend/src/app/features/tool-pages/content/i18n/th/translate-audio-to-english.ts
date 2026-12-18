@@ -69,6 +69,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "ตรวจคำบรรยายอังกฤษกับต้นฉบับ",
+    text: "ตัวอย่าง “No lo envíes hasta el jueves” หมายถึง “Don’t send it until Thursday” ถ้าร่างตกคำปฏิเสธหรือเปลี่ยนวัน ให้ย้อนฟังทั้งประโยค",
+  },
+
   howTitle: 'วิธีแปลเสียงพูดเป็นภาษาอังกฤษ',
   howToDescription:
     'เพิ่มไฟล์วิดีโอหรือเสียงในภาษาอื่น ตรวจว่าเลือก แปลเป็นภาษาอังกฤษ อยู่ รอข้อความภาษาอังกฤษ แล้วดาวน์โหลด',

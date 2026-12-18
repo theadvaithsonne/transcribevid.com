@@ -47,6 +47,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "Periksa memo suara iPhone",
+    text: "Bagikan rekaman asli ke app File lalu pilih di sini. Dengarkan ulang nama dan waktu sebelum mencatat tugas.",
+  },
+
   howTitle: 'Cara mengubah M4A menjadi teks',
   howToDescription:
     'Tambahkan file M4A, pilih bahasa yang diucapkan, tunggu transkripnya selesai, lalu unduh sebagai teks.',

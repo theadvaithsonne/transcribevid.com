@@ -47,6 +47,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "iPhoneのボイスメモを確認する",
+    text: "元の録音を「ファイル」に共有し、ここで選びます。やることリストに書き写す前に、名前と時刻を聞き直します。",
+  },
+
   howTitle: 'M4Aをテキストにする方法',
   howToDescription:
     'M4Aファイルを追加し、話されている言語を選び、文字起こしの完了を待って、テキストとしてダウンロードします。',

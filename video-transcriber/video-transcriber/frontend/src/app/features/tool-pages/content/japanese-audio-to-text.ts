@@ -15,6 +15,11 @@ export const CONTENT: ToolPageContent = {
     'Japanese is one of the languages where our tests came out well, but the result is still not perfect. Japanese has no spaces between words and uses four kinds of writing, kanji, hiragana, katakana and Latin letters, so the sections below say what a transcript can and cannot get right.',
   ],
 
+  workedExample: {
+    title: "Use the surrounding words to choose kanji",
+    text: "Illustrative example: “橋を渡ります” uses 橋 for bridge. If a draft uses 箸 for chopsticks, replay the segment and check the surrounding verb before keeping the cue.",
+  },
+
   sections: [
     {
       title: 'Kanji, kana and homophones',

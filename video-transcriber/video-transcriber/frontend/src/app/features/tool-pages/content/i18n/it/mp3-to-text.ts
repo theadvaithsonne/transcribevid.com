@@ -17,6 +17,11 @@ export const CONTENT: ToolPageContent = {
     'Una trascrizione ti permette di cercare una frase in una puntata lunga, citare esattamente un intervistato, scrivere le note di puntata senza riascoltare il programma o conservare una traccia scritta di un intervento o di un messaggio vocale.',
   ],
 
+  workedExample: {
+    title: "Controlla la quantità in un memo vocale",
+    text: "Se la bozza dice «cinquanta copie» e potresti aver sentito «quindici», riascolta la frase dal timestamp prima di copiare l’istruzione.",
+  },
+
   howTitle: 'Come convertire un MP3 in testo',
   howToDescription:
     "Carica l'MP3, scegli la lingua parlata, attendi la trascrizione e scaricala come testo o sottotitoli.",

@@ -47,6 +47,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "iPhone sesli notunu gözden geçirin",
+    text: "Orijinal kaydı Dosyalar uygulamasına paylaşın ve burada seçin. Yapılacak işi not etmeden önce adı ve saati tekrar dinleyin.",
+  },
+
   howTitle: 'M4A yazıya nasıl çevrilir',
   howToDescription:
     'M4A dosyasını ekleyin, konuşulan dili seçin, transkriptin hazırlanmasını bekleyin ve metin olarak indirin.',

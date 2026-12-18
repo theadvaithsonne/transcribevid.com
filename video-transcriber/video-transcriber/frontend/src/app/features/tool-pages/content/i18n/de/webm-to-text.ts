@@ -43,6 +43,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "Prüfen, ob das Mikrofon aufgenommen wurde",
+    text: "Spiele eine Stelle ab, an der die Person spricht. Hörst du nur Systemtöne, prüfe den Mikrofoneingang des Aufnahmeprogramms. Ein stummes Video braucht zuerst eine Tonspur mit Sprache.",
+  },
+
   howTitle: 'So wandeln Sie eine WebM-Datei in Text um',
   howToDescription:
     'Fügen Sie die WebM-Datei hinzu, wählen Sie die gesprochene Sprache, prüfen Sie die Zeilen und laden Sie das Transkript als Text oder WebVTT-Untertitel herunter.',

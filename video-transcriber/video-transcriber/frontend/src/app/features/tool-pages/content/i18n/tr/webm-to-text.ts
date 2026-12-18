@@ -43,6 +43,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "Mikrofonun kayda girip girmediğini kontrol edin",
+    text: "Sunan kişinin konuştuğu bölümü oynatın. Yalnızca sistem seslerini duyuyorsanız kayıt aracının mikrofon girişini kontrol edin. Sessiz videoya önce sesli anlatım ekleyin.",
+  },
+
   howTitle: 'WebM yazıya nasıl çevrilir',
   howToDescription:
     'WebM dosyasını ekleyin, konuşulan dili seçin, satırları kontrol edin ve transkripti metin ya da WebVTT altyazı olarak indirin.',

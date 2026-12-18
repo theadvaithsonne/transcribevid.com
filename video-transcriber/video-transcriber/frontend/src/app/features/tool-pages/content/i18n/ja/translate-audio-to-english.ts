@@ -69,6 +69,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "英語字幕を原文と照合する",
+    text: "例：「No lo envíes hasta el jueves」は「Don’t send it until Thursday」です。否定が抜けたり曜日が変わったりした場合は、文全体を聞き直します。",
+  },
+
   howTitle: '音声を英語に翻訳する方法',
   howToDescription:
     '別の言語の動画または音声ファイルを追加し、「英語に翻訳」が選ばれていることを確認し、英語のテキストの完了を待ってダウンロードします。',

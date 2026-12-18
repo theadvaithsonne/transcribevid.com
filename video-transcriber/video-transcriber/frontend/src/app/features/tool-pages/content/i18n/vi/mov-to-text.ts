@@ -46,6 +46,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "Chọn rãnh phỏng vấn trong tệp MOV",
+    text: "Nếu tệp có rãnh phỏng vấn và rãnh bình luận riêng, hãy xác định rãnh phỏng vấn trong trình phát và xuất riêng nếu cần. Giữ mốc thời gian gốc.",
+  },
+
   howTitle: 'Cách chuyển tệp MOV thành văn bản',
   howToDescription:
     'Thêm video MOV, chọn ngôn ngữ được nói và chất lượng, chờ bản gỡ băng và tải về.',

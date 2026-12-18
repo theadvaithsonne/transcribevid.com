@@ -13,6 +13,11 @@ export const CONTENT: ToolPageContent = {
     'Il convient aux enregistrements qui existent déjà en MP4, comme les vidéos de téléphone, les réunions Zoom ou Teams sauvegardées, les captures d’écran, les webinaires et les enregistrements de cours. Le résultat est un texte avec un horaire sur chaque ligne, prêt à être recherché ou transformé en sous-titres.',
   ],
 
+  workedExample: {
+    title: "Sous-titrer la consigne prononcée",
+    text: "Si la personne dit « ouvrez les Réglages » alors que le menu Confidentialité est à l’écran, gardez les mots prononcés dans le sous-titre et notez séparément ce qui est visible. Exportez le SRT et vérifiez la synchronisation.",
+  },
+
   howTitle: 'Comment convertir un MP4 en texte',
   howToDescription:
     'Envoyez le MP4, choisissez la langue parlée et la qualité, attendez la transcription et téléchargez-la.',

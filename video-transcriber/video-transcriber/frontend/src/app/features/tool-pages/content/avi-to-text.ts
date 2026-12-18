@@ -17,6 +17,11 @@ export const CONTENT: ToolPageContent = {
     'You do not need to convert the AVI yourself. Add it as it is: the first time, your browser asks to load a small converter (9 MB) that works on your own device, and only the sound is read. The file is never uploaded.',
   ],
 
+  workedExample: {
+    title: "Caption a quiet camcorder recording",
+    text: "Listen to one quiet spoken line before processing the whole tape. If a player can hear it but the browser cannot decode it, export the audio as WAV. For split clips, keep the original start times so you can offset the cues.",
+  },
+
   sections: [
     {
       title: 'Where AVI files come from',

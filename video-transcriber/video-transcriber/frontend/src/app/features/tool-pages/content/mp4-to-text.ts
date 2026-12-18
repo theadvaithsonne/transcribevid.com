@@ -13,6 +13,11 @@ export const CONTENT: ToolPageContent = {
     'It suits recordings that already come as MP4, such as phone videos, saved Zoom or Teams meetings, screen captures, webinars and lecture recordings. The result is text with a time on every line, ready to search or turn into subtitles.',
   ],
 
+  workedExample: {
+    title: "Caption the spoken instruction",
+    text: "If the narrator says “open Settings” while the video shows a Privacy menu, keep the spoken instruction in the caption. Include visual context in the accompanying notes. Export SRT and preview the cue in your editor.",
+  },
+
   howTitle: 'How to convert an MP4 to text',
   howToDescription: 'Upload the MP4, choose the spoken language and quality, wait for the transcript and download it.',
   steps: [

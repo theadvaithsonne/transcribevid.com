@@ -48,6 +48,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "Zwei Mikrofone im Interview getrennt auswerten",
+    text: "Liegt die fragende Person links und der Gast rechts, exportiere beide Kanäle als eigene Monodateien. Benenne die Entwürfe nach den Personen und führe sie über die Zeitstempel zusammen.",
+  },
+
   howTitle: 'So wandeln Sie eine WAV-Datei in Text um',
   howToDescription:
     'Fügen Sie die WAV-Datei hinzu, wählen Sie gesprochene Sprache und Qualität, warten Sie auf das Transkript und laden Sie es als Text oder Untertitel herunter.',

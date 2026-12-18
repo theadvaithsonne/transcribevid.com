@@ -46,6 +46,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "Pilih trek wawancara dalam MOV",
+    text: "Jika ada wawancara dan komentar terpisah, kenali trek wawancara di pemutar lalu ekspor trek itu saja bila perlu. Pertahankan acuan waktu aslinya.",
+  },
+
   howTitle: 'Cara mengubah MOV ke teks',
   howToDescription:
     'Tambahkan video MOV, pilih bahasa yang diucapkan dan kualitasnya, tunggu transkripnya selesai, lalu unduh.',

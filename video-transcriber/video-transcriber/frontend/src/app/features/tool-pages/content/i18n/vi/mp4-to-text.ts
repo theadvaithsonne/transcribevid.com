@@ -13,6 +13,11 @@ export const CONTENT: ToolPageContent = {
     'Nó phù hợp với những bản ghi vốn đã là MP4, như video quay bằng điện thoại, các cuộc họp Zoom hoặc Teams đã lưu, video quay màn hình, hội thảo trực tuyến và bản ghi bài giảng. Kết quả là văn bản có thời điểm ở mỗi dòng, sẵn sàng để tìm kiếm hoặc biến thành phụ đề.',
   ],
 
+  workedExample: {
+    title: "Dùng lời nói thật cho phụ đề",
+    text: "Nếu người nói bảo “mở Cài đặt” khi màn hình hiện mục Quyền riêng tư, hãy giữ lời đó trong phụ đề và ghi chú hình ảnh riêng. Xuất SRT rồi kiểm tra thời điểm trong trình chỉnh sửa.",
+  },
+
   howTitle: 'Cách chuyển MP4 thành văn bản',
   howToDescription:
     'Tải MP4 lên, chọn ngôn ngữ được nói và chất lượng, chờ bản gỡ băng rồi tải về.',

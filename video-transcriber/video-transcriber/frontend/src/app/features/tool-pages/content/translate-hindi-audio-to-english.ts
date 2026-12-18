@@ -15,6 +15,11 @@ export const CONTENT: ToolPageContent = {
     'It is a machine translation of speech. It gets the meaning right more often than the exact wording, and idioms, jokes, names and numbers need a check. For anything official or legal, ask a person who knows both languages to review the text.',
   ],
 
+  workedExample: {
+    title: "Check the time in a translated line",
+    text: "Illustrative example: “बैठक साढ़े नौ बजे है” means “The meeting is at half past nine.” If the draft says nine, replay साढ़े नौ before sharing the meeting note.",
+  },
+
   howTitle: 'How to translate Hindi audio into English',
   howToDescription: 'Add the recording, set the spoken language, choose Translate to English under Output, wait and download the English text.',
   steps: [

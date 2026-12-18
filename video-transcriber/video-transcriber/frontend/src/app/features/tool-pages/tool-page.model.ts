@@ -114,6 +114,8 @@ export interface ToolPageContent {
   browserWhy?: string[];
   /** page-specific sections shown after "why" (optional, up to four) */
   sections?: ToolSection[];
+  /** A practical example authored for this locale, independent of the shared section structure. */
+  workedExample?: { title: string; text: string };
 
   howTitle: string;
   /** one sentence for the HowTo data */

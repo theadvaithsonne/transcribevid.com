@@ -53,6 +53,13 @@
     </section>
   }
 
+  @if (c().workedExample; as example) {
+    <section aria-labelledby="worked-example-title">
+      <h2 class="section-title" id="worked-example-title">{{ example.title }}</h2>
+      <div class="sec-text"><p>{{ example.text }}</p></div>
+    </section>
+  }
+
   @if (text().comparison; as cmp) {
     <section class="compare" aria-labelledby="compare-title">
       <h2 class="section-title" id="compare-title">{{ cmp.title }}</h2>

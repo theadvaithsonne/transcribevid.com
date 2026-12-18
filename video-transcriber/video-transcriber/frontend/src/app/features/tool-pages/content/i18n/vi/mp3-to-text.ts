@@ -17,6 +17,11 @@ export const CONTENT: ToolPageContent = {
     'Bản gỡ băng cho phép bạn tìm một cụm từ trong cả tập podcast dài, trích dẫn chính xác lời người được phỏng vấn, viết ghi chú chương trình mà không cần nghe lại, hoặc lưu một bản ghi bằng văn bản của một buổi nói chuyện hay tin nhắn thoại.',
   ],
 
+  workedExample: {
+    title: "Kiểm tra số lượng trong ghi chú thoại",
+    text: "Nếu bản nháp ghi “năm mươi bản” nhưng bạn có thể đã nghe “mười lăm”, hãy phát lại câu từ mốc thời gian trước khi chép chỉ dẫn.",
+  },
+
   howTitle: 'Cách chuyển MP3 thành văn bản',
   howToDescription:
     'Tải MP3 lên, chọn ngôn ngữ được nói, chờ bản gỡ băng và tải về dưới dạng văn bản hoặc phụ đề.',

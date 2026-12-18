@@ -48,6 +48,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "Tách hai mic của cuộc phỏng vấn stereo",
+    text: "Nếu người hỏi ở kênh trái và khách mời ở kênh phải, hãy xuất từng kênh thành WAV mono. Ghi tên người nói cho từng bản nháp rồi ghép theo mốc thời gian.",
+  },
+
   howTitle: 'Cách chuyển tệp WAV thành văn bản',
   howToDescription:
     'Thêm tệp WAV, chọn ngôn ngữ được nói và chất lượng, chờ bản gỡ băng và tải về dưới dạng văn bản hoặc phụ đề.',

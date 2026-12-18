@@ -69,6 +69,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "Confira a legenda em inglês com o original",
+    text: "Exemplo: «No lo envíes hasta el jueves» significa «Don’t send it until Thursday». Volte a ouvir a frase se faltar a negação ou se o dia tiver mudado.",
+  },
+
   howTitle: 'Como traduzir fala para o inglês',
   howToDescription:
     'Adicione um arquivo de vídeo ou áudio em outro idioma, confira se Traduzir para o inglês está selecionado, aguarde o texto em inglês e baixe-o.',

@@ -48,6 +48,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "Stereo görüşmede mikrofonları ayırın",
+    text: "Sorular sol, yanıtlar sağ kanaldaysa iki kanalı ayrı mono WAV dosyaları olarak çıkarın. Taslaklara konuşmacı adlarını ekleyin ve satırları zaman damgalarına göre birleştirin.",
+  },
+
   howTitle: 'WAV dosyası yazıya nasıl çevrilir',
   howToDescription:
     'WAV dosyasını ekleyin, konuşulan dili ve kaliteyi seçin, transkriptin hazırlanmasını bekleyin ve metin ya da altyazı olarak indirin.',

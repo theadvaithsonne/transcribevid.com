@@ -43,6 +43,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "Comprueba si se grabó el micrófono",
+    text: "Reproduce un momento en que habla la persona. Si solo suena el sistema, revisa la entrada de micrófono de la grabadora. Un vídeo mudo necesita narración antes de poder subtitularla.",
+  },
+
   howTitle: 'Cómo convertir un WebM a texto',
   howToDescription:
     'Añade el archivo WebM, elige el idioma hablado, revisa las líneas y descarga la transcripción como texto o como subtítulos WebVTT.',

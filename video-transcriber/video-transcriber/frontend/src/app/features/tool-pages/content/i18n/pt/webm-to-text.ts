@@ -43,6 +43,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "Verifique se o microfone foi gravado",
+    text: "Reproduza um trecho em que a pessoa fala. Se ouvir apenas o som do sistema, verifique a entrada do microfone. Adicione a narração ao vídeo mudo antes de legendá-la.",
+  },
+
   howTitle: 'Como converter um WebM em texto',
   howToDescription:
     'Adicione o arquivo WebM, escolha o idioma falado, confira as linhas e baixe a transcrição como texto ou legendas WebVTT.',

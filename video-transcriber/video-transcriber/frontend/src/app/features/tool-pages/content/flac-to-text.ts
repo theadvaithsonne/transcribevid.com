@@ -17,6 +17,11 @@ export const CONTENT: ToolPageContent = {
     'For speech recognition that detail is useful: consonants stay crisp and quiet speakers are easier to pick out than in a heavily compressed MP3. You do not have to convert the file first, and it is read on your own device and never uploaded.',
   ],
 
+  workedExample: {
+    title: "Keep archival quotes traceable",
+    text: "If your excerpt starts at 18:42 in an oral-history recording, a quote at 00:23 in the transcript is at 19:05 in the original. Keep the excerpt start time alongside the export.",
+  },
+
   sections: [
     {
       title: 'Where FLAC recordings come from',

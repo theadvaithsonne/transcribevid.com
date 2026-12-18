@@ -19,6 +19,11 @@ export const CONTENT: ToolPageContent = {
     'That makes M4A a good file to transcribe. A one-hour voice memo is usually well under 100 MB, and your browser reads it straight from the device, with nothing to upload.',
   ],
 
+  workedExample: {
+    title: "Review an iPhone voice memo",
+    text: "Share the original memo to Files and select it here. In “call Maya at half past nine,” replay the name and time before turning the line into an action item.",
+  },
+
   sections: [
     {
       title: 'Getting a voice memo off your phone',

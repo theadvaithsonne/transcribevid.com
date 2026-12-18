@@ -13,6 +13,11 @@ export const CONTENT: ToolPageContent = {
     'Serve para gravações que já vêm em MP4, como vídeos de celular, reuniões do Zoom ou do Teams salvas, capturas de tela, webinars e gravações de aulas. O resultado é um texto com horário em cada linha, pronto para pesquisar ou virar legendas.',
   ],
 
+  workedExample: {
+    title: "Legende a instrução que se ouve",
+    text: "Se a pessoa disser «abra as configurações» enquanto o menu Privacidade está visível, mantenha as palavras na legenda e descreva o que aparece na tela separadamente. Exporte o SRT e verifique a sincronização.",
+  },
+
   howTitle: 'Como converter um MP4 em texto',
   howToDescription:
     'Envie o MP4, escolha o idioma falado e a qualidade, aguarde a transcrição e baixe-a.',

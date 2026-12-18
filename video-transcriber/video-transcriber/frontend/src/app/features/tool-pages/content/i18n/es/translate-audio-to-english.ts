@@ -69,6 +69,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "Coteja el subtítulo inglés con el original",
+    text: "Ejemplo ilustrativo: «No lo envíes hasta el jueves» se traduce como «Don’t send it until Thursday». Si el borrador pierde la negación o cambia el día, vuelve a escuchar la frase completa.",
+  },
+
   howTitle: 'Cómo traducir voz al inglés',
   howToDescription:
     'Añade un archivo de video o de audio en otro idioma, comprueba que Traducir al inglés está seleccionado, espera el texto en inglés y descárgalo.',

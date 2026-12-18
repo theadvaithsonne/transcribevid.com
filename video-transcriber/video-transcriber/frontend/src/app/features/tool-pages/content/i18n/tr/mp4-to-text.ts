@@ -13,6 +13,11 @@ export const CONTENT: ToolPageContent = {
     'Zaten MP4 olarak gelen kayıtlar için uygundur: telefon videoları, kaydedilmiş Zoom veya Teams toplantıları, ekran görüntüleri, web seminerleri ve ders kayıtları gibi. Sonuç, her satırında bir zaman bulunan, aramaya veya altyazıya dönüştürmeye hazır bir metindir.',
   ],
 
+  workedExample: {
+    title: "Söylenen talimatı altyazıya yazın",
+    text: "Ekranda Gizlilik menüsü varken anlatıcı “Ayarları açın” diyorsa altyazıya konuşmayı yazın, görüntüyü ayrı not edin. SRT dosyasını dışa aktarın ve zamanlamayı düzenleyicide kontrol edin.",
+  },
+
   howTitle: 'MP4 yazıya nasıl çevrilir',
   howToDescription:
     'MP4’ü ekleyin, konuşulan dili ve kaliteyi seçin, transkriptin hazırlanmasını bekleyin ve indirin.',

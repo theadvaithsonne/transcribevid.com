@@ -17,6 +17,11 @@ export const CONTENT: ToolPageContent = {
     'Transkrip memungkinkan Anda mencari satu frasa di episode yang panjang, mengutip narasumber secara persis, menulis catatan acara tanpa memutar ulang acaranya, atau menyimpan catatan tertulis dari ceramah atau pesan suara.',
   ],
 
+  workedExample: {
+    title: "Periksa jumlah dalam memo suara",
+    text: "Jika draf menulis lima puluh salinan dan yang terdengar mungkin lima belas, putar ulang kalimat dari penanda waktunya sebelum menyalin instruksi.",
+  },
+
   howTitle: 'Cara mengubah MP3 ke teks',
   howToDescription:
     'Unggah MP3, pilih bahasa yang diucapkan, tunggu transkripnya selesai, lalu unduh sebagai teks atau subtitle.',

@@ -13,6 +13,11 @@ export const CONTENT: ToolPageContent = {
     'Cocok untuk rekaman yang memang sudah berformat MP4, seperti video dari ponsel, rapat Zoom atau Teams yang disimpan, tangkapan layar, webinar, dan rekaman kuliah. Hasilnya berupa teks dengan waktu di setiap baris, siap dicari atau diubah menjadi subtitle.',
   ],
 
+  workedExample: {
+    title: "Buat takarir dari instruksi yang terdengar",
+    text: "Bila pembicara berkata “buka Pengaturan” saat menu Privasi terlihat, tulis ucapan itu dalam takarir dan catat isi layar secara terpisah. Ekspor SRT lalu periksa waktunya di editor.",
+  },
+
   howTitle: 'Cara mengubah MP4 ke teks',
   howToDescription:
     'Unggah MP4, pilih bahasa yang diucapkan dan kualitasnya, tunggu transkripnya selesai, lalu unduh.',

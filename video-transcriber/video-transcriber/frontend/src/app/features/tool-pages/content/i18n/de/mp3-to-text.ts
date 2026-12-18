@@ -17,6 +17,11 @@ export const CONTENT: ToolPageContent = {
     'Mit einem Transkript durchsuchen Sie eine lange Folge nach einer einzigen Wendung, zitieren eine interviewte Person wörtlich, schreiben Shownotes, ohne die Sendung erneut abzuspielen, oder bewahren ein schriftliches Protokoll eines Vortrags oder einer Sprachnachricht auf.',
   ],
 
+  workedExample: {
+    title: "Eine Mengenangabe in einer Sprachnotiz prüfen",
+    text: "Steht im Entwurf „fünfzig Kopien“ und du hast vielleicht „fünfzehn“ gehört, spiele die Stelle über den Zeitstempel erneut ab. Prüfe die Zahl, bevor du die Anweisung übernimmst.",
+  },
+
   howTitle: 'So wandeln Sie eine MP3-Datei in Text um',
   howToDescription:
     'Laden Sie die MP3-Datei hoch, wählen Sie die gesprochene Sprache, warten Sie auf das Transkript und laden Sie es als Text oder Untertitel herunter.',

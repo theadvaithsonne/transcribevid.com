@@ -47,6 +47,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "Controlla un memo vocale dell’iPhone",
+    text: "Condividi la registrazione originale nell’app File e selezionala qui. Riascolta il nome e l’orario prima di annotare l’impegno.",
+  },
+
   howTitle: 'Come trasformare un M4A in testo',
   howToDescription:
     'Aggiungi il file M4A, scegli la lingua parlata, attendi la trascrizione e scaricala come testo.',

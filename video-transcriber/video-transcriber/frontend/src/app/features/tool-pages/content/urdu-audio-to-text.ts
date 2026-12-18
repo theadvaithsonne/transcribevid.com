@@ -15,6 +15,11 @@ export const CONTENT: ToolPageContent = {
     'Urdu is also a language that mixes. Everyday speech is full of English words such as meeting, office and problem, and in Pakistan it moves in and out of Punjabi, Pashto, Sindhi and other languages. That is normal for the speaker and a lot of work for a recogniser, so read this page for what to expect before you start.',
   ],
 
+  workedExample: {
+    title: "Proofread a name in Urdu script",
+    text: "Illustrative example: “زینب نے رپورٹ بھیجی” keeps Zainab’s name in Urdu script. Check the spelling before sharing the report and review the language setting if the draft switches to Roman letters.",
+  },
+
   sections: [
     {
       title: 'Urdu, Hindi and Roman Urdu',

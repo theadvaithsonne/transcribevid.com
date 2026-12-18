@@ -43,6 +43,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "Vérifier que le micro a été enregistré",
+    text: "Écoutez un passage où la personne parle. Si seuls les sons du système sont audibles, vérifiez l’entrée micro du logiciel. Une vidéo muette doit d’abord recevoir une narration.",
+  },
+
   howTitle: 'Comment convertir un WebM en texte',
   howToDescription:
     'Ajoutez le fichier WebM, choisissez la langue parlée, vérifiez les lignes et téléchargez la transcription sous forme de texte ou de sous-titres WebVTT.',

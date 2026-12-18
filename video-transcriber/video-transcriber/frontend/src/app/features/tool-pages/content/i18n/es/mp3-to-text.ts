@@ -17,6 +17,11 @@ export const CONTENT: ToolPageContent = {
     'Una transcripción te permite buscar una frase en un episodio largo, citar a un entrevistado con exactitud, escribir las notas de un programa sin volver a escucharlo o conservar por escrito una charla o un mensaje de voz.',
   ],
 
+  workedExample: {
+    title: "Comprueba la cantidad de una nota de voz",
+    text: "Si el borrador dice «cincuenta copias» y crees haber oído «quince», vuelve a escuchar la frase desde su marca de tiempo antes de copiar la instrucción.",
+  },
+
   howTitle: 'Cómo convertir un MP3 a texto',
   howToDescription:
     'Sube el MP3, elige el idioma hablado, espera la transcripción y descárgala como texto o subtítulos.',

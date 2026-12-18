@@ -15,6 +15,11 @@ export const CONTENT: ToolPageContent = {
     'Typical jobs are a transkrip wawancara for a thesis or a report, the notes of a kuliah (university lecture) or rapat (meeting), the captions of a video for social media, and a WhatsApp voice note you would rather read than play. A time on every line lets you find a sentence again without listening to the whole file.',
   ],
 
+  workedExample: {
+    title: "Preserve an informal negative",
+    text: "Illustrative example: “Aku nggak bisa datang besok” means the speaker cannot come tomorrow. Keep nggak in a verbatim interview. For formal notes, tidak preserves the negative.",
+  },
+
   sections: [
     {
       title: 'Formal, informal and regional Indonesian',

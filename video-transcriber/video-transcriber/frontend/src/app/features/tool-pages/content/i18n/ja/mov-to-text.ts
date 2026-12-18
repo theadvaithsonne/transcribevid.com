@@ -46,6 +46,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "MOVでインタビューの音声トラックを選ぶ",
+    text: "インタビューと解説が別トラックにある場合は、再生ソフトでインタビューを確認し、必要ならその音声だけを抽出します。元の時間基準を保ちます。",
+  },
+
   howTitle: 'MOVをテキストに変換する方法',
   howToDescription:
     'MOV動画を追加し、話されている言語と品質を選び、文字起こしの完了を待ってダウンロードします。',

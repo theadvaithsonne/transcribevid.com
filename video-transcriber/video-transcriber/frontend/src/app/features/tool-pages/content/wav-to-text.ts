@@ -17,6 +17,11 @@ export const CONTENT: ToolPageContent = {
     'The catch is size. One hour of CD-quality stereo WAV is about 635 MB. Here that matters less: the file is read in your browser and never uploaded, so there is no upload to wait for. Very long files need enough free memory on your device.',
   ],
 
+  workedExample: {
+    title: "Handle a stereo interview with separate microphones",
+    text: "If the interviewer is on the left and the guest is on the right, export each channel as mono before transcription. Label each draft by speaker and merge the lines by timestamp.",
+  },
+
   sections: [
     {
       title: 'Where WAV recordings come from',

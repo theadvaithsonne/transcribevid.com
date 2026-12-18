@@ -13,6 +13,11 @@ export const CONTENT: ToolPageContent = {
     'French spelling is full of silent letters and look-alike words, which is why a transcript with a time on every line is useful: you can check the doubtful spots against the audio without listening to the whole recording again. The usual material is a cours at university, an interview for research, a podcast, a news or documentary clip, or a meeting at work.',
   ],
 
+  workedExample: {
+    title: "Use the surrounding words to check plurals",
+    text: "Illustrative example: in “Les dossiers sont prêts,” the endings of dossiers and prêts are hard to hear. Les and sont establish the plural, so check the whole clause.",
+  },
+
   sections: [
     {
       title: 'Varieties of French',

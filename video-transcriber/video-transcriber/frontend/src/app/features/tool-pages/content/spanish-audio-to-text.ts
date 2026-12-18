@@ -13,6 +13,11 @@ export const CONTENT: ToolPageContent = {
     'The recordings people bring to a Spanish transcriber are very varied. Some are planned and well recorded: a class, a conference, an interview for a thesis, an episode of a podcast. Others are casual: a nota de voz sent through a chat app, a phone call, a family video. A transcript turns any of them into searchable text with a time on every line, and into SRT or VTT subtítulos you can add to a video.',
   ],
 
+  workedExample: {
+    title: "Listen for a missing negative",
+    text: "Illustrative example: “No lo envíes hasta el jueves” tells someone to wait until Thursday. Replay the line if the draft omits no, since the omission reverses the instruction.",
+  },
+
   sections: [
     {
       title: 'Accents and varieties of Spanish',

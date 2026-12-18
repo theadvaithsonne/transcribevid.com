@@ -46,6 +46,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "Scegli la traccia dell’intervista nel MOV",
+    text: "Se il file contiene anche un commento separato, individua la traccia dell’intervista nel lettore ed esportala da sola se necessario. Conserva il riferimento temporale originale.",
+  },
+
   howTitle: 'Come convertire un MOV in testo',
   howToDescription:
     'Aggiungi il video MOV, scegli la lingua parlata e la qualità, attendi la trascrizione e scaricala.',

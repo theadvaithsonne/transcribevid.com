@@ -15,6 +15,11 @@ export const CONTENT: ToolPageContent = {
     'Thai is written with no spaces between words, which makes it harder to measure and to read back. We counted errors by characters rather than words, and the sections below say what to check before you use the text.',
   ],
 
+  workedExample: {
+    title: "Split a subtitle between phrases",
+    text: "Illustrative example: in “พรุ่งนี้ประชุมตอนเก้าโมง,” keep “ตอนเก้าโมง” together if you split the cue. Replay the time and preview the result in your subtitle player.",
+  },
+
   sections: [
     {
       title: 'What to check in Thai text',

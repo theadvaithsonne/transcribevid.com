@@ -17,6 +17,11 @@ export const CONTENT: ToolPageContent = {
     'Many tools and websites do not accept these files, so people end up searching for a converter. You do not need one. Add the OGG or Opus file as it is: it is read on your own device and never uploaded, and the words come back with timestamps that you can edit and download.',
   ],
 
+  workedExample: {
+    title: "Check a short forwarded voice note",
+    text: "If the draft says “meet at platform four,” replay the platform number before copying the line. If your player identifies Opus audio, keep the original file; changing its extension does not change its codec.",
+  },
+
   sections: [
     {
       title: 'Where OGG and Opus files come from',

@@ -69,6 +69,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "Comparer le sous-titre anglais à l’original",
+    text: "Exemple : « No lo envíes hasta el jueves » signifie « Don’t send it until Thursday ». Réécoutez la phrase si le brouillon omet la négation ou change le jour.",
+  },
+
   howTitle: 'Comment traduire la parole en anglais',
   howToDescription:
     'Ajoutez un fichier vidéo ou audio dans une autre langue, vérifiez que Traduire en anglais est sélectionné, attendez le texte anglais et téléchargez-le.',

@@ -47,6 +47,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "Eine iPhone-Sprachmemo prüfen",
+    text: "Teile die Originalaufnahme in der Dateien-App und wähle sie hier aus. Höre Namen und Uhrzeit noch einmal ab, bevor du aus der Aussage eine Aufgabe machst.",
+  },
+
   howTitle: 'So machen Sie aus einer M4A-Datei Text',
   howToDescription:
     'Fügen Sie die M4A-Datei hinzu, wählen Sie die gesprochene Sprache, warten Sie auf das Transkript und laden Sie es als Text herunter.',

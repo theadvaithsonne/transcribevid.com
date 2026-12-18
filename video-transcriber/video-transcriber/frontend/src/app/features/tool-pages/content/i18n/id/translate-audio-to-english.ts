@@ -69,6 +69,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "Cocokkan takarir Inggris dengan rekaman asli",
+    text: "Contoh: “No lo envíes hasta el jueves” berarti “Don’t send it until Thursday”. Putar ulang jika draf menghilangkan kata larangan atau mengganti harinya.",
+  },
+
   howTitle: 'Cara menerjemahkan ucapan ke bahasa Inggris',
   howToDescription:
     'Tambahkan file video atau audio dalam bahasa lain, pastikan Terjemahkan ke bahasa Inggris dipilih, tunggu teks bahasa Inggrisnya, lalu unduh.',

@@ -48,6 +48,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "Separe os microfones de uma entrevista estéreo",
+    text: "Se as perguntas estiverem no canal esquerdo e as respostas no direito, exporte cada canal como WAV mono. Identifique quem fala em cada rascunho e junte os trechos pelas marcas de tempo.",
+  },
+
   howTitle: 'Como converter um arquivo WAV em texto',
   howToDescription:
     'Adicione o arquivo WAV, escolha o idioma falado e a qualidade, aguarde a transcrição e baixe-a como texto ou legendas.',

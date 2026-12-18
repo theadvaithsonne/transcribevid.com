@@ -46,6 +46,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "Choisir la piste de l’interview dans un MOV",
+    text: "Si le MOV contient l’interview et un commentaire séparé, repérez la piste de l’interview dans un lecteur et exportez-la seule si nécessaire. Conservez son repère temporel d’origine.",
+  },
+
   howTitle: 'Comment convertir un MOV en texte',
   howToDescription:
     'Ajoutez la vidéo MOV, choisissez la langue parlée et la qualité, attendez la transcription et téléchargez-la.',

@@ -47,6 +47,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "아이폰 음성 메모 확인하기",
+    text: "원본 녹음을 파일 앱으로 공유한 뒤 여기서 선택하세요. 할 일을 기록하기 전에 이름과 시간을 다시 들으세요.",
+  },
+
   howTitle: 'M4A를 텍스트로 변환하는 방법',
   howToDescription:
     'M4A 파일을 추가하고 사용된 언어를 선택한 다음, 변환이 끝나기를 기다렸다가 텍스트로 다운로드합니다.',

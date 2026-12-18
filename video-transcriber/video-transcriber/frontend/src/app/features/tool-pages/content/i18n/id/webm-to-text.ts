@@ -43,6 +43,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "Pastikan mikrofon ikut direkam",
+    text: "Putar bagian saat pembicara berbicara. Jika hanya suara sistem yang terdengar, periksa input mikrofon perekam. Tambahkan narasi pada video bisu sebelum membuat takarir.",
+  },
+
   howTitle: 'Cara mengubah WebM ke teks',
   howToDescription:
     'Tambahkan file WebM, pilih bahasa yang diucapkan, periksa barisnya, lalu unduh transkrip sebagai teks atau subtitle WebVTT.',

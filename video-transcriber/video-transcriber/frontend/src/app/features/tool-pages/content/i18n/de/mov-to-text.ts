@@ -46,6 +46,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "Die Interviewspur einer MOV-Datei wählen",
+    text: "Enthält die MOV-Datei das Interview und einen separaten Kommentar, erkenne die Interviewspur im Player und exportiere sie bei Bedarf einzeln. Behalte den ursprünglichen Zeitbezug für die Untertitel bei.",
+  },
+
   howTitle: 'So wandeln Sie eine MOV-Datei in Text um',
   howToDescription:
     'Fügen Sie das MOV-Video hinzu, wählen Sie gesprochene Sprache und Qualität, warten Sie auf das Transkript und laden Sie es herunter.',

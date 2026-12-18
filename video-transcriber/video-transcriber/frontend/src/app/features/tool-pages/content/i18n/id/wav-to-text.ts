@@ -48,6 +48,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "Pisahkan mikrofon pada wawancara stereo",
+    text: "Jika pewawancara terdengar di kiri dan narasumber di kanan, ekspor tiap kanal sebagai WAV mono. Beri nama pembicara pada setiap draf dan gabungkan menurut penanda waktunya.",
+  },
+
   howTitle: 'Cara mengubah file WAV ke teks',
   howToDescription:
     'Tambahkan file WAV, pilih bahasa yang diucapkan dan kualitasnya, tunggu transkripnya selesai, lalu unduh sebagai teks atau subtitle.',

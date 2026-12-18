@@ -15,6 +15,11 @@ export const CONTENT: ToolPageContent = {
     'Vietnamese is a middle case in our measurements: far better than Hindi on the smaller model, and clearly good on the larger one. The tone marks are where mistakes hide, so the sections below say what to check.',
   ],
 
+  workedExample: {
+    title: "Check the accents in a destination",
+    text: "Illustrative example: “Tôi sẽ đến Đà Nẵng lúc tám giờ” includes a destination and a time. Replay Đà Nẵng and tám giờ before publishing the caption.",
+  },
+
   sections: [
     {
       title: 'The tone marks and letters to check',

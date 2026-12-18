@@ -43,6 +43,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "マイクの音が入っているかを確認する",
+    text: "話者が話す場面を再生します。システム音だけなら録画ソフトのマイク入力を確認します。無音の動画には先にナレーションを加えます。",
+  },
+
   howTitle: 'WebMをテキストに変換する方法',
   howToDescription:
     'WebMファイルを追加し、話されている言語を選び、行を確認して、文字起こしをテキストまたはWebVTT字幕としてダウンロードします。',

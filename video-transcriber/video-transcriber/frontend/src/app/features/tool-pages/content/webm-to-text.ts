@@ -13,6 +13,11 @@ export const CONTENT: ToolPageContent = {
     'Opus, the sound format most WebM files use, was designed for voice, which makes these recordings a good source for a transcript. The result is text with a time on every line, ready to search, quote or turn into subtitles.',
   ],
 
+  workedExample: {
+    title: "Check whether the microphone was recorded",
+    text: "Play a section where the presenter is speaking. If you hear only system sounds, check the source recorder’s microphone input. A silent demo needs narration before spoken captions can be made.",
+  },
+
   sections: [
     {
       title: 'Where WebM files come from',

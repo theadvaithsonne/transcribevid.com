@@ -15,6 +15,11 @@ export const CONTENT: ToolPageContent = {
     'Of the languages we measured, Turkish is one of the easier ones for a recogniser, because its spelling follows its sound closely. That does not make the transcript perfect: Turkish adds endings to words until they are very long, and a few letters are easy to confuse, so the sections below say what to check.',
   ],
 
+  workedExample: {
+    title: "Check a place name with a suffix",
+    text: "Illustrative example: in “İzmir’e yarın varacağız,” keep the apostrophe before the suffix. Check the dotted capital İ when correcting the place name.",
+  },
+
   sections: [
     {
       title: 'The letters and endings to check',

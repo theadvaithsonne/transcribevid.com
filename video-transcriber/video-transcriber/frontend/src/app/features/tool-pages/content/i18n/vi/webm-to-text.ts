@@ -43,6 +43,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "Kiểm tra mic có được thu âm không",
+    text: "Phát đoạn người thuyết trình đang nói. Nếu chỉ nghe tiếng hệ thống, hãy kiểm tra đầu vào mic của trình ghi. Video im lặng cần có lời thuyết minh trước khi làm phụ đề.",
+  },
+
   howTitle: 'Cách chuyển tệp WebM thành văn bản',
   howToDescription:
     'Thêm tệp WebM, chọn ngôn ngữ được nói, kiểm tra các dòng và tải bản gỡ băng về dưới dạng văn bản hoặc phụ đề WebVTT.',

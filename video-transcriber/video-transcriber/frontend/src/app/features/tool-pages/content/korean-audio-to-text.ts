@@ -15,6 +15,11 @@ export const CONTENT: ToolPageContent = {
     'Korean is one of the harder languages we measured. Even the larger model gets about 24 words in 100 wrong on clean speech, and part of that is spacing rather than wrong words. Treat the result as a good first draft that you correct while you listen, and read the sections below for what to look at.',
   ],
 
+  workedExample: {
+    title: "Keep the original level of formality",
+    text: "Illustrative example: “자료를 보내 주세요” is a polite request. Keep its polite ending in a verbatim transcript and replay technical terms or names separately.",
+  },
+
   sections: [
     {
       title: 'Spacing, endings and speech levels to check',

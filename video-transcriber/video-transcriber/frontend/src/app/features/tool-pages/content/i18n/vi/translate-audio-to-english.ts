@@ -69,6 +69,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "Đối chiếu phụ đề tiếng Anh với bản gốc",
+    text: "Ví dụ: “No lo envíes hasta el jueves” nghĩa là “Don’t send it until Thursday”. Nếu bản nháp bỏ mất lời phủ định hoặc đổi ngày, hãy nghe lại cả câu.",
+  },
+
   howTitle: 'Cách dịch lời nói sang tiếng Anh',
   howToDescription:
     'Thêm một tệp video hoặc âm thanh bằng ngôn ngữ khác, kiểm tra rằng Dịch sang tiếng Anh đã được chọn, chờ văn bản tiếng Anh và tải về.',

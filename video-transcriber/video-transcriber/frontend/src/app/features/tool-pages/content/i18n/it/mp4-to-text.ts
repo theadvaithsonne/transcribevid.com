@@ -13,6 +13,11 @@ export const CONTENT: ToolPageContent = {
     'Si adatta alle registrazioni che nascono già come MP4, come video del telefono, riunioni Zoom o Teams salvate, registrazioni dello schermo, webinar e registrazioni di lezioni. Il risultato è testo con un orario su ogni riga, pronto da cercare o da trasformare in sottotitoli.',
   ],
 
+  workedExample: {
+    title: "Sottotitola le parole pronunciate",
+    text: "Se chi parla dice «apri Impostazioni» mentre si vede il menu Privacy, lascia le parole pronunciate nel sottotitolo e annota lo schermo a parte. Esporta il file SRT e controlla il tempo nell’editor.",
+  },
+
   howTitle: 'Come convertire un MP4 in testo',
   howToDescription:
     "Carica l'MP4, scegli la lingua parlata e la qualità, attendi la trascrizione e scaricala.",

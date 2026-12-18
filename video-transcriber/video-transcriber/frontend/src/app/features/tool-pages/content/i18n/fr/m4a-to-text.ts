@@ -47,6 +47,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "Relire un mémo vocal d’iPhone",
+    text: "Partagez l’enregistrement original vers Fichiers, puis sélectionnez-le ici. Réécoutez le nom et l’heure avant de noter la tâche.",
+  },
+
   howTitle: 'Comment transformer un M4A en texte',
   howToDescription:
     'Ajoutez le fichier M4A, choisissez la langue parlée, attendez la transcription et téléchargez-la sous forme de texte.',

@@ -13,6 +13,11 @@ export const CONTENT: ToolPageContent = {
     'German recordings tend to be long and formal: a Vorlesung (university lecture), an interview for research or journalism, a works meeting, a podcast. A transcript with a time on every line turns an hour of speech into text you can search and quote, and into SRT or VTT Untertitel for a video.',
   ],
 
+  workedExample: {
+    title: "Restore a compound in a training caption",
+    text: "If a draft splits “Datenschutzbeauftragte” into multiple words, replay the segment. Use your organization’s spelling and preview the long word in the subtitle player before publishing.",
+  },
+
   sections: [
     {
       title: 'Standard German, Austrian German and Swiss dialects',

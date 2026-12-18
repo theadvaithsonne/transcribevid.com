@@ -47,6 +47,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "Revise uma gravação do iPhone",
+    text: "Compartilhe a gravação original com o app Arquivos e selecione-a aqui. Volte a ouvir o nome e a hora antes de registar a tarefa.",
+  },
+
   howTitle: 'Como transformar um M4A em texto',
   howToDescription:
     'Adicione o arquivo M4A, escolha o idioma falado, aguarde a transcrição e baixe-a como texto.',

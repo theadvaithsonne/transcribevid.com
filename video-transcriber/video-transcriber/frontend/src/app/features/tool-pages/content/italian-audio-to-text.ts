@@ -15,6 +15,11 @@ export const CONTENT: ToolPageContent = {
     'In our measurements Italian is the language a recogniser handles best: with the larger model it had the lowest error rate of the 16 languages we tested. That was read speech in a quiet room, so a real recording will do worse, and the sections below say what to check.',
   ],
 
+  workedExample: {
+    title: "Proofread a timestamped question",
+    text: "Illustrative example: “È pronto il caffè?” uses È for “is” and an accent in caffè. If the draft reads “E pronto,” replay the question before deciding whether you heard è or the conjunction e.",
+  },
+
   sections: [
     {
       title: 'The accents and small words to check',

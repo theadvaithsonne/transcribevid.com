@@ -46,6 +46,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "Escolha a faixa da entrevista no MOV",
+    text: "Se o MOV tiver uma entrevista e um comentário separado, identifique a faixa da entrevista no player e exporte só essa faixa se necessário. Preserve a referência temporal original.",
+  },
+
   howTitle: 'Como converter um MOV em texto',
   howToDescription:
     'Adicione o vídeo MOV, escolha o idioma falado e a qualidade, aguarde a transcrição e baixe-a.',

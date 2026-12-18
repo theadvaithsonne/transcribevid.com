@@ -15,6 +15,11 @@ export const CONTENT: ToolPageContent = {
     'We would rather tell you the truth than promise a perfect transcript. In our own tests Bengali was the weakest of 16 languages, far behind Spanish or Japanese. It can still help with a short, clear clip, and the timestamps make it easier to find your place while you correct the text, but for a long recording it may not save you time. The figures are below, so you can decide before you start.',
   ],
 
+  workedExample: {
+    title: "Check a spoken amount",
+    text: "Illustrative example: “মোট দাম এক হাজার পাঁচশ টাকা” gives a total of 1,500 taka. Replay the entire amount before converting the spoken words into digits.",
+  },
+
   sections: [
     {
       title: 'How accurate is Bengali transcription here?',

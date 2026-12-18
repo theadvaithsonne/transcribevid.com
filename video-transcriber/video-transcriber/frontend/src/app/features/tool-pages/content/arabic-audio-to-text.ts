@@ -15,6 +15,11 @@ export const CONTENT: ToolPageContent = {
     'Written Arabic is nearly the same everywhere (Modern Standard Arabic), but spoken Arabic is not. A news bulletin is in Modern Standard Arabic, while a chat between friends in Cairo, Riyadh, Beirut or Casablanca is in a local dialect. A speech recogniser is strongest on the first and weaker on the second, so it helps to know which one you have before you start.',
   ],
 
+  workedExample: {
+    title: "Preview a time in a right-to-left caption",
+    text: "Illustrative example: “الموعد يوم الخميس الساعة ١٠:٣٠” contains a time inside Arabic text. Replay the time and verify that its digits and colon display in order in your player.",
+  },
+
   sections: [
     {
       title: 'Modern Standard Arabic and the dialects',

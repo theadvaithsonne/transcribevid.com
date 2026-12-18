@@ -46,6 +46,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "MOV dosyasında görüşme parçasını seçin",
+    text: "Görüşme ve yorum ayrı parçalardaysa oynatıcıda görüşme parçasını bulun ve gerekirse tek başına dışa aktarın. Orijinal zaman referansını koruyun.",
+  },
+
   howTitle: 'MOV yazıya nasıl çevrilir',
   howToDescription:
     'MOV videoyu ekleyin, konuşulan dili ve kaliteyi seçin, transkriptin hazırlanmasını bekleyin ve indirin.',

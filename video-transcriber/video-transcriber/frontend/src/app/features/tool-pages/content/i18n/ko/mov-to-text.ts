@@ -46,6 +46,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "MOV에서 인터뷰 오디오 선택하기",
+    text: "인터뷰와 해설이 별도 트랙에 있다면 플레이어에서 인터뷰 트랙을 확인하고 필요하면 따로 내보내세요. 원래 시간 기준을 유지하세요.",
+  },
+
   howTitle: 'MOV를 텍스트로 변환하는 방법',
   howToDescription:
     'MOV 동영상을 추가하고 사용된 언어와 품질을 선택한 다음, 변환이 끝나기를 기다렸다가 다운로드합니다.',

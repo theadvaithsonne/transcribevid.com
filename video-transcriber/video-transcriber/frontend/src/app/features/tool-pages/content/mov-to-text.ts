@@ -13,6 +13,11 @@ export const CONTENT: ToolPageContent = {
     'MOV files are often big, because phones and cameras record at high quality. You do not have to shrink or convert yours. The quickest route from the camera roll to a transcript is to add the file as it is.',
   ],
 
+  workedExample: {
+    title: "Choose the interview track, not the commentary",
+    text: "If a MOV contains an interview and a commentary track, identify the intended interview track in a player. Export that audio separately if needed and keep its original time origin so cues align with the video.",
+  },
+
   sections: [
     {
       title: 'Where MOV files come from',

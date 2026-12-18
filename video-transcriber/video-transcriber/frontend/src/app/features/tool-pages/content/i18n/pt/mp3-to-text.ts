@@ -17,6 +17,11 @@ export const CONTENT: ToolPageContent = {
     'Uma transcrição permite procurar uma frase em um episódio longo, citar um entrevistado com exatidão, escrever as notas do episódio sem ouvir tudo de novo ou manter um registro escrito de uma palestra ou mensagem de voz.',
   ],
 
+  workedExample: {
+    title: "Verifique a quantidade em uma mensagem de voz",
+    text: "Se o rascunho indicar «cinquenta cópias» e você tiver ouvido «quinze», volte a ouvir a frase a partir da marca de tempo antes de copiar a instrução.",
+  },
+
   howTitle: 'Como converter um MP3 em texto',
   howToDescription:
     'Envie o MP3, escolha o idioma falado, aguarde a transcrição e baixe-a como texto ou legendas.',

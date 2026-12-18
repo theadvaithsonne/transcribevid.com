@@ -47,6 +47,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "Revisa una nota de voz del iPhone",
+    text: "Comparte la grabación original en Archivos y selecciónala aquí. Vuelve a escuchar el nombre y la hora antes de anotar la tarea.",
+  },
+
   howTitle: 'Cómo convertir un M4A en texto',
   howToDescription:
     'Añade el archivo M4A, elige el idioma hablado, espera la transcripción y descárgala como texto.',

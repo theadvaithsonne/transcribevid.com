@@ -13,6 +13,11 @@ export const CONTENT: ToolPageContent = {
     'English is the only language it translates into. There is no translation into French, Hindi or any other language, and written text is not translated: only the speech in the recording. This page starts the uploader with Output set to Translate to English and the spoken language left on Detect automatically.',
   ],
 
+  workedExample: {
+    title: "Check an English subtitle against the source",
+    text: "Illustrative example: Spanish “No lo envíes hasta el jueves” means “Don’t send it until Thursday.” Replay the whole sentence if the English draft drops the negative or changes the day.",
+  },
+
   sections: [
     {
       title: 'How reliable the English is, and what to check',

@@ -17,6 +17,11 @@ export const CONTENT: ToolPageContent = {
     'The first audio track your browser can read is the one that is transcribed: a first track in AC-3 or DTS is skipped when a later track is in AAC, Opus or MP3. For a screen recording or a talk that is the whole story. For a film with several dubbed languages, save the track you want as its own file, or make sure it comes first and is in a format the browser reads.',
   ],
 
+  workedExample: {
+    title: "Find the dub in a file with several tracks",
+    text: "If the MKV has a dub and an original-language track, preview both before extracting the one you want. Existing subtitle text may refer to a different audio version, so verify it before using it as a reference.",
+  },
+
   sections: [
     {
       title: 'What is inside your MKV',

@@ -69,6 +69,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "영어 자막을 원문과 대조하기",
+    text: "예: “No lo envíes hasta el jueves”는 “Don’t send it until Thursday”라는 뜻입니다. 부정 표현이 빠지거나 요일이 바뀌면 문장 전체를 다시 들으세요.",
+  },
+
   howTitle: '음성을 영어로 번역하는 방법',
   howToDescription:
     '다른 언어로 된 동영상이나 오디오 파일을 추가하고, 영어로 번역이 선택되어 있는지 확인한 다음, 영어 텍스트가 나오기를 기다렸다가 다운로드합니다.',

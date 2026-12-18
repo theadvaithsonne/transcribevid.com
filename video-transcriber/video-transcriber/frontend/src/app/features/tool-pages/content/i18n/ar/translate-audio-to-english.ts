@@ -69,6 +69,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "راجع الترجمة الإنجليزية مع الأصل",
+    text: "مثال توضيحي: «No lo envíes hasta el jueves» تعني «Don’t send it until Thursday». أعد الاستماع إذا سقط النفي أو تغير اليوم.",
+  },
+
   howTitle: 'كيف تترجم الكلام إلى الإنجليزية',
   howToDescription:
     'أضِف ملف فيديو أو صوت بلغة أخرى وتأكد من تحديد «ترجمة إلى الإنجليزية» وانتظر النص الإنجليزي ونزّله.',

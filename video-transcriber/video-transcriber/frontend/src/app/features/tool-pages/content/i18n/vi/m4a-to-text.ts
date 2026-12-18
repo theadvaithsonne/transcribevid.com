@@ -47,6 +47,11 @@ export const CONTENT: ToolPageContent = {
     },
   ],
 
+  workedExample: {
+    title: "Rà lại ghi âm giọng nói trên iPhone",
+    text: "Chia sẻ bản ghi gốc sang ứng dụng Tệp rồi chọn tại đây. Nghe lại tên và giờ trước khi ghi thành việc cần làm.",
+  },
+
   howTitle: 'Cách chuyển tệp M4A thành văn bản',
   howToDescription:
     'Thêm tệp M4A, chọn ngôn ngữ được nói, chờ bản gỡ băng và tải về dưới dạng văn bản.',

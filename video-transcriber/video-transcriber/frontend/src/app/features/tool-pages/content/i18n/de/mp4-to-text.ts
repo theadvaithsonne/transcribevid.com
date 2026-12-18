@@ -13,6 +13,11 @@ export const CONTENT: ToolPageContent = {
     'Das passt zu Aufnahmen, die ohnehin als MP4 vorliegen, etwa Handyvideos, gespeicherte Zoom- oder Teams-Meetings, Bildschirmaufnahmen, Webinare und Vorlesungsaufzeichnungen. Das Ergebnis ist Text mit einer Uhrzeit in jeder Zeile, bereit zum Durchsuchen oder zum Umwandeln in Untertitel.',
   ],
 
+  workedExample: {
+    title: "Den gesprochenen Satz untertiteln",
+    text: "Sagt die Sprecherin „Öffne die Einstellungen“, während im Bild das Datenschutzmenü zu sehen ist, gehört der gesprochene Satz in den Untertitel. Halte Bilddetails separat fest und prüfe die exportierte SRT-Datei im Editor.",
+  },
+
   howTitle: 'So wandeln Sie eine MP4-Datei in Text um',
   howToDescription:
     'Laden Sie die MP4-Datei hoch, wählen Sie gesprochene Sprache und Qualität, warten Sie auf das Transkript und laden Sie es herunter.',

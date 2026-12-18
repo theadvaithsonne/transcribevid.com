@@ -13,6 +13,11 @@ export const CONTENT: ToolPageContent = {
     'Va bien con grabaciones que ya vienen en MP4, como videos del teléfono, reuniones de Zoom o Teams guardadas, capturas de pantalla, seminarios web y grabaciones de clases. El resultado es texto con la hora en cada línea, listo para buscar o convertir en subtítulos.',
   ],
 
+  workedExample: {
+    title: "Subtitula la instrucción que se oye",
+    text: "Si la persona dice «abre Ajustes» mientras se ve el menú Privacidad, conserva lo que dice en el subtítulo y anota lo que se ve por separado. Exporta el SRT y revisa el momento del subtítulo en tu editor.",
+  },
+
   howTitle: 'Cómo convertir un MP4 a texto',
   howToDescription:
     'Sube el MP4, elige el idioma hablado y la calidad, espera la transcripción y descárgala.',
