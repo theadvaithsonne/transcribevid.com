@@ -254,6 +254,7 @@ def test_about_and_contact_are_pages_of_their_own(dist, client):
     ("transcribe-video-to-text", "video-to-text"),
     ("whisper-online", "guides/what-is-whisper"),
     ("speech-to-text", "voice-recording-to-text"),
+    ("en", ""),
 ])
 def test_merged_tools_redirect_permanently(dist, client, old, new):
     for suffix in ("", "/"):

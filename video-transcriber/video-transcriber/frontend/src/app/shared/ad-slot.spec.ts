@@ -242,7 +242,7 @@ describe('AdSlot', () => {
       expect(note()).toBe(HOUSE_NOTE);
     });
 
-    it('filled: "Advertisement" labels the box and the note goes', async () => {
+    it('filled: "Advertisements" labels the box and the note goes', async () => {
       await setup();
       expect(note()).toBeNull(); // pending: neither note nor label
       ins()[0].setAttribute('data-ad-status', 'filled');

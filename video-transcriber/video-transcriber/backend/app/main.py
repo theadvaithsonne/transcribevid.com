@@ -78,6 +78,7 @@ APP_PAGES = (
 # Old addresses of pages that moved: one permanent redirect (301) to the new address, so links and search engines move
 # along at once. Empty since /about became a page of its own again (it used to point at /how-it-works).
 MOVED: dict[str, str] = {
+    "en": "",
     "speech-to-text": "voice-recording-to-text",
     "whisper-online": "guides/what-is-whisper",
     "podcast-to-text": "podcast-transcript-generator",

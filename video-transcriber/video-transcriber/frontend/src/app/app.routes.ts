@@ -13,7 +13,7 @@ import { TOOL_PAGES, ToolPageLink, toolRoutePath } from './features/tool-pages/t
 const toolRoute = (t: ToolPageLink): Route => ({
   path: toolRoutePath(t),
   title: t.title,
-  data: { description: t.description, label: t.label, tool: toolRoutePath(t), app: true, ads: true },
+  data: { description: t.description, label: t.label, tool: toolRoutePath(t), app: true },
   resolve: { content: toolContentResolver },
   loadComponent: () => import('./features/tool-pages/tool-page').then((m) => m.ToolPage),
 });
@@ -32,7 +32,7 @@ const guideRoute = (g: GuideLink): Route => ({
  * meta description and `data.noindex` keeps private / admin pages out of search results.
  *
  * `data.ads` marks the pages that may show ads in the edition that has them (core/ads.service.ts): `true` for the
- * information pages (home, how it works, FAQ, the tool pages, the guides). Every
+ * home page and the original guides. Every
  * other page (privacy, terms, logs, 404 and every transcript page: see adsense.md section 5) never shows one. `data.adSlot: 'end'`: the app
  * shell draws that page's in-flow unit (tablet / phone) after the page instead of the page's own template. `adFreeDocument` opens privacy,
  * terms and logs with a full page load once Google's script is in the tab, so those documents never carry it.
@@ -57,7 +57,6 @@ export const appPages: Routes = [
     data: {
       description:
         'How TranscribeVid turns video and audio into accurate, timestamped text in three simple steps, what you get, and tips for the best results.',
-      ads: true,
     },
     loadComponent: () => import('./features/how-it-works/how-it-works').then((m) => m.HowItWorksPage),
   },
@@ -67,7 +66,6 @@ export const appPages: Routes = [
     data: {
       description:
         'Answers to common questions about TranscribeVid: accuracy, languages, supported files and limits, speed, privacy and editing.',
-      ads: true,
     },
     loadComponent: () => import('./features/faq/faq').then((m) => m.FaqPage),
   },
@@ -156,6 +154,7 @@ export const routes: Routes = [
   { path: 'whatsapp-voice-note-to-text', redirectTo: 'whatsapp-voice-message-to-text', pathMatch: 'full' },
   { path: 'podcast-to-text', redirectTo: 'podcast-transcript-generator', pathMatch: 'full' },
   { path: 'whisper-online', redirectTo: 'guides/what-is-whisper', pathMatch: 'full' },
+  { path: 'en', redirectTo: '/', pathMatch: 'full' },
   { path: 'speech-to-text', redirectTo: 'voice-recording-to-text', pathMatch: 'full' },
   ...appPages,
   ...(environment.languages ? localizedRoutes(appPages, { available: AVAILABLE, notFound: notFoundRoute }) : []),

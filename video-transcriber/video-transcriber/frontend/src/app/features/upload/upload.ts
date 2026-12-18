@@ -24,6 +24,7 @@ import { translateDownloadNote } from '../../core/download-note';
 import { ModelPrefetch } from '../../core/transport/model-prefetch';
 
 const KEY = 'vt-options';
+const EXAMPLE_AUDIO = '/examples/report-reminder.wav';
 
 /**
  * Texts that other code produces and this page shows (core/transport and engine/qwen build them as fixed English strings).
@@ -86,6 +87,9 @@ export class UploadPage {
   store = inject(JobsStore);
   site = inject(SiteService);
 
+  readonly exampleAudio = EXAMPLE_AUDIO;
+  readonly loadingExample = signal(false);
+  readonly exampleError = signal(false);
   files = signal<File[]>([]);
   dragging = signal(false);
   uploading = signal(false);
@@ -527,6 +531,25 @@ export class UploadPage {
   }
 
   // ------------------------------------------------------------------ files
+  async loadExample(target: HTMLElement) {
+    if (this.loadingExample() || this.uploading() || this.recording()) return;
+    this.loadingExample.set(true);
+    this.exampleError.set(false);
+    try {
+      const response = await fetch(EXAMPLE_AUDIO, { signal: AbortSignal.timeout(15000) });
+      if (!response.ok) throw new Error('Sample audio unavailable');
+      const audio = await response.blob();
+      if (this.destroyed) return;
+      this.addFiles([new File([audio], 'report-reminder.wav', { type: 'audio/wav', lastModified: 0 })]);
+      target.scrollIntoView({ block: 'start' });
+      target.focus({ preventScroll: true });
+    } catch {
+      if (!this.destroyed) this.exampleError.set(true);
+    } finally {
+      if (!this.destroyed) this.loadingExample.set(false);
+    }
+  }
+
   onPick(ev: Event) {
     const input = ev.target as HTMLInputElement;
     this.addFiles(Array.from(input.files ?? []));

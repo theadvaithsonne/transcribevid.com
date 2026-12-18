@@ -69,7 +69,7 @@ describe('App shell: ads (the static website edition)', () => {
   it('an ad page reserves the right-hand rail (shown from 1100 px by CSS) with the house note while ads are inert', async () => {
     await setup();
     expect(shell().classList).toContain('has-rail');
-    const rail = q('app-ad-rail')!;
+    const rail = q('main app-ad-rail')!;
     expect(rail).not.toBeNull();
     expect(rail.getAttribute('role')).toBe('complementary');
     expect(rail.getAttribute('aria-label')).toBe('Advertisement');
@@ -82,12 +82,12 @@ describe('App shell: ads (the static website edition)', () => {
 
   it('the home page and a finished transcript get their in-flow unit after the page (up to 1000 px)', async () => {
     await setup();
-    const end = q('main app-ad-slot');
+    const end = q('main app-ad-slot.inline');
     expect(end).not.toBeNull();
     expect(end!.classList).toContain('inline');
     expect(end!.classList).toContain('upto-1000');
     await go('/faq'); // its unit is in its own template (not in this fake page)
-    expect(q('main app-ad-slot')).toBeNull();
+    expect(q('main app-ad-slot.inline')).toBeNull();
   });
 
   it('privacy (and every page without the flag): no rail, no unit', async () => {
@@ -102,11 +102,11 @@ describe('App shell: ads (the static website edition)', () => {
     store.jobs.set([makeSummary({ id: 'j1', status: 'running' })]);
     await go('/jobs/j1');
     expect(q('app-ad-rail')).toBeNull();
-    expect(q('main app-ad-slot')).toBeNull();
+    expect(q('main app-ad-slot.inline')).toBeNull();
     store.jobs.set([makeSummary({ id: 'j1', status: 'done' })]);
     fixture.detectChanges();
     expect(q('app-ad-rail')).not.toBeNull();
-    expect(q('main app-ad-slot')).not.toBeNull();
+    expect(q('main app-ad-slot.inline')).not.toBeNull();
   });
 
   it('an edition without ads (local install, self-hosted): no rail, no unit, no consent link, full-width page', async () => {

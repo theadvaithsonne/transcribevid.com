@@ -2,12 +2,7 @@ import { Component, computed, inject } from '@angular/core';
 import { I18nService } from '../i18n/i18n.service';
 import { AdSlot } from './ad-slot';
 
-/**
- * The desktop ad column: the right 20% of the window from 1100 px wide, on ad pages only (the app shell places it in its
- * grid, see app.scss "ad rail"). It sits beside the scrolling page, so the unit stays in view without `position: sticky`;
- * on a window too short for the 600 px unit the slot uses a shorter unit. Below 1100 px it is not shown at all (its slot
- * then has no size and requests nothing); the pages carry one in-flow unit instead.
- */
+/** Desktop ad column inside the page scroller, with space on both sides of the unit. */
 @Component({
   selector: 'app-ad-rail',
   imports: [AdSlot],

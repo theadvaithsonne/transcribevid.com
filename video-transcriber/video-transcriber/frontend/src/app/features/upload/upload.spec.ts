@@ -217,6 +217,21 @@ describe('UploadPage', () => {
     });
   });
 
+  it('adds the public audio sample only once into the normal file picker without starting a job', async () => {
+    setup();
+    const fetchSample = vi.fn().mockResolvedValue(new Response(new Blob(['audio'], { type: 'audio/wav' })));
+    vi.stubGlobal('fetch', fetchSample);
+    fixture.detectChanges();
+    const target = fixture.nativeElement.querySelector('.upload') as HTMLElement;
+    await page.loadExample(target);
+    await page.loadExample(target);
+
+    expect(fetchSample).toHaveBeenCalledWith('/examples/report-reminder.wav', expect.anything());
+    expect(page.files().map((file) => file.name)).toEqual(['report-reminder.wav']);
+    expect(page.loadingExample()).toBe(false);
+    ctl.expectNone((request) => request.method === 'POST' && request.url === '/api/jobs');
+  });
+
   describe('upload lifecycle', () => {
     it('shows success for a moment, then opens the new transcript and clears the list', () => {
       setup();

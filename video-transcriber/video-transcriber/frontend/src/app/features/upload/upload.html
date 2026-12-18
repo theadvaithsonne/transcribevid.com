@@ -1,4 +1,4 @@
-<div class="page upload" [class.ready]="files().length > 0">
+<div class="page upload" #sampleTarget tabindex="-1" [class.ready]="files().length > 0">
   <header class="hero">
     <h1 class="page-title">{{ 'Video to text: transcribe a video or audio file' | t }}</h1>
     <ul class="trust" [attr.aria-label]="'Free, unlimited, and no login needed' | t">
@@ -250,9 +250,16 @@
     <section aria-labelledby="home-example-title">
       <h2 class="section-title" id="home-example-title">Listen to a transcription example</h2>
       <p>This short sample uses a synthetic voice. Play the audio and compare it with the timestamped text.</p>
-      <audio controls preload="none" src="/examples/report-reminder.wav" aria-label="Report reminder sample"></audio>
+      <audio controls preload="none" [src]="exampleAudio" aria-label="Report reminder sample"></audio>
       <p><time datetime="PT0S">0:00</time> Please remember to submit your report by Friday, April 12th, and send a copy to the finance team.</p>
-      <p><a href="/examples/report-reminder.srt" download>Download the sample SRT</a></p>
+      <p>Load the sample to try the same editor and export options you get with your own recordings. The first transcription may download the speech model.</p>
+      <button type="button" class="btn ghost" (click)="loadExample(sampleTarget)" [disabled]="loadingExample() || uploading() || recording()">
+        {{ loadingExample() ? 'Loading sample…' : 'Load sample in transcriber' }}
+      </button>
+      @if (exampleError()) {
+        <p role="alert">The sample could not be loaded. Try again or download the audio below.</p>
+      }
+      <p><a [href]="exampleAudio" download>Download the sample audio</a> · <a href="/examples/report-reminder.srt" download>Download the reference SRT</a></p>
     </section>
   }
   <h2 class="section-title">{{ info.stepsTitle | t }}</h2>

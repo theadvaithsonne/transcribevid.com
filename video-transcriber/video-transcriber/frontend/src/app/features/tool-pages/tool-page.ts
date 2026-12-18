@@ -12,7 +12,6 @@ import { ResultFigure } from '../../shared/result-figure';
 import { ToolDrop } from './tool-drop';
 import { ToolFaq, ToolPageContent, ToolSection, ToolStep, ToolTip } from './tool-page.model';
 import { TOOL_PAGES } from './tool-pages.list';
-import { AdSlot } from '../../shared/ad-slot';
 
 /** The text of a page as one edition reads it: the in-browser edition takes each item's `browser` variant where there is one. */
 export function editionText(c: ToolPageContent, inBrowser: boolean) {
@@ -52,7 +51,7 @@ export const DEFAULT_LIMITS = `Up to ${fmtBytesShort(PUBLIC_DEFAULTS.maxUploadMb
  */
 @Component({
   selector: 'app-tool-page',
-  imports: [RouterLink, FreeChips, RelatedTools, ResultFigure, ToolDrop, AdSlot, TPipe, LocalePathPipe],
+  imports: [RouterLink, FreeChips, RelatedTools, ResultFigure, ToolDrop, TPipe, LocalePathPipe],
   templateUrl: './tool-page.html',
   styleUrl: './tool-page.scss',
 })

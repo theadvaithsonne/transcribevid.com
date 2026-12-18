@@ -139,7 +139,7 @@ export const CONTENT: GuideContent = {
         },
         {
           title: 'Start a transcription',
-          text: 'Add a file and press Transcribe. Keep the Network tab visible.',
+          text: 'For a repeatable check, choose Load sample in transcriber on the homepage. With the sample selected, clear the Network log, press Transcribe and inspect any requests with a POST method. The sample is a public WAV file. You can run the check before opening a private recording.',
         },
         {
           title: 'Watch what comes in',

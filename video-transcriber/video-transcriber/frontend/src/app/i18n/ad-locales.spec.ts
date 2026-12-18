@@ -57,13 +57,10 @@ describe('which languages may show ads (AD_LOCALES)', () => {
     expect(checked).toBeGreaterThan(400);
   });
 
-  it('the English ad pages are still ad pages: home, how it works, FAQ, the tool pages and the guides', () => {
+  it('only the English homepage and guides allow ads', () => {
     const adPaths = appPages.filter((r) => r.data?.['ads'] === true).map((r) => r.path);
     expect(adPaths).toContain('');
-    expect(adPaths).toContain('how-it-works');
-    expect(adPaths).toContain('faq');
-    expect(adPaths).toContain('video-to-text');
     expect(adPaths).toContain('guides/how-to-transcribe-video-to-text');
-    expect(adPaths.length).toBeGreaterThan(45);
+    expect(adPaths.every((path) => path === '' || path?.startsWith('guides/'))).toBe(true);
   });
 });

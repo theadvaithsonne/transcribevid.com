@@ -109,6 +109,7 @@ describe('routes', () => {
         'whatsapp-voice-note-to-text',
         'podcast-to-text',
         'whisper-online',
+        'en',
         'speech-to-text',
         '',
         'jobs/:id',
@@ -162,9 +163,9 @@ describe('routes', () => {
       for (const r of routes.filter((x) => !x.redirectTo)) expect(typeof r.loadComponent, r.path).toBe('function');
     });
 
-    it('ads: only home, how it works, FAQ, the tool pages and the guides are ad pages; a transcript never (adsense.md 5 and 16)', () => {
+    it('ads: only the homepage and guides are ad pages', () => {
       const flag = (path: string) => (routes.find((r) => r.path === path)?.data as { ads?: unknown } | undefined)?.ads;
-      const adPages = ['', 'how-it-works', 'faq', ...TOOL_PAGES.map((t) => t.path.slice(1)), ...GUIDES.map(guideRoutePath)];
+      const adPages = ['', ...GUIDES.map(guideRoutePath)];
       for (const r of routes) {
         const f = (r.data as { ads?: unknown } | undefined)?.ads;
         if (adPages.includes(r.path!)) expect(f, r.path).toBe(true);

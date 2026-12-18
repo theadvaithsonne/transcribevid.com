@@ -127,6 +127,9 @@ const REDIRECTS_BASE = `# TranscribeVid on Cloudflare Pages. Written by scripts/
 
 # Client-only app routes answered 200 with the client shell. The target MUST be the extension-less /index.csr:
 # a target ending in .html answers a 308 instead of rewriting, and /x/index.html targets are rejected by wrangler.
+/en / 301
+/en/ / 301
+
 /logs /index.csr 200
 
 # A visitor's own transcript page: exactly one segment, e.g. /jobs/abc123 (deeper paths and /jobs stay 404).
@@ -182,7 +185,7 @@ function flatten(dir) {
 }
 flatten(root);
 
-// 1b. preload addresses start with "/" (before the shell is copied to 404.html, so both stay identical)
+// 1b. preload addresses start with "/" (before the shell is used for 404.html)
 let preloads = 0;
 (function fixPreloads(dir) {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -201,7 +204,11 @@ let preloads = 0;
 // 2. the 404 page is the client shell
 const shell = path.join(root, 'index.csr.html');
 if (!fs.existsSync(shell)) throw new Error('index.csr.html missing (is outputMode static with a Client route built?)');
-fs.copyFileSync(shell, path.join(root, '404.html'));
+const notFound = fs.readFileSync(shell, 'utf8').replace(
+  /<meta name="robots" content="[^"]*">/i,
+  '<meta name="robots" content="noindex, nofollow">',
+);
+fs.writeFileSync(path.join(root, '404.html'), notFound);
 
 // 3. headers and redirects
 fs.writeFileSync(path.join(root, '_headers'), HEADERS);
@@ -224,7 +231,7 @@ for (const f of files) {
   if (size > MAX_FILE_BYTES) fail(`${rel(f)} is ${(size / 1048576).toFixed(2)} MiB: Pages refuses files over 25 MiB`);
   if (path.basename(f) === 'index.html' && rel(f) !== 'index.html') fail(`${rel(f)} was not flattened`);
 }
-if (!fs.readFileSync(path.join(root, '404.html')).equals(fs.readFileSync(shell))) fail('404.html differs from index.csr.html');
+if (!notFound.includes('<meta name="robots" content="noindex, nofollow">')) fail('404.html did not get a noindex tag');
 if (!fs.existsSync(path.join(root, 'ads.txt'))) fail('ads.txt is missing (frontend/public/ads.txt)');
 
 for (const f of files.filter((x) => x.endsWith('.html'))) {

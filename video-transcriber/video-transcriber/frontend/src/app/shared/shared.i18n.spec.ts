@@ -23,6 +23,7 @@ const ES: Record<string, string> = {
   'More free tools': 'Más herramientas gratuitas',
   'All free tools': 'Todas las herramientas gratuitas',
   'Advertisement': 'Publicidad',
+  'Advertisements': 'Publicidad',
   [HOUSE_NOTE]: 'Los anuncios mantienen TranscribeVid gratis. Todo funciona sin ellos.',
   'Close: {title}': 'Cerrar: {title}',
   'label:/video-to-text': 'Video a texto',
@@ -87,7 +88,7 @@ describe('shared components in another language', () => {
     expect((f.nativeElement as HTMLElement).querySelector('.close')!.getAttribute('aria-label')).toBe('Cerrar: Hecho');
   });
 
-  it('AdSlot and AdRail: "Advertisement" and the house note in the language', () => {
+  it('AdSlot and AdRail: ad labels and the house note in the language', () => {
     const slot = TestBed.createComponent(AdSlot);
     slot.detectChanges();
     expect(text((slot.nativeElement as HTMLElement).querySelector('.ad-label'))).toBe('Publicidad');

@@ -139,7 +139,7 @@ export const CONTENT: GuideContent = {
         },
         {
           title: 'Bir yazıya dökme başlatın',
-          text: 'Bir dosya ekleyin ve Yazıya dök düğmesine basın. Network sekmesini görünür tutun.',
+          text: 'Kendi kaydınızı açmadan önce ana sayfadaki herkese açık örnek WAV dosyasıyla bu testi yapabilirsiniz. Bu örnek şu anda İngilizce ana sayfada bulunur. Load sample in transcriber düğmesine basın. Dosya seçildikten sonra Network listesini temizleyin, Yazıya dök düğmesine basın ve POST yöntemini kullanan isteklerin içeriğini kontrol edin.',
         },
         {
           title: 'Gelenleri izleyin',

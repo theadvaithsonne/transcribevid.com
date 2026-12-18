@@ -66,13 +66,13 @@ export const HOUSE_NOTE = _t('Your file never leaves your device.');
  * browser is idle), has a width, the page may show ads (`AdsService.live`: configured ids, an ad page, nothing being
  * transcribed) and the viewport has a size for this placement. It is pushed exactly once and removed again on destroy;
  * a new page view gets a new instance. Until then, or when the unit stays unfilled or the script is blocked, the box shows
- * the house note. "Advertisement" labels the box only while it holds an ad.
+ * the house note. "Advertisements" labels the box only while it holds an ad.
  */
 @Component({
   selector: 'app-ad-slot',
   imports: [TPipe],
   template: `
-    <span class="ad-label" [class.on]="state() === 'filled'" aria-hidden="true">{{ 'Advertisement' | t }}</span>
+    <span class="ad-label" [class.on]="state() === 'filled'" aria-hidden="true">{{ 'Advertisements' | t }}</span>
     <div class="ad-box" [class.has-ins]="state() === 'pending' || state() === 'filled'">
       <div class="ad-ins" #insHost></div>
       @if (noteShown()) {

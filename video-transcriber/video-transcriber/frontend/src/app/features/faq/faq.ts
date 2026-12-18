@@ -10,12 +10,11 @@ import { LocalePathPipe, TPipe } from '../../i18n/t.pipe';
 import { FreeChips } from '../../shared/free-chips';
 import { readFaq, sameJson } from '../../shared/page-text';
 import { RelatedTools } from '../../shared/related-tools';
-import { AdSlot } from '../../shared/ad-slot';
 
 /** The frequently asked questions. Anything about limits or about where files go comes from the server's /api/health. */
 @Component({
   selector: 'app-faq',
-  imports: [RouterLink, FreeChips, RelatedTools, AdSlot, TPipe, LocalePathPipe, RichText],
+  imports: [RouterLink, FreeChips, RelatedTools, TPipe, LocalePathPipe, RichText],
   templateUrl: './faq.html',
   styleUrl: './faq.scss',
 })
