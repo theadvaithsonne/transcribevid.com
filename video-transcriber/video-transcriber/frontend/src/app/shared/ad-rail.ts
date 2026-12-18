@@ -11,7 +11,10 @@ import { AdSlot } from './ad-slot';
   styles: `
     :host {
       display: block;
-      padding: 16px 39px;
+      padding: 0 39px 16px;
+    }
+    @container ad-scrollport (height >= 648px) {
+      :host { padding-block-start: 16px; }
     }
     @media print {
       :host {

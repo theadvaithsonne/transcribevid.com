@@ -24,7 +24,7 @@ import { TPipe } from '../i18n/t.pipe';
 export type AdPlacement = 'rail' | 'inline';
 
 /** The viewport widths where the unit changes (docs/in-browser/spike/adsense.md section 7). */
-export const AD_BREAKPOINTS = { rail: 1100, railWide: 1680, inlineMin: 332, railTallHeight: 740, railMinHeight: 380 } as const;
+export const AD_BREAKPOINTS = { rail: 1100, inlineMin: 332 } as const;
 
 export interface AdSize {
   width: number;
@@ -35,16 +35,16 @@ export interface AdSize {
 
 /**
  * The one fixed size a placement shows at this viewport width, or null when it shows none (so nothing is requested).
- * Rail: 160x600 or 300x600 on tall desktops, 300x250 on shorter desktops, and none when the window cannot fit it.
+ * Rail: CSS reserves 300x600 or 300x250 based on the visible height of main. A hidden box measures zero.
  * Inline: 300x250 from 332 px (300 + 2 x 16 px gutters) up to `upTo` (exclusive; the rail takes over from 1100 px; the
  * home and transcript pages, which fit the window from 1000 px, stop at 1000), none on the very narrowest phones.
  * Decided once per slot instance: a resize never requests a new ad (it is not a refresh the visitor asked for).
  */
-export function adSizeFor(placement: AdPlacement, viewportWidth: number, upTo: number = AD_BREAKPOINTS.rail, viewportHeight = Infinity): AdSize | null {
+export function adSizeFor(placement: AdPlacement, viewportWidth: number, upTo: number = AD_BREAKPOINTS.rail, railHeight = 0): AdSize | null {
   if (placement === 'rail') {
-    if (viewportWidth < AD_BREAKPOINTS.rail || viewportHeight < AD_BREAKPOINTS.railMinHeight) return null;
-    if (viewportHeight < AD_BREAKPOINTS.railTallHeight) return { width: 300, height: 250, slot: 'inline300' };
-    return viewportWidth >= AD_BREAKPOINTS.railWide ? { width: 300, height: 600, slot: 'rail300' } : { width: 160, height: 600, slot: 'rail160' };
+    if (viewportWidth < AD_BREAKPOINTS.rail || railHeight < 250) return null;
+    if (railHeight >= 600) return { width: 300, height: 600, slot: 'rail300' };
+    return { width: 300, height: 250, slot: 'inline300' };
   }
   if (viewportWidth < AD_BREAKPOINTS.inlineMin || viewportWidth >= Math.min(upTo, AD_BREAKPOINTS.rail)) return null;
   return { width: 300, height: 250, slot: 'inline300' };
@@ -73,7 +73,7 @@ export const HOUSE_NOTE = _t('Your file never leaves your device.');
   imports: [TPipe],
   template: `
     <span class="ad-label" [class.on]="state() === 'filled'" aria-hidden="true">{{ 'Advertisements' | t }}</span>
-    <div class="ad-box" [class.has-ins]="state() === 'pending' || state() === 'filled'">
+    <div class="ad-box" #box [class.has-ins]="state() === 'pending' || state() === 'filled'">
       <div class="ad-ins" #insHost></div>
       @if (noteShown()) {
         <p class="ad-note">{{ note | t }}</p>
@@ -91,26 +91,23 @@ export const HOUSE_NOTE = _t('Your file never leaves your device.');
       display: none !important;
     }
     :host(.rail) {
-      width: 160px;
+      width: 300px;
       margin-inline: auto;
     }
-    @media (min-width: 1680px) {
-      :host(.rail) {
-        width: 300px;
+    /* The compact label is 16 px. Reserve room for it above either creative. */
+    :host(.rail) .ad-label { height: 16px; padding-bottom: 0; }
+    @container ad-scrollport (height >= 616px) {
+      :host(.rail:not(.size-inline300)) .ad-box {
+        min-height: 600px;
       }
     }
-    :host(.rail.size-rail160) { width: 160px; }
-    :host(.rail.size-rail300), :host(.rail.size-inline300) { width: 300px; }
-    @media (max-height: 739.98px) {
-      :host(.rail) { width: 300px; }
-      :host(.rail) .ad-box { min-height: 250px; }
-      :host(.rail.size-rail160), :host(.rail.size-rail300) { display: none; }
+    /* A resize never changes a previously selected unit. Hide it while it cannot fit. */
+    @container ad-scrollport (height < 616px) {
+      :host(.rail.size-rail300) { display: none; }
     }
-    /* Keep a previously requested unit at its original size. Hide it if a resized window cannot fit it. */
-    @media (min-height: 740px) and (max-width: 1679.98px) {
-      :host(.rail.size-inline300), :host(.rail.size-rail300) { display: none; }
+    @container ad-scrollport (height < 266px) {
+      :host(.rail) { display: none; }
     }
-    :host(.rail.size-inline300) .ad-box { min-height: 250px; }
     /* in-flow: centred, 96 px clear of whatever is above and below (never near a button or a link: Google asks for caution there) */
     :host(.inline) {
       display: none;
@@ -144,12 +141,9 @@ export const HOUSE_NOTE = _t('Your file never leaves your device.');
     .ad-box {
       position: relative;
       overflow: hidden; /* never wider than the page: no sideways scrolling on a narrow phone */
-      min-height: 600px;
+      min-height: 250px;
       box-shadow: inset 0 0 0 1px var(--line);
       border-radius: var(--r-md);
-    }
-    :host(.inline) .ad-box {
-      min-height: 250px;
     }
     /* Google's creatives do not follow the theme: a neutral light card under them in both themes */
     .ad-box.has-ins {
@@ -206,6 +200,7 @@ export class AdSlot {
   private host = inject<ElementRef<HTMLElement>>(ElementRef);
   private doc = inject(DOCUMENT);
   private browser = inject(IS_BROWSER);
+  private box = viewChild.required<ElementRef<HTMLElement>>('box');
   private insHost = viewChild.required<ElementRef<HTMLElement>>('insHost');
 
   private i18n = inject(I18nService);
@@ -246,10 +241,12 @@ export class AdSlot {
   private init() {
     const w = this.doc.defaultView;
     if (!this.browser || !w) return;
-    this.size = adSizeFor(this.placement(), w.innerWidth, this.upTo(), w.innerHeight);
+    const placement = this.placement();
+    const railHeight = placement === 'rail' ? this.box().nativeElement.clientHeight : 0;
+    this.size = adSizeFor(placement, w.innerWidth, this.upTo(), railHeight);
     if (!this.size) return; // no unit at this viewport size for this page view
     this.selectedSlot.set(this.size.slot);
-    if (this.placement() === 'rail') {
+    if (placement === 'rail') {
       // always in the first viewport: wait for an idle moment so the loader does not compete with the page itself
       const go = () => this.near.set(true);
       if (typeof w.requestIdleCallback === 'function') this.idleId = w.requestIdleCallback(go, { timeout: 2000 });
@@ -279,7 +276,7 @@ export class AdSlot {
     const box = this.insHost().nativeElement;
     // a hidden box (print, "use less data", CSS hid it at this width) must never get a push: Google would mark it done
     // with no ad, or throw "No slot size for availableWidth=0"
-    if (box.clientWidth <= 0) return;
+    if (box.clientWidth < this.size.width) return;
     const { width, height, slot } = this.size;
     const ins = this.doc.createElement('ins');
     ins.className = 'adsbygoogle';

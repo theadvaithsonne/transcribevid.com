@@ -29,18 +29,16 @@
 }
 @media (min-width: 1100px) and (min-height: 380px) {
   .shell.has-rail {
-    --rail-width: max(20vw, 240px);
-    grid-template-columns: minmax(0, 1fr) var(--rail-width);
-    .topbar,
-    .main {
-      grid-column: 1 / -1;
-    }
+    --rail-width: max(20vw, 380px);
     .main {
       position: relative;
       padding-inline-end: var(--rail-width);
+      container: ad-scrollport / size;
     }
-    .foot {
-      grid-column: 1;
+    @media (max-height: 799px) {
+      .foot {
+        min-height: 44px;
+      }
     }
     .ad-rail {
       display: block;
@@ -53,14 +51,8 @@
     }
   }
 }
-@media (min-width: 1680px), (min-width: 1100px) and (max-height: 739.98px) {
-  .shell.has-rail {
-    --rail-width: max(20vw, 380px);
-  }
-}
 @media print {
   .shell.has-rail {
-    grid-template-columns: minmax(0, 1fr);
     .main {
       padding-inline-end: 0;
     }

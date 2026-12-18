@@ -34,14 +34,13 @@ const INERT: AdSenseConfig = { ...CONFIGURED, slots: { rail160: '', rail300: '',
 describe('adSizeFor (one size per placement and viewport, section 7 of adsense.md)', () => {
   it.each([
     [1099, null],
-    [1100, '160x600'],
-    [1366, '160x600'],
-    [1679, '160x600'],
-    [1680, '300x600'],
+    [1100, '300x600'],
+    [1366, '300x600'],
+    [1536, '300x600'],
     [1920, '300x600'],
     [2560, '300x600'],
   ])('rail at %i px: %s', (w, expected) => {
-    const s = adSizeFor('rail', w);
+    const s = adSizeFor('rail', w, undefined, 600);
     expect(s ? `${s.width}x${s.height}` : null).toBe(expected);
   });
 
@@ -66,21 +65,20 @@ describe('adSizeFor (one size per placement and viewport, section 7 of adsense.m
   });
 
   it.each([
-    [1366, 379, null],
-    [1366, 380, 'inline300'],
-    [1366, 739, 'inline300'],
-    [1366, 740, 'rail160'],
-    [1920, 739, 'inline300'],
-    [1920, 740, 'rail300'],
-  ])('rail at %i by %i selects %s', (width, height, expected) => {
+    [1366, 0, null],
+    [1366, 250, 'inline300'],
+    [1366, 600, 'rail300'],
+    [1920, 250, 'inline300'],
+    [1920, 600, 'rail300'],
+  ])('rail at width %i with a reserved box height of %i selects %s', (width, height, expected) => {
     const size = adSizeFor('rail', width, undefined, height);
     expect(size?.slot ?? null).toBe(expected);
     if (expected === 'inline300') expect(size).toEqual({ width: 300, height: 250, slot: 'inline300' });
   });
 
   it('each size is served by its own ad unit', () => {
-    expect(adSizeFor('rail', 1200)!.slot).toBe('rail160');
-    expect(adSizeFor('rail', 1800)!.slot).toBe('rail300');
+    expect(adSizeFor('rail', 1200, undefined, 600)!.slot).toBe('rail300');
+    expect(adSizeFor('rail', 1200, undefined, 250)!.slot).toBe('inline300');
     expect(adSizeFor('inline', 500)!.slot).toBe('inline300');
   });
 });
@@ -271,7 +269,10 @@ describe('AdSlot', () => {
       expect(note()).toBe(HOUSE_NOTE);
     });
 
-    it('the rail: 160x600 below 1680 px, 300x600 from 1680 px, requested at an idle moment', async () => {
+    it.each([
+      [600, '2222222222'],
+      [250, '3333333333'],
+    ])('the rail requests the reserved %i px height once at an idle moment', async (height, slot) => {
       let idle: (() => void) | null = null;
       vi.stubGlobal('requestIdleCallback', (cb: () => void) => {
         idle = cb;
@@ -281,6 +282,7 @@ describe('AdSlot', () => {
       try {
         await setup({ viewport: 1366 }); // the inline unit of the host has no size at 1366 px: nothing requested
         expect(ins()).toEqual([]);
+        vi.spyOn(Element.prototype, 'clientHeight', 'get').mockReturnValue(height);
         fixture.componentInstance.placement.set('rail');
         fixture.componentInstance.show.set(false);
         render();
@@ -290,19 +292,16 @@ describe('AdSlot', () => {
         idle!();
         render();
         expect(ins().length).toBe(1);
-        expect(ins()[0].style.width).toBe('160px');
-        expect(ins()[0].style.height).toBe('600px');
-        expect(ins()[0].getAttribute('data-ad-slot')).toBe('1111111111');
+        expect(ins()[0].style.width).toBe('300px');
+        expect(ins()[0].style.height).toBe(`${height}px`);
+        expect(ins()[0].getAttribute('data-ad-slot')).toBe(slot);
 
         Object.defineProperty(window, 'innerWidth', { configurable: true, value: 1920 });
-        fixture.componentInstance.show.set(false);
+        window.dispatchEvent(new Event('resize'));
         render();
-        fixture.componentInstance.show.set(true);
-        render();
-        idle!();
-        render();
-        expect(ins()[0].style.width).toBe('300px');
-        expect(ins()[0].getAttribute('data-ad-slot')).toBe('2222222222');
+        expect(ins().length).toBe(1);
+        expect(queue().length).toBe(1);
+        expect(ins()[0].style.height).toBe(`${height}px`);
       } finally {
         vi.unstubAllGlobals();
       }

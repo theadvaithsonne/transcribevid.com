@@ -11,9 +11,9 @@ export interface AdSenseConfig {
   client: string;
   /** the 10-digit ad unit ids, one per placement */
   slots: {
-    /** desktop rail, 160x600 (viewports 1100-1679 px wide) */
+    /** existing wide skyscraper unit, 160x600 */
     rail160: string;
-    /** desktop rail, 300x600 (viewports 1680 px and wider) */
+    /** desktop rail, 300x600 where it fits */
     rail300: string;
     /** 300x250 for inline placements and short desktop rails */
     inline300: string;
