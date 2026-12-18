@@ -7,7 +7,6 @@ import { ToastService } from '../core/toast.service';
 import { I18N_DATA, I18nService } from '../i18n/i18n.service';
 import { fakeData } from '../i18n/testing';
 import { silentLog } from '../testing/fakes';
-import { AdRail } from './ad-rail';
 import { AdSlot, HOUSE_NOTE } from './ad-slot';
 import { FreeChips } from './free-chips';
 import { RelatedTools } from './related-tools';
@@ -88,14 +87,12 @@ describe('shared components in another language', () => {
     expect((f.nativeElement as HTMLElement).querySelector('.close')!.getAttribute('aria-label')).toBe('Cerrar: Hecho');
   });
 
-  it('AdSlot and AdRail: ad labels and the house note in the language', () => {
+  it('AdSlot: ad labels and the house note in the language', () => {
     const slot = TestBed.createComponent(AdSlot);
     slot.detectChanges();
     expect(text((slot.nativeElement as HTMLElement).querySelector('.ad-label'))).toBe('Publicidad');
     expect(text((slot.nativeElement as HTMLElement).querySelector('.ad-note'))).toBe('Los anuncios mantienen TranscribeVid gratis. Todo funciona sin ellos.');
-    const rail = TestBed.createComponent(AdRail);
-    rail.detectChanges();
-    expect((rail.nativeElement as HTMLElement).getAttribute('aria-label')).toBe('Publicidad');
+    expect(slot.componentInstance.adLabel()).toBe('Publicidad');
   });
 });
 

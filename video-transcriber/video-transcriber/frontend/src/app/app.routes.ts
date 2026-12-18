@@ -33,8 +33,8 @@ const guideRoute = (g: GuideLink): Route => ({
  *
  * `data.ads` marks the pages that may show ads in the edition that has them (core/ads.service.ts): `true` for the
  * home page and the original guides. Every
- * other page (privacy, terms, logs, 404 and every transcript page: see adsense.md section 5) never shows one. `data.adSlot: 'end'`: the app
- * shell draws that page's in-flow unit (tablet / phone) after the page instead of the page's own template. `adFreeDocument` opens privacy,
+ * other page (privacy, terms, logs, 404 and every transcript page: see adsense.md section 5) never shows one. `data.adSlot: 'end'` keeps
+ * the inline unit below 1000 px for pages with a viewport-height tool layout. `adFreeDocument` opens privacy,
  * terms and logs with a full page load once Google's script is in the tab, so those documents never carry it.
  */
 export const appPages: Routes = [

@@ -152,37 +152,33 @@
   <app-locale-hint />
 
   <main id="main" class="main" tabindex="-1">
-    @if (store.offline()) {
-      <div class="offline" role="alert">
-        {{ "Can't reach the server." | t }}
-        @if (site.devHint()) { Make sure the backend is running (<code>python run.py</code> in <code>backend/</code>). }
-        {{ 'Retrying…' | t }}
-      </div>
-    }
-    @if (session.ended() && !onJobPage()) {
-      <div class="banner warn" role="alert">
-        <span>{{ 'Your session has ended and its data was deleted. You can start a new transcription.' | t }}</span>
-        <button class="btn small icon ghost" (click)="session.dismissEnded()" [attr.aria-label]="'Dismiss message' | t">✕</button>
-      </div>
-    } @else if (session.endingSoon(); as mins) {
-      <div class="banner warn" role="status">{{ 'Your session ends in {mins} min. Export what you need.' | t: { mins } }}</div>
-    }
-    <router-outlet />
-    <!-- tablet / phone: the in-flow unit of the home page, after the page (96 px clear of its buttons) -->
-    @if (ads.endSlot()) {
-      @for (p of [ads.path()]; track p) {
-        <app-ad-slot placement="inline" [upTo]="1000" />
+    <div class="page-layout">
+      @if (store.offline()) {
+        <div class="offline" role="alert">
+          {{ "Can't reach the server." | t }}
+          @if (site.devHint()) { Make sure the backend is running (<code>python run.py</code> in <code>backend/</code>). }
+          {{ 'Retrying…' | t }}
+        </div>
       }
-    }
-    @if (translated() && !onJobPage()) {
-      <p class="ai-note"><app-rich [text]="'This page was translated with AI. [Found a mistake? Tell us.](/contact)' | t" /></p>
-    }
-    <!-- The rail scrolls with main. Each ad page view gets its own slot. -->
-    @if (ads.reserved()) {
-      @for (view of [ads.viewKey()]; track view) {
-        <app-ad-rail class="ad-rail" />
+      @if (session.ended() && !onJobPage()) {
+        <div class="banner warn" role="alert">
+          <span>{{ 'Your session has ended and its data was deleted. You can start a new transcription.' | t }}</span>
+          <button class="btn small icon ghost" (click)="session.dismissEnded()" [attr.aria-label]="'Dismiss message' | t">✕</button>
+        </div>
+      } @else if (session.endingSoon(); as mins) {
+        <div class="banner warn" role="status">{{ 'Your session ends in {mins} min. Export what you need.' | t: { mins } }}</div>
       }
-    }
+      <router-outlet />
+      @if (translated() && !onJobPage()) {
+        <p class="ai-note"><app-rich [text]="'This page was translated with AI. [Found a mistake? Tell us.](/contact)' | t" /></p>
+      }
+      <!-- The same slot flows below the content when the window has no sidebar. -->
+      @if (ads.reserved()) {
+        @for (view of [ads.viewKey()]; track view) {
+          <div class="ad-rail"><app-ad-slot [upTo]="ads.endSlot() ? 1000 : 1100" /></div>
+        }
+      }
+    </div>
   </main>
 
   <footer class="foot">

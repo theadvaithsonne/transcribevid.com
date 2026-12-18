@@ -83,10 +83,6 @@
           <p>{{ p }}</p>
         }
       </section>
-      @if ($index === 1) {
-        <!-- tablet and phone: one in-flow ad unit after the second section, away from the headline and the buttons -->
-        <app-ad-slot placement="inline" />
-      }
     }
 
     @if (c().sources?.length) {

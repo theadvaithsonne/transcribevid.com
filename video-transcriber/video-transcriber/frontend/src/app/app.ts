@@ -16,7 +16,6 @@ import { IS_BROWSER } from './core/platform';
 import { COUNTER_URL, StatsService } from './core/stats.service';
 import { ThemeService } from './core/theme.service';
 import { FOOTER_TOOLS } from './features/tool-pages/tool-pages.list';
-import { AdRail } from './shared/ad-rail';
 import { I18nService } from './i18n/i18n.service';
 import { LanguageSwitcher } from './i18n/language-switcher';
 import { LocaleHintBar } from './i18n/locale-hint-bar';
@@ -32,7 +31,7 @@ import { Toasts } from './shared/toasts';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, RouterLink, RouterLinkActive, NgTemplateOutlet, Logo, Toasts, AdRail, AdSlot, LanguageSwitcher, LocaleHintBar, RichText, TPipe, LocalePathPipe, ToolLabelPipe],
+  imports: [RouterOutlet, RouterLink, RouterLinkActive, NgTemplateOutlet, Logo, Toasts, AdSlot, LanguageSwitcher, LocaleHintBar, RichText, TPipe, LocalePathPipe, ToolLabelPipe],
   templateUrl: './app.html',
   styleUrl: './app.scss',
 })

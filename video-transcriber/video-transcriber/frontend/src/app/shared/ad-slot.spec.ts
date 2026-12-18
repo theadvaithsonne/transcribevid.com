@@ -8,7 +8,7 @@ import { ADSENSE_SRC, ADS_CONFIG, ADS_EDITION, AdsService } from '../core/ads.se
 import { JobsStore } from '../core/jobs.store';
 import { IS_BROWSER } from '../core/platform';
 import { makeSummary, silentLog } from '../testing/fakes';
-import { AdPlacement, AdSlot, HOUSE_NOTE, adSizeFor } from './ad-slot';
+import { AdSlot, HOUSE_NOTE, adSizeFor } from './ad-slot';
 
 @Component({ template: '' })
 class Blank {}
@@ -16,12 +16,11 @@ class Blank {}
 @Component({
   imports: [AdSlot],
   template: `@if (show()) {
-    <app-ad-slot [placement]="placement()" [upTo]="upTo()" />
+    <app-ad-slot [upTo]="upTo()" />
   }`,
 })
 class Host {
   show = signal(true);
-  placement = signal<AdPlacement>('inline');
   upTo = signal(1100);
 }
 
@@ -40,7 +39,7 @@ describe('adSizeFor (one size per placement and viewport, section 7 of adsense.m
     [1920, '300x600'],
     [2560, '300x600'],
   ])('rail at %i px: %s', (w, expected) => {
-    const s = adSizeFor('rail', w, undefined, 600);
+    const s = adSizeFor(w, 1000, 600);
     expect(s ? `${s.width}x${s.height}` : null).toBe(expected);
   });
 
@@ -52,16 +51,14 @@ describe('adSizeFor (one size per placement and viewport, section 7 of adsense.m
     [600, '300x250'],
     [800, '300x250'],
     [1099, '300x250'],
-    [1100, null],
-    [1920, null],
   ])('inline at %i px: %s', (w, expected) => {
-    const s = adSizeFor('inline', w);
+    const s = adSizeFor(w, 1100, 250);
     expect(s ? `${s.width}x${s.height}` : null).toBe(expected);
   });
 
   it('inline up to 1000 px on pages that fit the window from there (home, transcript)', () => {
-    expect(adSizeFor('inline', 999, 1000)).not.toBeNull();
-    expect(adSizeFor('inline', 1000, 1000)).toBeNull();
+    expect(adSizeFor(999, 1000, 250)).not.toBeNull();
+    expect(adSizeFor(1000, 1000, 250)).toBeNull();
   });
 
   it.each([
@@ -71,15 +68,15 @@ describe('adSizeFor (one size per placement and viewport, section 7 of adsense.m
     [1920, 250, 'inline300'],
     [1920, 600, 'rail300'],
   ])('rail at width %i with a reserved box height of %i selects %s', (width, height, expected) => {
-    const size = adSizeFor('rail', width, undefined, height);
+    const size = adSizeFor(width, 1100, height);
     expect(size?.slot ?? null).toBe(expected);
     if (expected === 'inline300') expect(size).toEqual({ width: 300, height: 250, slot: 'inline300' });
   });
 
   it('each size is served by its own ad unit', () => {
-    expect(adSizeFor('rail', 1200, undefined, 600)!.slot).toBe('rail300');
-    expect(adSizeFor('rail', 1200, undefined, 250)!.slot).toBe('inline300');
-    expect(adSizeFor('inline', 500)!.slot).toBe('inline300');
+    expect(adSizeFor(1200, 1100, 600)!.slot).toBe('rail300');
+    expect(adSizeFor(1200, 1100, 250)!.slot).toBe('inline300');
+    expect(adSizeFor(500, 1100, 250)!.slot).toBe('inline300');
   });
 });
 
@@ -88,10 +85,11 @@ describe('AdSlot', () => {
   let store: JobsStore;
   let width: number;
 
-  async function setup(opts: { config?: AdSenseConfig; edition?: boolean; browser?: boolean; url?: string; viewport?: number; boxWidth?: number } = {}) {
+  async function setup(opts: { config?: AdSenseConfig; edition?: boolean; browser?: boolean; url?: string; viewport?: number; boxWidth?: number; boxHeight?: number } = {}) {
     Object.defineProperty(window, 'innerWidth', { configurable: true, value: opts.viewport ?? 800 });
     width = opts.boxWidth ?? 300;
     vi.spyOn(Element.prototype, 'clientWidth', 'get').mockImplementation(() => width);
+    vi.spyOn(Element.prototype, 'clientHeight', 'get').mockReturnValue(opts.boxHeight ?? 250);
     TestBed.configureTestingModule({
       providers: [
         silentLog,
@@ -192,7 +190,7 @@ describe('AdSlot', () => {
     });
 
     it('requests nothing when the viewport has no size for the placement', async () => {
-      await setup({ viewport: 1366 }); // inline above 1100 px: the rail takes over
+      await setup({ viewport: 320 });
       expect(ins()).toEqual([]);
     });
 
@@ -280,14 +278,7 @@ describe('AdSlot', () => {
       });
       vi.stubGlobal('cancelIdleCallback', () => undefined);
       try {
-        await setup({ viewport: 1366 }); // the inline unit of the host has no size at 1366 px: nothing requested
-        expect(ins()).toEqual([]);
-        vi.spyOn(Element.prototype, 'clientHeight', 'get').mockReturnValue(height);
-        fixture.componentInstance.placement.set('rail');
-        fixture.componentInstance.show.set(false);
-        render();
-        fixture.componentInstance.show.set(true);
-        render();
+        await setup({ viewport: 1366, boxHeight: height });
         expect(ins()).toEqual([]); // waits for the idle callback so the loader does not compete with the page
         idle!();
         render();
@@ -295,13 +286,15 @@ describe('AdSlot', () => {
         expect(ins()[0].style.width).toBe('300px');
         expect(ins()[0].style.height).toBe(`${height}px`);
         expect(ins()[0].getAttribute('data-ad-slot')).toBe(slot);
+        const original = ins()[0];
 
-        Object.defineProperty(window, 'innerWidth', { configurable: true, value: 1920 });
+        Object.defineProperty(window, 'innerWidth', { configurable: true, value: 390 });
         window.dispatchEvent(new Event('resize'));
         render();
         expect(ins().length).toBe(1);
         expect(queue().length).toBe(1);
-        expect(ins()[0].style.height).toBe(`${height}px`);
+        expect(ins()[0]).toBe(original);
+        expect(host()!.classList).toContain('requested');
       } finally {
         vi.unstubAllGlobals();
       }

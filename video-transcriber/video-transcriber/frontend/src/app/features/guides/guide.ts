@@ -6,7 +6,6 @@ import { SiteService } from '../../core/site.service';
 import { StructuredDataService } from '../../core/structured-data.service';
 import { I18nService } from '../../i18n/i18n.service';
 import { LocalePathPipe, TPipe } from '../../i18n/t.pipe';
-import { AdSlot } from '../../shared/ad-slot';
 import { GuideBlock, GuideContent } from './guide.model';
 import { GUIDES, GUIDES_PATH, fmtLongDate } from './guides.list';
 
@@ -46,7 +45,7 @@ export function guideWordCount(c: GuideContent, blocks: GuideBlock[] = c.blocks)
  */
 @Component({
   selector: 'app-guide',
-  imports: [RouterLink, AdSlot, TPipe, LocalePathPipe],
+  imports: [RouterLink, TPipe, LocalePathPipe],
   templateUrl: './guide.html',
   styleUrl: './guide.scss',
 })

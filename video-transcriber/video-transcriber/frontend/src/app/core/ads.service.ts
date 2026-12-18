@@ -83,13 +83,8 @@ export class AdsService {
   readonly busy = computed(() => this.store.active().length > 0);
   /** the page shown is an ad page: it reserves the ad space (the rail, or the in-flow box) */
   readonly reserved = computed(() => this.isAdPage(this.route()));
-  /**
-   * The page's in-flow unit is drawn by the app shell, after the page (route data `adSlot: 'end'`): the home page and the
-   * finished transcript (for a route that uses 'job-done'), whose own templates have no content break below their buttons.
-   */
+  /** Pages with a viewport-height tool reserve inline ads up to 1000 px. */
   readonly endSlot = computed(() => this.reserved() && leaf(this.route())?.data?.['adSlot'] === 'end');
-  /** the address shown (no query): the shell's end-of-page unit is keyed on it, so every page gets its own `ins` */
-  readonly path = signal('');
   /** an ad may be requested now */
   readonly live = computed(() => this.configured && this.browser && this.reserved() && !this.busy());
   /** "Privacy and cookie settings" in the footer: only where Google's consent message can exist (an ad page, ads configured) */
@@ -101,7 +96,7 @@ export class AdsService {
 
   /**
    * Changes when a route change is a new page view for the ads (a different page, at most once per NEW_VIEW_MIN_MS): the
-   * rail and a reused page component (the six tool pages share one) key their slot on it, so a new view gets a new `ins`.
+   * shell keys the slot on it, so a new view gets a new `ins`.
    */
   readonly viewKey = signal(0);
   private lastViewAt = 0;
@@ -114,7 +109,6 @@ export class AdsService {
       if (!(e instanceof NavigationEnd)) return;
       this.route.set(this.router.routerState.snapshot.root);
       const path = e.urlAfterRedirects.split(/[?#]/)[0];
-      this.path.set(path);
       this.newView(path);
     });
   }

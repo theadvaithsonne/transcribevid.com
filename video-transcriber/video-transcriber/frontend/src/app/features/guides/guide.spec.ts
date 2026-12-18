@@ -80,12 +80,9 @@ describe('GuidePage (an article)', () => {
       expect(document.head.querySelector<HTMLMetaElement>('meta[name="robots"]')!.content).toContain('index');
     });
 
-    it('shows every section with its heading, in order, and the one ad slot after the second', () => {
+    it('shows every section with its heading, in order', () => {
       const shown = qa('article > section[aria-labelledby^="g-title-"] h2').map((h) => clean(h.textContent));
       expect(shown).toEqual(content.blocks.map((b) => b.title));
-      expect(qa('app-ad-slot').length).toBe(1);
-      const children = Array.from(q('article.doc')!.children).map((el) => el.tagName.toLowerCase());
-      expect(children.indexOf('app-ad-slot')).toBe(children.indexOf('section') + 2); // after the second section
     });
 
     it('shows its questions (closed) and the keep-reading links it lists', () => {
