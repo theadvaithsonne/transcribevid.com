@@ -43,6 +43,20 @@ export function editionText(c: ToolPageContent, inBrowser: boolean) {
 /** The announced public limits ("Up to 500 MB and 60 minutes per file."), used until the server tells its own (SiteService assumes the same on prerendered pages). */
 export const DEFAULT_LIMITS = `Up to ${fmtBytesShort(PUBLIC_DEFAULTS.maxUploadMb * 1024 * 1024)} and ${PUBLIC_DEFAULTS.maxDurationMin} minutes per file.`;
 
+// These are encodings of the same synthetic speech fixture, so readers can compare formats against one reference.
+const SAMPLE_FILES: Readonly<Record<string, string>> = {
+  'mp3-to-text': 'mp3',
+  'mp4-to-text': 'mp4',
+  'wav-to-text': 'wav',
+  'm4a-to-text': 'm4a',
+  'webm-to-text': 'webm',
+  'mov-to-text': 'mov',
+  'avi-to-text': 'avi',
+  'mkv-to-text': 'mkv',
+  'flac-to-text': 'flac',
+  'ogg-to-text': 'ogg',
+};
+
 /**
  * One keyword landing page ("MP4 to text", "SRT subtitle generator", "Hindi audio to text", ...). The route says which one
  * (`data.tool` is the route path, e.g. "mp4-to-text") and its resolver loads the text (`data.content`, from ./content: one
@@ -68,6 +82,11 @@ export class ToolPage {
   /** short name of the page, e.g. "MP4 to text" */
   readonly label = computed(() => String(this.data()['label'] ?? this.c().eyebrow));
   readonly path = computed(() => '/' + this.slug());
+  readonly sample = computed(() => {
+    const extension = SAMPLE_FILES[this.slug()];
+    if (!extension || this.i18n.locale() !== 'en' || !this.site.inBrowser()) return null;
+    return { format: extension.toUpperCase(), url: `/examples/cooking-show.${extension}` };
+  });
   /** one of the pages that compares TranscribeVid with another company's product: it says the two are not affiliated */
   readonly compares = computed(() => TOOL_PAGES.find((t) => t.path === this.path())?.group === 'compare');
   /** what a file dropped here starts the uploader with (a language page: its language), if anything */
