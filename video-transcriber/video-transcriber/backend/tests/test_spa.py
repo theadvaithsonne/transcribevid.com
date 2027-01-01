@@ -32,7 +32,7 @@ TOOLS = (re.findall(r"^\s*path:\s*'/([a-z0-9-]+)'", TOOL_PAGES_TS.read_text(enco
          if TOOL_PAGES_TS.is_file() else CORE_TOOLS)
 GUIDES = (re.findall(r"^\s*path:\s*'/(guides/[a-z0-9-]+)'", GUIDES_TS.read_text(encoding="utf-8"), re.M)
           if GUIDES_TS.is_file() else [])
-INFO_PAGES = ["how-it-works", "faq", "about", "contact", "privacy", "terms", "logs", "tools", "guides"] + GUIDES
+INFO_PAGES = ["how-it-works", "faq", "about", "contact", "privacy", "terms", "logs", "tools", "guides", "subtitle-converter"] + GUIDES
 SHELL = '<!doctype html><html><body><app-root>CSR-SHELL</app-root></body></html>'
 SECRET = "TOP-SECRET-DO-NOT-SERVE"
 

@@ -25,7 +25,7 @@ const SITE = 'https://transcribevid.com';
 const tools = [...read('src/app/features/tool-pages/tool-pages.list.ts').matchAll(/^\s*path:\s*'(\/[a-z0-9-]+)'/gm)].map((m) => m[1]);
 const guides = [...read('src/app/features/guides/guides.list.ts').matchAll(/^\s*path:\s*'(\/guides\/[a-z0-9-]+)'/gm)].map((m) => m[1]);
 
-const english = ['/', ...tools, '/tools', '/guides', ...guides, '/how-it-works', '/faq', '/about', '/contact', '/privacy', '/terms'];
+const english = ['/', ...tools, '/subtitle-converter', '/tools', '/guides', ...guides, '/how-it-works', '/faq', '/about', '/contact', '/privacy', '/terms'];
 if (english.length !== new Set(english).size) throw new Error('gen-sitemap: a path is listed twice');
 if (tools.length < 6 || guides.length < 1) throw new Error('gen-sitemap: the page lists look empty (did their format change?)');
 

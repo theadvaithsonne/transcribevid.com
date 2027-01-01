@@ -50,7 +50,19 @@ test('other pages take the date git gives for their own files, and none when git
   assert.doesNotMatch(out, /wav-to-text<\/loc>\s*<lastmod>/); // git could not say: no date, not a guess
   assert.doesNotMatch(out, /deep<\/loc>\s*<lastmod>/); // an address it does not know: no date
   assert.deepEqual(asked[0], ['upload.html', 'upload.ts']);
-  assert.deepEqual(asked[1], ['wav-to-text.ts']);
+  assert.deepEqual(asked[1], ['wav-to-text.ts', 'cooking-show.wav', 'cooking-show.txt', 'tool-page.html']);
+});
+
+test('localized format pages do not inherit the English-only download date', () => {
+  const i18n = readI18n(frontendDir);
+  const url = i18n.path('es', '/wav-to-text');
+  addLastmod(sitemap(url), {
+    frontendDir,
+    dateOf: (files) => {
+      assert.deepEqual(files.map((file) => path.basename(file)), ['wav-to-text.ts']);
+      return '2026-01-02';
+    },
+  });
 });
 
 test('gitDate: the commit date of committed files, today for uncommitted changes, null outside a repository or for missing files', () => {

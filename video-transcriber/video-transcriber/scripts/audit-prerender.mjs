@@ -86,7 +86,7 @@ const enPathOfUrl = (u, locale) => {
   if (locale === 'en') return u;
   return i18n.available[locale].find((p) => i18n.path(locale, p) === u) ?? null;
 };
-const INFO = ['/', '/tools', '/guides', '/how-it-works', '/faq', '/about', '/contact', '/privacy', '/terms'];
+const INFO = ['/', '/tools', '/guides', '/how-it-works', '/faq', '/about', '/contact', '/privacy', '/terms', '/subtitle-converter'];
 const kindOfEn = (p) => (p.startsWith('/guides/') ? 'guide' : INFO.includes(p) ? 'info' : 'tool');
 /** English pages are 800-1,900 words; languages that pack more meaning into a word (Korean, Arabic, Turkish ...) count fewer, so a translated page needs 75% of that. */
 const MIN_WORDS = { guide: 1000, tool: 700, info: 120 };

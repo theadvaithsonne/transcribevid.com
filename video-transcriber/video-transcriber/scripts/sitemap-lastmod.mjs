@@ -39,6 +39,7 @@ export function sourcesFor(pathname) {
   if (pathname === '/tools') return [feat('tool-pages', 'all-tools.ts'), feat('tool-pages', 'tool-pages.list.ts')];
   if (pathname === '/guides') return [feat('guides', 'guides-index.ts'), feat('guides', 'guides.list.ts')];
   const fixed = {
+    '/subtitle-converter': [feat('tool-pages', 'subtitle-converter.ts'), feat('tool-pages', 'convert-subtitles.ts')],
     '/how-it-works': [feat('how-it-works', 'how-it-works.html'), feat('how-it-works', 'how-it-works.ts')],
     '/faq': [feat('faq', 'faq.html'), feat('faq', 'faq.ts')],
     '/about': [feat('about', 'about.html'), feat('about', 'about.ts'), path.join('core', 'operator.ts')],
@@ -88,7 +89,17 @@ export function addLastmod(xml, { frontendDir, dateOf = (files) => gitDate(files
     const translated = translatedSourcesFor(pathname, i18n);
     const guide = translated ? null : pathname.match(/^\/guides\/([a-z0-9-]+)$/);
     const sources = translated ?? (guide ? null : sourcesFor(pathname));
-    const date = guide ? guideUpdated(guidesList, guide[1]) : sources ? dateOf(sources.map((s) => path.join(app, s))) : null;
+    const files = sources?.map((s) => path.join(app, s));
+    // An English format page can gain a downloadable example without changing its content module.
+    const format = !translated && pathname.match(/^\/([a-z0-9]+)-to-text$/);
+    if (files && format) {
+      const examples = path.join(frontendDir, 'public', 'examples');
+      const media = path.join(examples, `cooking-show.${format[1]}`);
+      if (fs.existsSync(media)) {
+        files.push(media, path.join(examples, 'cooking-show.txt'), path.join(app, 'features', 'tool-pages', 'tool-page.html'));
+      }
+    }
+    const date = guide ? guideUpdated(guidesList, guide[1]) : files ? dateOf(files) : null;
     return date ? `<url>\n    <loc>${loc}</loc>\n    <lastmod>${date}</lastmod>${rest.replace(/^\s*\n/, '\n')}</url>` : whole;
   });
 }

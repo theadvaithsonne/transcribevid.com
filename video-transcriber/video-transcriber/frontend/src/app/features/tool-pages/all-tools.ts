@@ -42,6 +42,14 @@ import { TOOL_GROUPS, TOOL_PAGES } from './tool-pages.list';
             </ul>
           </section>
         }
+        @if (isEnglish()) {
+          <section aria-labelledby="grp-caption-files">
+            <h2 id="grp-caption-files">Existing caption files</h2>
+            <ul class="tools">
+              <li><a routerLink="/subtitle-converter">Subtitle converter</a><span>Convert SRT and WebVTT, shift timing, or extract caption text.</span></li>
+            </ul>
+          </section>
+        }
         @if (guides().length) {
           <section aria-labelledby="grp-guides">
             <h2 id="grp-guides">{{ 'Guides' | t }}</h2>
@@ -138,6 +146,7 @@ import { TOOL_GROUPS, TOOL_PAGES } from './tool-pages.list';
   `,
 })
 export class AllToolsPage {
+  readonly isEnglish = computed(() => this.i18n.locale() === 'en');
   private i18n = inject(I18nService);
 
   /** A name or description in the page's language: the dictionary's `label:<path>` / `description:<path>`, else the English text. */

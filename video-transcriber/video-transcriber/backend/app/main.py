@@ -55,7 +55,7 @@ _HASHED_ASSET = re.compile(r"^[\w.-]+-[A-Z0-9]{8}\.(js|css)$")  # Angular's cont
 # (frontend/src/app/app.routes.ts) MUST be added here too - tests/test_spa.py compares this list with the frontend's
 # tool pages and with sitemap.xml.
 APP_PAGES = (
-    "how-it-works", "faq", "about", "contact", "privacy", "terms", "logs",
+    "how-it-works", "faq", "about", "contact", "privacy", "terms", "logs", "subtitle-converter",
     # keyword landing pages (frontend/src/app/features/tool-pages/tool-pages.list.ts), the "All free tools" page and the guides
     # (frontend/src/app/features/guides/guides.list.ts; /guides/<slug> is one path with a slash in it)
     "video-to-text", "audio-to-text", "mp4-to-text", "mp3-to-text", "srt-subtitle-generator",

@@ -23,6 +23,7 @@ export const makeServerRoutes = (languages: boolean): ServerRoute[] => [
 
   // prerendered
   { path: 'how-it-works', renderMode: RenderMode.Prerender },
+  { path: 'subtitle-converter', renderMode: RenderMode.Prerender },
   { path: 'faq', renderMode: RenderMode.Prerender },
   { path: 'about', renderMode: RenderMode.Prerender },
   { path: 'contact', renderMode: RenderMode.Prerender },

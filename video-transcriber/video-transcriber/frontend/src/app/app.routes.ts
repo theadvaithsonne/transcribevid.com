@@ -89,6 +89,15 @@ export const appPages: Routes = [
   // keyword landing pages (formats, Hindi and Hinglish, use cases, alternatives): one list, tool-pages.list.ts
   ...TOOL_PAGES.map(toolRoute),
   {
+    path: 'subtitle-converter',
+    title: 'SRT to VTT and VTT to SRT Converter',
+    data: {
+      label: 'Subtitle converter',
+      description: 'Convert SRT and WebVTT captions in your browser. Shift cue timing and download subtitles or plain text without uploading your file.',
+    },
+    loadComponent: () => import('./features/tool-pages/subtitle-converter').then((m) => m.SubtitleConverterPage),
+  },
+  {
     path: 'tools',
     title: 'All free tools',
     data: {

@@ -43,8 +43,11 @@ describe('AllToolsPage (/tools)', () => {
   it('links to every tool page, once, each under its group, with its description', () => {
     const hrefs = Array.from(page.querySelectorAll('.tools a')).map((a) => a.getAttribute('href'));
     const tools = hrefs.filter((h) => !h!.startsWith('/guides'));
-    expect(tools).toEqual(TOOL_GROUPS.flatMap((g) => TOOL_PAGES.filter((t) => t.group === g.id).map((t) => t.path)));
-    expect(new Set(tools).size).toBe(TOOL_PAGES.length);
+    expect(tools).toEqual([
+      ...TOOL_GROUPS.flatMap((g) => TOOL_PAGES.filter((t) => t.group === g.id).map((t) => t.path)),
+      '/subtitle-converter',
+    ]);
+    expect(new Set(tools).size).toBe(TOOL_PAGES.length + 1);
     const items = Array.from(page.querySelectorAll('.tools li')).map((li) => clean(li.textContent));
     for (const t of TOOL_PAGES) expect(items.some((x) => x.includes(t.label) && x.includes(t.description)), t.path).toBe(true);
   });

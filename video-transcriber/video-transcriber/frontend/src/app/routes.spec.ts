@@ -118,6 +118,7 @@ describe('routes', () => {
         'about',
         'contact',
         ...TOOL_PAGES.map((t) => t.path.slice(1)),
+        'subtitle-converter',
         'tools',
         'guides',
         ...GUIDES.map(guideRoutePath),
@@ -143,8 +144,8 @@ describe('routes', () => {
 
     it('every page that can be found by a search engine has a title and a description of its own', () => {
       const indexable = routes.filter((r) => !r.redirectTo && !(r.data as { noindex?: boolean } | undefined)?.noindex);
-      // home, how it works, faq, about, contact, the keyword pages, All tools, Guides, each guide, privacy, terms
-      expect(indexable.length).toBe(5 + TOOL_PAGES.length + 2 + GUIDES.length + 2);
+      // home, how it works, faq, about, contact, the keyword pages, subtitle converter, All tools, Guides, each guide, privacy, terms
+      expect(indexable.length).toBe(5 + TOOL_PAGES.length + 3 + GUIDES.length + 2);
       for (const r of indexable) {
         expect(typeof r.title, r.path).toBe('string');
         expect((r.data as { description?: string }).description!.length, r.path).toBeGreaterThan(40);
