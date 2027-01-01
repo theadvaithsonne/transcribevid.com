@@ -207,8 +207,11 @@ for (const [u, html] of pages) {
     if (!href.startsWith('/') || href.startsWith('//')) continue;
     const target = href.replace(/\/+$/, '') || '/';
     if (/^\/(logs|api|jobs|cdn-cgi)(\/|$)/.test(target) || /^\/[a-z]{2}\/jobs\//.test(target)) continue; // client-only / Cloudflare paths
+    if (/^\/examples\/[a-z0-9-]+\.(avi|flac|m4a|mkv|mov|mp3|mp4|ogg|srt|txt|vtt|wav|webm)$/.test(target)) {
+      if (!fs.existsSync(path.join(root, target.slice(1)))) fail(u, `links to missing example file ${href}`);
+      continue;
+    }
     if (/\.(png|ico|svg|jpe?g|webp|txt|xml|webmanifest)$/.test(target)) continue;
-    if (/^\/examples\/[a-z0-9-]+\.(srt|vtt|wav)$/.test(target) && fs.existsSync(path.join(root, target.slice(1)))) continue;
     if (!pages.has(target)) fail(u, `links to ${href}, which is not a page of the site`);
     hrefs.push(target);
   }
